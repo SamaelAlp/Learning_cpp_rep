@@ -1,0 +1,7 @@
+=== SpinLock vs Mutex ===
+
+threads,spin_short_us,mutex_short_us,spin_long_us,mutex_long_us
+1,873,1638,34262,36223
+2,4573,6698,83484,99336
+4,17936,16166,267198,318846
+8,104503,45970,997998,870373

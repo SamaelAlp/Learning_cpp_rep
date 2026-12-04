@@ -1,0 +1,12 @@
+threads,sharded_ms,global_ms,sharded_speedup,global_vs_sharded
+1,8,5,1.00,0.62
+2,16,14,0.50,0.88
+4,25,33,0.32,1.32
+8,24,77,0.33,3.21
+
+# Amdahl (sharded, baseline = 1 thread)
+# N  speedup  P(parallel)  S_max
+# 1  1.00  0.000  1.000
+# 2  0.50  -2.000  0.333
+# 4  0.32  -2.833  0.261
+# 8  0.33  -2.286  0.304
