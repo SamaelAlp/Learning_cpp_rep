@@ -1,7 +1,7 @@
 CMakeFiles/chat_tests.dir/tests/test_convert.cpp.o: \
  /home/apal/Рабочий\ стол/Learning_cpp/tests/test_convert.cpp \
  /usr/include/stdc-predef.h \
- /home/apal/Рабочий\ стол/Learning_cpp/include/chat_core/convert.hpp \
+ /home/apal/Рабочий\ стол/Learning_cpp/src/application/convert.hpp \
  /usr/include/c++/15/charconv /usr/include/c++/15/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \
@@ -25,16 +25,7 @@ CMakeFiles/chat_tests.dir/tests/test_convert.cpp.o: \
  /usr/include/x86_64-linux-gnu/asm/errno.h \
  /usr/include/asm-generic/errno.h /usr/include/asm-generic/errno-base.h \
  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
- /usr/include/c++/15/stdexcept /usr/include/c++/15/exception \
- /usr/include/c++/15/bits/exception.h \
- /usr/include/c++/15/bits/exception_ptr.h \
- /usr/include/c++/15/bits/exception_defines.h \
- /usr/include/c++/15/bits/cxxabi_init_exception.h \
- /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h \
- /usr/include/c++/15/typeinfo /usr/include/c++/15/bits/hash_bytes.h \
- /usr/include/c++/15/new /usr/include/c++/15/bits/move.h \
- /usr/include/c++/15/bits/nested_exception.h /usr/include/c++/15/string \
- /usr/include/c++/15/bits/stringfwd.h \
+ /usr/include/c++/15/string /usr/include/c++/15/bits/stringfwd.h \
  /usr/include/c++/15/bits/memoryfwd.h \
  /usr/include/c++/15/bits/char_traits.h \
  /usr/include/c++/15/bits/postypes.h /usr/include/c++/15/cwchar \
@@ -42,6 +33,7 @@ CMakeFiles/chat_tests.dir/tests/test_convert.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
  /usr/include/x86_64-linux-gnu/bits/floatn.h \
  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdarg.h \
  /usr/include/x86_64-linux-gnu/bits/wchar.h \
  /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
@@ -53,7 +45,8 @@ CMakeFiles/chat_tests.dir/tests/test_convert.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
  /usr/include/x86_64-linux-gnu/bits/wchar2-decl.h \
  /usr/include/x86_64-linux-gnu/bits/wchar2.h /usr/include/c++/15/compare \
- /usr/include/c++/15/bits/stl_construct.h \
+ /usr/include/c++/15/bits/stl_construct.h /usr/include/c++/15/new \
+ /usr/include/c++/15/bits/exception.h /usr/include/c++/15/bits/move.h \
  /usr/include/c++/15/bits/stl_iterator_base_types.h \
  /usr/include/c++/15/bits/iterator_concepts.h \
  /usr/include/c++/15/bits/ptr_traits.h \
@@ -65,6 +58,7 @@ CMakeFiles/chat_tests.dir/tests/test_convert.cpp.o: \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++allocator.h \
  /usr/include/c++/15/bits/new_allocator.h \
  /usr/include/c++/15/bits/functexcept.h \
+ /usr/include/c++/15/bits/exception_defines.h \
  /usr/include/c++/15/bits/localefwd.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++locale.h \
  /usr/include/c++/15/clocale /usr/include/locale.h \
@@ -91,6 +85,7 @@ CMakeFiles/chat_tests.dir/tests/test_convert.cpp.o: \
  /usr/include/c++/15/ext/alloc_traits.h \
  /usr/include/c++/15/bits/alloc_traits.h /usr/include/c++/15/string_view \
  /usr/include/c++/15/bits/functional_hash.h \
+ /usr/include/c++/15/bits/hash_bytes.h \
  /usr/include/c++/15/bits/ranges_base.h \
  /usr/include/c++/15/bits/max_size_type.h /usr/include/c++/15/numbers \
  /usr/include/c++/15/bits/string_view.tcc \
@@ -135,8 +130,12 @@ CMakeFiles/chat_tests.dir/tests/test_convert.cpp.o: \
  /usr/include/c++/15/bits/memory_resource.h /usr/include/c++/15/cstddef \
  /usr/include/c++/15/bits/uses_allocator.h \
  /usr/include/c++/15/bits/uses_allocator_args.h /usr/include/c++/15/tuple \
- /usr/include/c++/15/bits/ranges_util.h /usr/include/gtest/gtest.h \
- /usr/include/c++/15/cstdint \
+ /usr/include/c++/15/bits/ranges_util.h /usr/include/c++/15/system_error \
+ /usr/include/c++/15/stdexcept /usr/include/c++/15/exception \
+ /usr/include/c++/15/bits/exception_ptr.h \
+ /usr/include/c++/15/bits/cxxabi_init_exception.h \
+ /usr/include/c++/15/typeinfo /usr/include/c++/15/bits/nested_exception.h \
+ /usr/include/gtest/gtest.h /usr/include/c++/15/cstdint \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
@@ -173,8 +172,7 @@ CMakeFiles/chat_tests.dir/tests/test_convert.cpp.o: \
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
  /usr/include/c++/15/bits/locale_classes.h \
  /usr/include/c++/15/bits/locale_classes.tcc \
- /usr/include/c++/15/system_error /usr/include/c++/15/streambuf \
- /usr/include/c++/15/bits/streambuf.tcc \
+ /usr/include/c++/15/streambuf /usr/include/c++/15/bits/streambuf.tcc \
  /usr/include/c++/15/bits/basic_ios.h \
  /usr/include/c++/15/bits/locale_facets.h /usr/include/c++/15/cwctype \
  /usr/include/wctype.h /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \

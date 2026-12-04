@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I"/home/apal/Рабочий стол/Learning_cpp/include"
+CXX_INCLUDES = -I"/home/apal/Рабочий стол/Learning_cpp/src/infrastructure" -I"/home/apal/Рабочий стол/Learning_cpp/src/application" -I"/home/apal/Рабочий стол/Learning_cpp/src/domain"
 
 CXX_FLAGS = -O3 -DNDEBUG -std=c++20 -Wall -Wextra -Wshadow
 

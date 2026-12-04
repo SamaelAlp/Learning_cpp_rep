@@ -1,1225 +1,10 @@
-Start testing: Oct 24 09:25 +05
+Start testing: Dec 04 23:43 +05
 ----------------------------------------------------------
-1/50 Testing: Message.TextMessageCreation
-1/50 Test: Message.TextMessageCreation
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.TextMessageCreation" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Message.TextMessageCreation" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Message.TextMessageCreation
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Message
-[ RUN      ] Message.TextMessageCreation
-[       OK ] Message.TextMessageCreation (0 ms)
-[----------] 1 test from Message (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Message.TextMessageCreation" end time: Oct 24 09:25 +05
-"Message.TextMessageCreation" time elapsed: 00:00:00
-----------------------------------------------------------
-
-2/50 Testing: Message.SystemMessageCreation
-2/50 Test: Message.SystemMessageCreation
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.SystemMessageCreation" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Message.SystemMessageCreation" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Message.SystemMessageCreation
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Message
-[ RUN      ] Message.SystemMessageCreation
-[       OK ] Message.SystemMessageCreation (0 ms)
-[----------] 1 test from Message (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Message.SystemMessageCreation" end time: Oct 24 09:25 +05
-"Message.SystemMessageCreation" time elapsed: 00:00:00
-----------------------------------------------------------
-
-3/50 Testing: Message.ReactionMessageCreation
-3/50 Test: Message.ReactionMessageCreation
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.ReactionMessageCreation" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Message.ReactionMessageCreation" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Message.ReactionMessageCreation
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Message
-[ RUN      ] Message.ReactionMessageCreation
-[       OK ] Message.ReactionMessageCreation (0 ms)
-[----------] 1 test from Message (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Message.ReactionMessageCreation" end time: Oct 24 09:25 +05
-"Message.ReactionMessageCreation" time elapsed: 00:00:00
-----------------------------------------------------------
-
-4/50 Testing: Message.ReactionMessageTryReact
-4/50 Test: Message.ReactionMessageTryReact
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.ReactionMessageTryReact" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Message.ReactionMessageTryReact" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Message.ReactionMessageTryReact
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Message
-[ RUN      ] Message.ReactionMessageTryReact
-[       OK ] Message.ReactionMessageTryReact (0 ms)
-[----------] 1 test from Message (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Message.ReactionMessageTryReact" end time: Oct 24 09:25 +05
-"Message.ReactionMessageTryReact" time elapsed: 00:00:00
-----------------------------------------------------------
-
-5/50 Testing: Message.TextMessageTryReactFails
-5/50 Test: Message.TextMessageTryReactFails
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.TextMessageTryReactFails" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Message.TextMessageTryReactFails" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Message.TextMessageTryReactFails
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Message
-[ RUN      ] Message.TextMessageTryReactFails
-[       OK ] Message.TextMessageTryReactFails (0 ms)
-[----------] 1 test from Message (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Message.TextMessageTryReactFails" end time: Oct 24 09:25 +05
-"Message.TextMessageTryReactFails" time elapsed: 00:00:00
-----------------------------------------------------------
-
-6/50 Testing: Message.MoveDoesNotInvokeCopy
-6/50 Test: Message.MoveDoesNotInvokeCopy
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.MoveDoesNotInvokeCopy" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Message.MoveDoesNotInvokeCopy" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Message.MoveDoesNotInvokeCopy
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Message
-[ RUN      ] Message.MoveDoesNotInvokeCopy
-[       OK ] Message.MoveDoesNotInvokeCopy (0 ms)
-[----------] 1 test from Message (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Message.MoveDoesNotInvokeCopy" end time: Oct 24 09:25 +05
-"Message.MoveDoesNotInvokeCopy" time elapsed: 00:00:00
-----------------------------------------------------------
-
-7/50 Testing: Message.CopyInvokesCopyNotMove
-7/50 Test: Message.CopyInvokesCopyNotMove
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.CopyInvokesCopyNotMove" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Message.CopyInvokesCopyNotMove" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Message.CopyInvokesCopyNotMove
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Message
-[ RUN      ] Message.CopyInvokesCopyNotMove
-[       OK ] Message.CopyInvokesCopyNotMove (0 ms)
-[----------] 1 test from Message (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Message.CopyInvokesCopyNotMove" end time: Oct 24 09:25 +05
-"Message.CopyInvokesCopyNotMove" time elapsed: 00:00:00
-----------------------------------------------------------
-
-8/50 Testing: OwningBuffer.DefaultIsEmpty
-8/50 Test: OwningBuffer.DefaultIsEmpty
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=OwningBuffer.DefaultIsEmpty" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"OwningBuffer.DefaultIsEmpty" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = OwningBuffer.DefaultIsEmpty
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from OwningBuffer
-[ RUN      ] OwningBuffer.DefaultIsEmpty
-[       OK ] OwningBuffer.DefaultIsEmpty (0 ms)
-[----------] 1 test from OwningBuffer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"OwningBuffer.DefaultIsEmpty" end time: Oct 24 09:25 +05
-"OwningBuffer.DefaultIsEmpty" time elapsed: 00:00:00
-----------------------------------------------------------
-
-9/50 Testing: OwningBuffer.ConstructWithSize
-9/50 Test: OwningBuffer.ConstructWithSize
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=OwningBuffer.ConstructWithSize" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"OwningBuffer.ConstructWithSize" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = OwningBuffer.ConstructWithSize
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from OwningBuffer
-[ RUN      ] OwningBuffer.ConstructWithSize
-[       OK ] OwningBuffer.ConstructWithSize (0 ms)
-[----------] 1 test from OwningBuffer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"OwningBuffer.ConstructWithSize" end time: Oct 24 09:25 +05
-"OwningBuffer.ConstructWithSize" time elapsed: 00:00:00
-----------------------------------------------------------
-
-10/50 Testing: OwningBuffer.CopyProducesIndependentMemory
-10/50 Test: OwningBuffer.CopyProducesIndependentMemory
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=OwningBuffer.CopyProducesIndependentMemory" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"OwningBuffer.CopyProducesIndependentMemory" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = OwningBuffer.CopyProducesIndependentMemory
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from OwningBuffer
-[ RUN      ] OwningBuffer.CopyProducesIndependentMemory
-[       OK ] OwningBuffer.CopyProducesIndependentMemory (0 ms)
-[----------] 1 test from OwningBuffer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"OwningBuffer.CopyProducesIndependentMemory" end time: Oct 24 09:25 +05
-"OwningBuffer.CopyProducesIndependentMemory" time elapsed: 00:00:00
-----------------------------------------------------------
-
-11/50 Testing: OwningBuffer.CopyAssignmentProducesIndependentMemory
-11/50 Test: OwningBuffer.CopyAssignmentProducesIndependentMemory
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=OwningBuffer.CopyAssignmentProducesIndependentMemory" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"OwningBuffer.CopyAssignmentProducesIndependentMemory" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = OwningBuffer.CopyAssignmentProducesIndependentMemory
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from OwningBuffer
-[ RUN      ] OwningBuffer.CopyAssignmentProducesIndependentMemory
-[       OK ] OwningBuffer.CopyAssignmentProducesIndependentMemory (0 ms)
-[----------] 1 test from OwningBuffer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.01 sec
-----------------------------------------------------------
-Test Passed.
-"OwningBuffer.CopyAssignmentProducesIndependentMemory" end time: Oct 24 09:25 +05
-"OwningBuffer.CopyAssignmentProducesIndependentMemory" time elapsed: 00:00:00
-----------------------------------------------------------
-
-12/50 Testing: OwningBuffer.MoveLeavesSourceInValidState
-12/50 Test: OwningBuffer.MoveLeavesSourceInValidState
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=OwningBuffer.MoveLeavesSourceInValidState" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"OwningBuffer.MoveLeavesSourceInValidState" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = OwningBuffer.MoveLeavesSourceInValidState
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from OwningBuffer
-[ RUN      ] OwningBuffer.MoveLeavesSourceInValidState
-[       OK ] OwningBuffer.MoveLeavesSourceInValidState (0 ms)
-[----------] 1 test from OwningBuffer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"OwningBuffer.MoveLeavesSourceInValidState" end time: Oct 24 09:25 +05
-"OwningBuffer.MoveLeavesSourceInValidState" time elapsed: 00:00:00
-----------------------------------------------------------
-
-13/50 Testing: OwningBuffer.MoveAssignment
-13/50 Test: OwningBuffer.MoveAssignment
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=OwningBuffer.MoveAssignment" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"OwningBuffer.MoveAssignment" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = OwningBuffer.MoveAssignment
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from OwningBuffer
-[ RUN      ] OwningBuffer.MoveAssignment
-[       OK ] OwningBuffer.MoveAssignment (0 ms)
-[----------] 1 test from OwningBuffer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"OwningBuffer.MoveAssignment" end time: Oct 24 09:25 +05
-"OwningBuffer.MoveAssignment" time elapsed: 00:00:00
-----------------------------------------------------------
-
-14/50 Testing: OwningBuffer.SelfAssignmentDoesNotBreakObject
-14/50 Test: OwningBuffer.SelfAssignmentDoesNotBreakObject
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=OwningBuffer.SelfAssignmentDoesNotBreakObject" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"OwningBuffer.SelfAssignmentDoesNotBreakObject" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = OwningBuffer.SelfAssignmentDoesNotBreakObject
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from OwningBuffer
-[ RUN      ] OwningBuffer.SelfAssignmentDoesNotBreakObject
-[       OK ] OwningBuffer.SelfAssignmentDoesNotBreakObject (0 ms)
-[----------] 1 test from OwningBuffer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.01 sec
-----------------------------------------------------------
-Test Passed.
-"OwningBuffer.SelfAssignmentDoesNotBreakObject" end time: Oct 24 09:25 +05
-"OwningBuffer.SelfAssignmentDoesNotBreakObject" time elapsed: 00:00:00
-----------------------------------------------------------
-
-15/50 Testing: OwningBuffer.SwapWorks
-15/50 Test: OwningBuffer.SwapWorks
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=OwningBuffer.SwapWorks" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"OwningBuffer.SwapWorks" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = OwningBuffer.SwapWorks
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from OwningBuffer
-[ RUN      ] OwningBuffer.SwapWorks
-[       OK ] OwningBuffer.SwapWorks (0 ms)
-[----------] 1 test from OwningBuffer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.01 sec
-----------------------------------------------------------
-Test Passed.
-"OwningBuffer.SwapWorks" end time: Oct 24 09:25 +05
-"OwningBuffer.SwapWorks" time elapsed: 00:00:00
-----------------------------------------------------------
-
-16/50 Testing: ChatStore.CreateRoomIncreasesCount
-16/50 Test: ChatStore.CreateRoomIncreasesCount
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=ChatStore.CreateRoomIncreasesCount" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"ChatStore.CreateRoomIncreasesCount" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = ChatStore.CreateRoomIncreasesCount
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from ChatStore
-[ RUN      ] ChatStore.CreateRoomIncreasesCount
-[       OK ] ChatStore.CreateRoomIncreasesCount (0 ms)
-[----------] 1 test from ChatStore (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.01 sec
-----------------------------------------------------------
-Test Passed.
-"ChatStore.CreateRoomIncreasesCount" end time: Oct 24 09:25 +05
-"ChatStore.CreateRoomIncreasesCount" time elapsed: 00:00:00
-----------------------------------------------------------
-
-17/50 Testing: ChatStore.RoomReturnsNullptrForUnknown
-17/50 Test: ChatStore.RoomReturnsNullptrForUnknown
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=ChatStore.RoomReturnsNullptrForUnknown" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"ChatStore.RoomReturnsNullptrForUnknown" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = ChatStore.RoomReturnsNullptrForUnknown
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from ChatStore
-[ RUN      ] ChatStore.RoomReturnsNullptrForUnknown
-[       OK ] ChatStore.RoomReturnsNullptrForUnknown (0 ms)
-[----------] 1 test from ChatStore (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"ChatStore.RoomReturnsNullptrForUnknown" end time: Oct 24 09:25 +05
-"ChatStore.RoomReturnsNullptrForUnknown" time elapsed: 00:00:00
-----------------------------------------------------------
-
-18/50 Testing: ChatStore.RoomReturnsPointerForKnown
-18/50 Test: ChatStore.RoomReturnsPointerForKnown
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=ChatStore.RoomReturnsPointerForKnown" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"ChatStore.RoomReturnsPointerForKnown" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = ChatStore.RoomReturnsPointerForKnown
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from ChatStore
-[ RUN      ] ChatStore.RoomReturnsPointerForKnown
-[       OK ] ChatStore.RoomReturnsPointerForKnown (0 ms)
-[----------] 1 test from ChatStore (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.01 sec
-----------------------------------------------------------
-Test Passed.
-"ChatStore.RoomReturnsPointerForKnown" end time: Oct 24 09:25 +05
-"ChatStore.RoomReturnsPointerForKnown" time elapsed: 00:00:00
-----------------------------------------------------------
-
-19/50 Testing: ChatStore.AddMessageToRoom
-19/50 Test: ChatStore.AddMessageToRoom
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=ChatStore.AddMessageToRoom" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"ChatStore.AddMessageToRoom" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = ChatStore.AddMessageToRoom
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from ChatStore
-[ RUN      ] ChatStore.AddMessageToRoom
-[       OK ] ChatStore.AddMessageToRoom (0 ms)
-[----------] 1 test from ChatStore (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"ChatStore.AddMessageToRoom" end time: Oct 24 09:25 +05
-"ChatStore.AddMessageToRoom" time elapsed: 00:00:00
-----------------------------------------------------------
-
-20/50 Testing: ChatStore.CreateUserAndFind
-20/50 Test: ChatStore.CreateUserAndFind
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=ChatStore.CreateUserAndFind" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"ChatStore.CreateUserAndFind" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = ChatStore.CreateUserAndFind
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from ChatStore
-[ RUN      ] ChatStore.CreateUserAndFind
-[       OK ] ChatStore.CreateUserAndFind (0 ms)
-[----------] 1 test from ChatStore (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.01 sec
-----------------------------------------------------------
-Test Passed.
-"ChatStore.CreateUserAndFind" end time: Oct 24 09:25 +05
-"ChatStore.CreateUserAndFind" time elapsed: 00:00:00
-----------------------------------------------------------
-
-21/50 Testing: ChatStore.RemoveUser
-21/50 Test: ChatStore.RemoveUser
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=ChatStore.RemoveUser" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"ChatStore.RemoveUser" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = ChatStore.RemoveUser
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from ChatStore
-[ RUN      ] ChatStore.RemoveUser
-[       OK ] ChatStore.RemoveUser (0 ms)
-[----------] 1 test from ChatStore (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"ChatStore.RemoveUser" end time: Oct 24 09:25 +05
-"ChatStore.RemoveUser" time elapsed: 00:00:00
-----------------------------------------------------------
-
-22/50 Testing: Lexer.EmptyInput
-22/50 Test: Lexer.EmptyInput
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.EmptyInput" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Lexer.EmptyInput" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Lexer.EmptyInput
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Lexer
-[ RUN      ] Lexer.EmptyInput
-[       OK ] Lexer.EmptyInput (0 ms)
-[----------] 1 test from Lexer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.01 sec
-----------------------------------------------------------
-Test Passed.
-"Lexer.EmptyInput" end time: Oct 24 09:25 +05
-"Lexer.EmptyInput" time elapsed: 00:00:00
-----------------------------------------------------------
-
-23/50 Testing: Lexer.SingleToken
-23/50 Test: Lexer.SingleToken
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.SingleToken" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Lexer.SingleToken" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Lexer.SingleToken
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Lexer
-[ RUN      ] Lexer.SingleToken
-[       OK ] Lexer.SingleToken (0 ms)
-[----------] 1 test from Lexer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Lexer.SingleToken" end time: Oct 24 09:25 +05
-"Lexer.SingleToken" time elapsed: 00:00:00
-----------------------------------------------------------
-
-24/50 Testing: Lexer.MultipleTokens
-24/50 Test: Lexer.MultipleTokens
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.MultipleTokens" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Lexer.MultipleTokens" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Lexer.MultipleTokens
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Lexer
-[ RUN      ] Lexer.MultipleTokens
-[       OK ] Lexer.MultipleTokens (0 ms)
-[----------] 1 test from Lexer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Lexer.MultipleTokens" end time: Oct 24 09:25 +05
-"Lexer.MultipleTokens" time elapsed: 00:00:00
-----------------------------------------------------------
-
-25/50 Testing: Lexer.ExtraSpaces
-25/50 Test: Lexer.ExtraSpaces
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.ExtraSpaces" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Lexer.ExtraSpaces" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Lexer.ExtraSpaces
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Lexer
-[ RUN      ] Lexer.ExtraSpaces
-[       OK ] Lexer.ExtraSpaces (0 ms)
-[----------] 1 test from Lexer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Lexer.ExtraSpaces" end time: Oct 24 09:25 +05
-"Lexer.ExtraSpaces" time elapsed: 00:00:00
-----------------------------------------------------------
-
-26/50 Testing: Lexer.QuotedString
-26/50 Test: Lexer.QuotedString
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.QuotedString" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Lexer.QuotedString" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Lexer.QuotedString
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Lexer
-[ RUN      ] Lexer.QuotedString
-[       OK ] Lexer.QuotedString (0 ms)
-[----------] 1 test from Lexer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Lexer.QuotedString" end time: Oct 24 09:25 +05
-"Lexer.QuotedString" time elapsed: 00:00:00
-----------------------------------------------------------
-
-27/50 Testing: Lexer.QuotedStringWithSpaces
-27/50 Test: Lexer.QuotedStringWithSpaces
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.QuotedStringWithSpaces" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Lexer.QuotedStringWithSpaces" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Lexer.QuotedStringWithSpaces
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Lexer
-[ RUN      ] Lexer.QuotedStringWithSpaces
-[       OK ] Lexer.QuotedStringWithSpaces (0 ms)
-[----------] 1 test from Lexer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Lexer.QuotedStringWithSpaces" end time: Oct 24 09:25 +05
-"Lexer.QuotedStringWithSpaces" time elapsed: 00:00:00
-----------------------------------------------------------
-
-28/50 Testing: Lexer.MsgRestOfLine
-28/50 Test: Lexer.MsgRestOfLine
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.MsgRestOfLine" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Lexer.MsgRestOfLine" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Lexer.MsgRestOfLine
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Lexer
-[ RUN      ] Lexer.MsgRestOfLine
-[       OK ] Lexer.MsgRestOfLine (0 ms)
-[----------] 1 test from Lexer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.01 sec
-----------------------------------------------------------
-Test Passed.
-"Lexer.MsgRestOfLine" end time: Oct 24 09:25 +05
-"Lexer.MsgRestOfLine" time elapsed: 00:00:00
-----------------------------------------------------------
-
-29/50 Testing: Lexer.NoStringAllocations
-29/50 Test: Lexer.NoStringAllocations
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.NoStringAllocations" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Lexer.NoStringAllocations" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Lexer.NoStringAllocations
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Lexer
-[ RUN      ] Lexer.NoStringAllocations
-[       OK ] Lexer.NoStringAllocations (0 ms)
-[----------] 1 test from Lexer (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Lexer.NoStringAllocations" end time: Oct 24 09:25 +05
-"Lexer.NoStringAllocations" time elapsed: 00:00:00
-----------------------------------------------------------
-
-30/50 Testing: Dangling.TokenizeOnTemporaryStringIsDangerous
-30/50 Test: Dangling.TokenizeOnTemporaryStringIsDangerous
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Dangling.TokenizeOnTemporaryStringIsDangerous" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Dangling.TokenizeOnTemporaryStringIsDangerous" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Dangling.TokenizeOnTemporaryStringIsDangerous
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Dangling
-[ RUN      ] Dangling.TokenizeOnTemporaryStringIsDangerous
-[       OK ] Dangling.TokenizeOnTemporaryStringIsDangerous (0 ms)
-[----------] 1 test from Dangling (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Dangling.TokenizeOnTemporaryStringIsDangerous" end time: Oct 24 09:25 +05
-"Dangling.TokenizeOnTemporaryStringIsDangerous" time elapsed: 00:00:00
-----------------------------------------------------------
-
-31/50 Testing: Dangling.ParseResultSurvivesInputString
-31/50 Test: Dangling.ParseResultSurvivesInputString
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Dangling.ParseResultSurvivesInputString" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Dangling.ParseResultSurvivesInputString" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Dangling.ParseResultSurvivesInputString
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Dangling
-[ RUN      ] Dangling.ParseResultSurvivesInputString
-[       OK ] Dangling.ParseResultSurvivesInputString (0 ms)
-[----------] 1 test from Dangling (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Dangling.ParseResultSurvivesInputString" end time: Oct 24 09:25 +05
-"Dangling.ParseResultSurvivesInputString" time elapsed: 00:00:00
-----------------------------------------------------------
-
-32/50 Testing: Concepts.NickLikeAcceptsValidTypes
-32/50 Test: Concepts.NickLikeAcceptsValidTypes
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Concepts.NickLikeAcceptsValidTypes" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Concepts.NickLikeAcceptsValidTypes" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Concepts.NickLikeAcceptsValidTypes
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Concepts
-[ RUN      ] Concepts.NickLikeAcceptsValidTypes
-[       OK ] Concepts.NickLikeAcceptsValidTypes (0 ms)
-[----------] 1 test from Concepts (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Concepts.NickLikeAcceptsValidTypes" end time: Oct 24 09:25 +05
-"Concepts.NickLikeAcceptsValidTypes" time elapsed: 00:00:00
-----------------------------------------------------------
-
-33/50 Testing: Concepts.MessageIsSerializable
-33/50 Test: Concepts.MessageIsSerializable
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Concepts.MessageIsSerializable" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Concepts.MessageIsSerializable" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Concepts.MessageIsSerializable
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Concepts
-[ RUN      ] Concepts.MessageIsSerializable
-[       OK ] Concepts.MessageIsSerializable (0 ms)
-[----------] 1 test from Concepts (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Concepts.MessageIsSerializable" end time: Oct 24 09:25 +05
-"Concepts.MessageIsSerializable" time elapsed: 00:00:00
-----------------------------------------------------------
-
-34/50 Testing: Ranges.HistoryPipelineIsLazy
-34/50 Test: Ranges.HistoryPipelineIsLazy
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Ranges.HistoryPipelineIsLazy" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Ranges.HistoryPipelineIsLazy" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Ranges.HistoryPipelineIsLazy
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Ranges
-[ RUN      ] Ranges.HistoryPipelineIsLazy
-[       OK ] Ranges.HistoryPipelineIsLazy (0 ms)
-[----------] 1 test from Ranges (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Ranges.HistoryPipelineIsLazy" end time: Oct 24 09:25 +05
-"Ranges.HistoryPipelineIsLazy" time elapsed: 00:00:00
-----------------------------------------------------------
-
-35/50 Testing: Ranges.SortWithProjection
-35/50 Test: Ranges.SortWithProjection
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Ranges.SortWithProjection" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Ranges.SortWithProjection" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Ranges.SortWithProjection
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Ranges
-[ RUN      ] Ranges.SortWithProjection
-[       OK ] Ranges.SortWithProjection (0 ms)
-[----------] 1 test from Ranges (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Ranges.SortWithProjection" end time: Oct 24 09:25 +05
-"Ranges.SortWithProjection" time elapsed: 00:00:00
-----------------------------------------------------------
-
-36/50 Testing: MessageId.DefaultSpaceshipOperator
-36/50 Test: MessageId.DefaultSpaceshipOperator
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=MessageId.DefaultSpaceshipOperator" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"MessageId.DefaultSpaceshipOperator" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = MessageId.DefaultSpaceshipOperator
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from MessageId
-[ RUN      ] MessageId.DefaultSpaceshipOperator
-[       OK ] MessageId.DefaultSpaceshipOperator (0 ms)
-[----------] 1 test from MessageId (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"MessageId.DefaultSpaceshipOperator" end time: Oct 24 09:25 +05
-"MessageId.DefaultSpaceshipOperator" time elapsed: 00:00:00
-----------------------------------------------------------
-
-37/50 Testing: MessageId.ComparisonWithDifferentSeq
-37/50 Test: MessageId.ComparisonWithDifferentSeq
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=MessageId.ComparisonWithDifferentSeq" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"MessageId.ComparisonWithDifferentSeq" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = MessageId.ComparisonWithDifferentSeq
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from MessageId
-[ RUN      ] MessageId.ComparisonWithDifferentSeq
-[       OK ] MessageId.ComparisonWithDifferentSeq (0 ms)
-[----------] 1 test from MessageId (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"MessageId.ComparisonWithDifferentSeq" end time: Oct 24 09:25 +05
-"MessageId.ComparisonWithDifferentSeq" time elapsed: 00:00:00
-----------------------------------------------------------
-
-38/50 Testing: DanglingRange.DemonstratingTheTrap
-38/50 Test: DanglingRange.DemonstratingTheTrap
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=DanglingRange.DemonstratingTheTrap" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"DanglingRange.DemonstratingTheTrap" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = DanglingRange.DemonstratingTheTrap
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from DanglingRange
-[ RUN      ] DanglingRange.DemonstratingTheTrap
-[       OK ] DanglingRange.DemonstratingTheTrap (0 ms)
-[----------] 1 test from DanglingRange (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"DanglingRange.DemonstratingTheTrap" end time: Oct 24 09:25 +05
-"DanglingRange.DemonstratingTheTrap" time elapsed: 00:00:00
-----------------------------------------------------------
-
-39/50 Testing: Convert.StringView
-39/50 Test: Convert.StringView
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Convert.StringView" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Convert.StringView" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Convert.StringView
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Convert
-[ RUN      ] Convert.StringView
-[       OK ] Convert.StringView (0 ms)
-[----------] 1 test from Convert (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Convert.StringView" end time: Oct 24 09:25 +05
-"Convert.StringView" time elapsed: 00:00:00
-----------------------------------------------------------
-
-40/50 Testing: Convert.String
-40/50 Test: Convert.String
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Convert.String" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Convert.String" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Convert.String
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Convert
-[ RUN      ] Convert.String
-[       OK ] Convert.String (0 ms)
-[----------] 1 test from Convert (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Convert.String" end time: Oct 24 09:25 +05
-"Convert.String" time elapsed: 00:00:00
-----------------------------------------------------------
-
-41/50 Testing: Convert.Int
-41/50 Test: Convert.Int
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Convert.Int" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Convert.Int" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Convert.Int
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Convert
-[ RUN      ] Convert.Int
-[       OK ] Convert.Int (0 ms)
-[----------] 1 test from Convert (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Convert.Int" end time: Oct 24 09:25 +05
-"Convert.Int" time elapsed: 00:00:00
-----------------------------------------------------------
-
-42/50 Testing: Convert.Double
-42/50 Test: Convert.Double
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Convert.Double" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Convert.Double" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Convert.Double
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Convert
-[ RUN      ] Convert.Double
-[       OK ] Convert.Double (0 ms)
-[----------] 1 test from Convert (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Convert.Double" end time: Oct 24 09:25 +05
-"Convert.Double" time elapsed: 00:00:00
-----------------------------------------------------------
-
-43/50 Testing: Convert.RoomName
-43/50 Test: Convert.RoomName
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Convert.RoomName" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Convert.RoomName" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Convert.RoomName
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Convert
-[ RUN      ] Convert.RoomName
-[       OK ] Convert.RoomName (0 ms)
-[----------] 1 test from Convert (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Convert.RoomName" end time: Oct 24 09:25 +05
-"Convert.RoomName" time elapsed: 00:00:00
-----------------------------------------------------------
-
-44/50 Testing: Convert.RoomNameWithoutHash
-44/50 Test: Convert.RoomNameWithoutHash
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Convert.RoomNameWithoutHash" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Convert.RoomNameWithoutHash" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Convert.RoomNameWithoutHash
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Convert
-[ RUN      ] Convert.RoomNameWithoutHash
-[       OK ] Convert.RoomNameWithoutHash (0 ms)
-[----------] 1 test from Convert (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Convert.RoomNameWithoutHash" end time: Oct 24 09:25 +05
-"Convert.RoomNameWithoutHash" time elapsed: 00:00:00
-----------------------------------------------------------
-
-45/50 Testing: Convert.InvalidNumber
-45/50 Test: Convert.InvalidNumber
-Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Convert.InvalidNumber" "--gtest_also_run_disabled_tests"
-Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"Convert.InvalidNumber" start time: Oct 24 09:25 +05
-Output:
-----------------------------------------------------------
-Running main() from ./googletest/src/gtest_main.cc
-Note: Google Test filter = Convert.InvalidNumber
-[==========] Running 1 test from 1 test suite.
-[----------] Global test environment set-up.
-[----------] 1 test from Convert
-[ RUN      ] Convert.InvalidNumber
-[       OK ] Convert.InvalidNumber (0 ms)
-[----------] 1 test from Convert (0 ms total)
-
-[----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
-[  PASSED  ] 1 test.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"Convert.InvalidNumber" end time: Oct 24 09:25 +05
-"Convert.InvalidNumber" time elapsed: 00:00:00
-----------------------------------------------------------
-
-46/50 Testing: CommandRegistry.RegisterAndExecute
-46/50 Test: CommandRegistry.RegisterAndExecute
+1/107 Testing: CommandRegistry.RegisterAndExecute
+1/107 Test: CommandRegistry.RegisterAndExecute
 Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=CommandRegistry.RegisterAndExecute" "--gtest_also_run_disabled_tests"
 Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"CommandRegistry.RegisterAndExecute" start time: Oct 24 09:25 +05
+"CommandRegistry.RegisterAndExecute" start time: Dec 04 23:43 +05
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1238,15 +23,15 @@ Note: Google Test filter = CommandRegistry.RegisterAndExecute
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"CommandRegistry.RegisterAndExecute" end time: Oct 24 09:25 +05
+"CommandRegistry.RegisterAndExecute" end time: Dec 04 23:43 +05
 "CommandRegistry.RegisterAndExecute" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-47/50 Testing: CommandRegistry.WrongArity
-47/50 Test: CommandRegistry.WrongArity
+2/107 Testing: CommandRegistry.WrongArity
+2/107 Test: CommandRegistry.WrongArity
 Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=CommandRegistry.WrongArity" "--gtest_also_run_disabled_tests"
 Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"CommandRegistry.WrongArity" start time: Oct 24 09:25 +05
+"CommandRegistry.WrongArity" start time: Dec 04 23:43 +05
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1265,15 +50,15 @@ Note: Google Test filter = CommandRegistry.WrongArity
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"CommandRegistry.WrongArity" end time: Oct 24 09:25 +05
+"CommandRegistry.WrongArity" end time: Dec 04 23:43 +05
 "CommandRegistry.WrongArity" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-48/50 Testing: CommandRegistry.UnknownCommand
-48/50 Test: CommandRegistry.UnknownCommand
+3/107 Testing: CommandRegistry.UnknownCommand
+3/107 Test: CommandRegistry.UnknownCommand
 Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=CommandRegistry.UnknownCommand" "--gtest_also_run_disabled_tests"
 Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"CommandRegistry.UnknownCommand" start time: Oct 24 09:25 +05
+"CommandRegistry.UnknownCommand" start time: Dec 04 23:43 +05
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1292,15 +77,15 @@ Note: Google Test filter = CommandRegistry.UnknownCommand
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"CommandRegistry.UnknownCommand" end time: Oct 24 09:25 +05
+"CommandRegistry.UnknownCommand" end time: Dec 04 23:43 +05
 "CommandRegistry.UnknownCommand" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-49/50 Testing: CommandRegistry.MultipleArguments
-49/50 Test: CommandRegistry.MultipleArguments
+4/107 Testing: CommandRegistry.MultipleArguments
+4/107 Test: CommandRegistry.MultipleArguments
 Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=CommandRegistry.MultipleArguments" "--gtest_also_run_disabled_tests"
 Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"CommandRegistry.MultipleArguments" start time: Oct 24 09:25 +05
+"CommandRegistry.MultipleArguments" start time: Dec 04 23:43 +05
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1319,32 +104,2787 @@ Note: Google Test filter = CommandRegistry.MultipleArguments
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"CommandRegistry.MultipleArguments" end time: Oct 24 09:25 +05
+"CommandRegistry.MultipleArguments" end time: Dec 04 23:43 +05
 "CommandRegistry.MultipleArguments" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-50/50 Testing: compile_fail_test
-50/50 Test: compile_fail_test
-Command: "/usr/bin/cmake" "--build" "/home/apal/Рабочий стол/Learning_cpp/build" "--target" "chat_compile_fail_test"
+5/107 Testing: Concepts.NickLikeAcceptsValidTypes
+5/107 Test: Concepts.NickLikeAcceptsValidTypes
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Concepts.NickLikeAcceptsValidTypes" "--gtest_also_run_disabled_tests"
 Directory: /home/apal/Рабочий стол/Learning_cpp/build
-"compile_fail_test" start time: Oct 24 09:25 +05
+"Concepts.NickLikeAcceptsValidTypes" start time: Dec 04 23:43 +05
 Output:
 ----------------------------------------------------------
-[ 75%] Built target chat_core
-[ 87%] Building CXX object CMakeFiles/chat_compile_fail_test.dir/tests/test_compile_fail.cpp.o
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Concepts.NickLikeAcceptsValidTypes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Concepts
+[ RUN      ] Concepts.NickLikeAcceptsValidTypes
+[       OK ] Concepts.NickLikeAcceptsValidTypes (0 ms)
+[----------] 1 test from Concepts (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Concepts.NickLikeAcceptsValidTypes" end time: Dec 04 23:43 +05
+"Concepts.NickLikeAcceptsValidTypes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/107 Testing: Concepts.MessageIsSerializable
+6/107 Test: Concepts.MessageIsSerializable
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Concepts.MessageIsSerializable" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Concepts.MessageIsSerializable" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Concepts.MessageIsSerializable
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Concepts
+[ RUN      ] Concepts.MessageIsSerializable
+[       OK ] Concepts.MessageIsSerializable (0 ms)
+[----------] 1 test from Concepts (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Concepts.MessageIsSerializable" end time: Dec 04 23:43 +05
+"Concepts.MessageIsSerializable" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/107 Testing: Convert.StringView
+7/107 Test: Convert.StringView
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Convert.StringView" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Convert.StringView" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Convert.StringView
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Convert
+[ RUN      ] Convert.StringView
+[       OK ] Convert.StringView (0 ms)
+[----------] 1 test from Convert (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Convert.StringView" end time: Dec 04 23:43 +05
+"Convert.StringView" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/107 Testing: Convert.String
+8/107 Test: Convert.String
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Convert.String" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Convert.String" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Convert.String
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Convert
+[ RUN      ] Convert.String
+[       OK ] Convert.String (0 ms)
+[----------] 1 test from Convert (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Convert.String" end time: Dec 04 23:43 +05
+"Convert.String" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/107 Testing: Convert.Int
+9/107 Test: Convert.Int
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Convert.Int" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Convert.Int" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Convert.Int
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Convert
+[ RUN      ] Convert.Int
+[       OK ] Convert.Int (0 ms)
+[----------] 1 test from Convert (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Convert.Int" end time: Dec 04 23:43 +05
+"Convert.Int" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/107 Testing: Convert.Double
+10/107 Test: Convert.Double
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Convert.Double" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Convert.Double" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Convert.Double
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Convert
+[ RUN      ] Convert.Double
+[       OK ] Convert.Double (0 ms)
+[----------] 1 test from Convert (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Convert.Double" end time: Dec 04 23:43 +05
+"Convert.Double" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/107 Testing: Convert.RoomName
+11/107 Test: Convert.RoomName
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Convert.RoomName" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Convert.RoomName" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Convert.RoomName
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Convert
+[ RUN      ] Convert.RoomName
+[       OK ] Convert.RoomName (0 ms)
+[----------] 1 test from Convert (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Convert.RoomName" end time: Dec 04 23:43 +05
+"Convert.RoomName" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/107 Testing: Convert.RoomNameWithoutHash
+12/107 Test: Convert.RoomNameWithoutHash
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Convert.RoomNameWithoutHash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Convert.RoomNameWithoutHash" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Convert.RoomNameWithoutHash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Convert
+[ RUN      ] Convert.RoomNameWithoutHash
+[       OK ] Convert.RoomNameWithoutHash (0 ms)
+[----------] 1 test from Convert (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Convert.RoomNameWithoutHash" end time: Dec 04 23:43 +05
+"Convert.RoomNameWithoutHash" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/107 Testing: Convert.InvalidNumber
+13/107 Test: Convert.InvalidNumber
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Convert.InvalidNumber" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Convert.InvalidNumber" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Convert.InvalidNumber
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Convert
+[ RUN      ] Convert.InvalidNumber
+[       OK ] Convert.InvalidNumber (0 ms)
+[----------] 1 test from Convert (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Convert.InvalidNumber" end time: Dec 04 23:43 +05
+"Convert.InvalidNumber" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/107 Testing: Dangling.TokenizeOnTemporaryStringIsDangerous
+14/107 Test: Dangling.TokenizeOnTemporaryStringIsDangerous
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Dangling.TokenizeOnTemporaryStringIsDangerous" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Dangling.TokenizeOnTemporaryStringIsDangerous" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Dangling.TokenizeOnTemporaryStringIsDangerous
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Dangling
+[ RUN      ] Dangling.TokenizeOnTemporaryStringIsDangerous
+[       OK ] Dangling.TokenizeOnTemporaryStringIsDangerous (0 ms)
+[----------] 1 test from Dangling (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Dangling.TokenizeOnTemporaryStringIsDangerous" end time: Dec 04 23:43 +05
+"Dangling.TokenizeOnTemporaryStringIsDangerous" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/107 Testing: Dangling.ParseResultSurvivesInputString
+15/107 Test: Dangling.ParseResultSurvivesInputString
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Dangling.ParseResultSurvivesInputString" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Dangling.ParseResultSurvivesInputString" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Dangling.ParseResultSurvivesInputString
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Dangling
+[ RUN      ] Dangling.ParseResultSurvivesInputString
+[       OK ] Dangling.ParseResultSurvivesInputString (0 ms)
+[----------] 1 test from Dangling (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Dangling.ParseResultSurvivesInputString" end time: Dec 04 23:43 +05
+"Dangling.ParseResultSurvivesInputString" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/107 Testing: DanglingRange.DemonstratingTheTrap
+16/107 Test: DanglingRange.DemonstratingTheTrap
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=DanglingRange.DemonstratingTheTrap" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"DanglingRange.DemonstratingTheTrap" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = DanglingRange.DemonstratingTheTrap
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DanglingRange
+[ RUN      ] DanglingRange.DemonstratingTheTrap
+[       OK ] DanglingRange.DemonstratingTheTrap (0 ms)
+[----------] 1 test from DanglingRange (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"DanglingRange.DemonstratingTheTrap" end time: Dec 04 23:43 +05
+"DanglingRange.DemonstratingTheTrap" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/107 Testing: Deadlock.BroadcastDoesNotDeadlock
+17/107 Test: Deadlock.BroadcastDoesNotDeadlock
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Deadlock.BroadcastDoesNotDeadlock" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Deadlock.BroadcastDoesNotDeadlock" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Deadlock.BroadcastDoesNotDeadlock
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Deadlock
+[ RUN      ] Deadlock.BroadcastDoesNotDeadlock
+[       OK ] Deadlock.BroadcastDoesNotDeadlock (10 ms)
+[----------] 1 test from Deadlock (10 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (10 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Deadlock.BroadcastDoesNotDeadlock" end time: Dec 04 23:43 +05
+"Deadlock.BroadcastDoesNotDeadlock" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/107 Testing: Deadlock.SameShardDoesNotDoubleLock
+18/107 Test: Deadlock.SameShardDoesNotDoubleLock
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Deadlock.SameShardDoesNotDoubleLock" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Deadlock.SameShardDoesNotDoubleLock" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Deadlock.SameShardDoesNotDoubleLock
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Deadlock
+[ RUN      ] Deadlock.SameShardDoesNotDoubleLock
+[       OK ] Deadlock.SameShardDoesNotDoubleLock (10 ms)
+[----------] 1 test from Deadlock (10 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (10 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Deadlock.SameShardDoesNotDoubleLock" end time: Dec 04 23:43 +05
+"Deadlock.SameShardDoesNotDoubleLock" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/107 Testing: Fnv1a.DifferentStringsDifferentHashes
+19/107 Test: Fnv1a.DifferentStringsDifferentHashes
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Fnv1a.DifferentStringsDifferentHashes" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Fnv1a.DifferentStringsDifferentHashes" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Fnv1a.DifferentStringsDifferentHashes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fnv1a
+[ RUN      ] Fnv1a.DifferentStringsDifferentHashes
+[       OK ] Fnv1a.DifferentStringsDifferentHashes (0 ms)
+[----------] 1 test from Fnv1a (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Fnv1a.DifferentStringsDifferentHashes" end time: Dec 04 23:43 +05
+"Fnv1a.DifferentStringsDifferentHashes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/107 Testing: Fnv1a.EmptyString
+20/107 Test: Fnv1a.EmptyString
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Fnv1a.EmptyString" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Fnv1a.EmptyString" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Fnv1a.EmptyString
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fnv1a
+[ RUN      ] Fnv1a.EmptyString
+[       OK ] Fnv1a.EmptyString (0 ms)
+[----------] 1 test from Fnv1a (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Fnv1a.EmptyString" end time: Dec 04 23:43 +05
+"Fnv1a.EmptyString" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/107 Testing: BadHash.AnagramsCollide
+21/107 Test: BadHash.AnagramsCollide
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=BadHash.AnagramsCollide" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"BadHash.AnagramsCollide" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = BadHash.AnagramsCollide
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BadHash
+[ RUN      ] BadHash.AnagramsCollide
+[       OK ] BadHash.AnagramsCollide (0 ms)
+[----------] 1 test from BadHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BadHash.AnagramsCollide" end time: Dec 04 23:43 +05
+"BadHash.AnagramsCollide" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/107 Testing: BadHash.SameLengthCollisions
+22/107 Test: BadHash.SameLengthCollisions
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=BadHash.SameLengthCollisions" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"BadHash.SameLengthCollisions" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = BadHash.SameLengthCollisions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BadHash
+[ RUN      ] BadHash.SameLengthCollisions
+[       OK ] BadHash.SameLengthCollisions (0 ms)
+[----------] 1 test from BadHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BadHash.SameLengthCollisions" end time: Dec 04 23:43 +05
+"BadHash.SameLengthCollisions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/107 Testing: HashTable.EmptyOnConstruction
+23/107 Test: HashTable.EmptyOnConstruction
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=HashTable.EmptyOnConstruction" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"HashTable.EmptyOnConstruction" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = HashTable.EmptyOnConstruction
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HashTable
+[ RUN      ] HashTable.EmptyOnConstruction
+[       OK ] HashTable.EmptyOnConstruction (0 ms)
+[----------] 1 test from HashTable (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HashTable.EmptyOnConstruction" end time: Dec 04 23:43 +05
+"HashTable.EmptyOnConstruction" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/107 Testing: HashTable.TryEmplaceInserts
+24/107 Test: HashTable.TryEmplaceInserts
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=HashTable.TryEmplaceInserts" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"HashTable.TryEmplaceInserts" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = HashTable.TryEmplaceInserts
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HashTable
+[ RUN      ] HashTable.TryEmplaceInserts
+[       OK ] HashTable.TryEmplaceInserts (0 ms)
+[----------] 1 test from HashTable (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HashTable.TryEmplaceInserts" end time: Dec 04 23:43 +05
+"HashTable.TryEmplaceInserts" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/107 Testing: HashTable.TryEmplaceDoesNotDuplicate
+25/107 Test: HashTable.TryEmplaceDoesNotDuplicate
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=HashTable.TryEmplaceDoesNotDuplicate" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"HashTable.TryEmplaceDoesNotDuplicate" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = HashTable.TryEmplaceDoesNotDuplicate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HashTable
+[ RUN      ] HashTable.TryEmplaceDoesNotDuplicate
+[       OK ] HashTable.TryEmplaceDoesNotDuplicate (0 ms)
+[----------] 1 test from HashTable (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HashTable.TryEmplaceDoesNotDuplicate" end time: Dec 04 23:43 +05
+"HashTable.TryEmplaceDoesNotDuplicate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/107 Testing: HashTable.FindReturnsPointer
+26/107 Test: HashTable.FindReturnsPointer
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=HashTable.FindReturnsPointer" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"HashTable.FindReturnsPointer" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = HashTable.FindReturnsPointer
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HashTable
+[ RUN      ] HashTable.FindReturnsPointer
+[       OK ] HashTable.FindReturnsPointer (0 ms)
+[----------] 1 test from HashTable (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HashTable.FindReturnsPointer" end time: Dec 04 23:43 +05
+"HashTable.FindReturnsPointer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/107 Testing: HashTable.EraseRemovesElement
+27/107 Test: HashTable.EraseRemovesElement
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=HashTable.EraseRemovesElement" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"HashTable.EraseRemovesElement" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = HashTable.EraseRemovesElement
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HashTable
+[ RUN      ] HashTable.EraseRemovesElement
+[       OK ] HashTable.EraseRemovesElement (0 ms)
+[----------] 1 test from HashTable (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HashTable.EraseRemovesElement" end time: Dec 04 23:43 +05
+"HashTable.EraseRemovesElement" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/107 Testing: HashTable.RehashOnLoadFactor
+28/107 Test: HashTable.RehashOnLoadFactor
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=HashTable.RehashOnLoadFactor" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"HashTable.RehashOnLoadFactor" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = HashTable.RehashOnLoadFactor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HashTable
+[ RUN      ] HashTable.RehashOnLoadFactor
+[       OK ] HashTable.RehashOnLoadFactor (0 ms)
+[----------] 1 test from HashTable (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HashTable.RehashOnLoadFactor" end time: Dec 04 23:43 +05
+"HashTable.RehashOnLoadFactor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/107 Testing: HashTable.ForEachKey
+29/107 Test: HashTable.ForEachKey
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=HashTable.ForEachKey" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"HashTable.ForEachKey" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = HashTable.ForEachKey
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HashTable
+[ RUN      ] HashTable.ForEachKey
+[       OK ] HashTable.ForEachKey (0 ms)
+[----------] 1 test from HashTable (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HashTable.ForEachKey" end time: Dec 04 23:43 +05
+"HashTable.ForEachKey" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/107 Testing: HistoryIterator.EmptyRange
+30/107 Test: HistoryIterator.EmptyRange
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=HistoryIterator.EmptyRange" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"HistoryIterator.EmptyRange" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = HistoryIterator.EmptyRange
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HistoryIterator
+[ RUN      ] HistoryIterator.EmptyRange
+[       OK ] HistoryIterator.EmptyRange (0 ms)
+[----------] 1 test from HistoryIterator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HistoryIterator.EmptyRange" end time: Dec 04 23:43 +05
+"HistoryIterator.EmptyRange" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/107 Testing: HistoryIterator.IterateOverFullBuffer
+31/107 Test: HistoryIterator.IterateOverFullBuffer
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=HistoryIterator.IterateOverFullBuffer" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"HistoryIterator.IterateOverFullBuffer" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = HistoryIterator.IterateOverFullBuffer
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HistoryIterator
+[ RUN      ] HistoryIterator.IterateOverFullBuffer
+[       OK ] HistoryIterator.IterateOverFullBuffer (0 ms)
+[----------] 1 test from HistoryIterator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HistoryIterator.IterateOverFullBuffer" end time: Dec 04 23:43 +05
+"HistoryIterator.IterateOverFullBuffer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/107 Testing: HistoryIterator.IterateAfterEviction
+32/107 Test: HistoryIterator.IterateAfterEviction
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=HistoryIterator.IterateAfterEviction" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"HistoryIterator.IterateAfterEviction" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = HistoryIterator.IterateAfterEviction
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HistoryIterator
+[ RUN      ] HistoryIterator.IterateAfterEviction
+[       OK ] HistoryIterator.IterateAfterEviction (0 ms)
+[----------] 1 test from HistoryIterator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HistoryIterator.IterateAfterEviction" end time: Dec 04 23:43 +05
+"HistoryIterator.IterateAfterEviction" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/107 Testing: HistoryIterator.WorksWithSTLAlgorithms
+33/107 Test: HistoryIterator.WorksWithSTLAlgorithms
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=HistoryIterator.WorksWithSTLAlgorithms" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"HistoryIterator.WorksWithSTLAlgorithms" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = HistoryIterator.WorksWithSTLAlgorithms
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HistoryIterator
+[ RUN      ] HistoryIterator.WorksWithSTLAlgorithms
+[       OK ] HistoryIterator.WorksWithSTLAlgorithms (0 ms)
+[----------] 1 test from HistoryIterator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HistoryIterator.WorksWithSTLAlgorithms" end time: Dec 04 23:43 +05
+"HistoryIterator.WorksWithSTLAlgorithms" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/107 Testing: HistoryIterator.ConstIterator
+34/107 Test: HistoryIterator.ConstIterator
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=HistoryIterator.ConstIterator" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"HistoryIterator.ConstIterator" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = HistoryIterator.ConstIterator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HistoryIterator
+[ RUN      ] HistoryIterator.ConstIterator
+[       OK ] HistoryIterator.ConstIterator (0 ms)
+[----------] 1 test from HistoryIterator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"HistoryIterator.ConstIterator" end time: Dec 04 23:43 +05
+"HistoryIterator.ConstIterator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/107 Testing: Invalidation.EraseDuringIterationIsDangerous
+35/107 Test: Invalidation.EraseDuringIterationIsDangerous
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Invalidation.EraseDuringIterationIsDangerous" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Invalidation.EraseDuringIterationIsDangerous" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Invalidation.EraseDuringIterationIsDangerous
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Invalidation
+[ RUN      ] Invalidation.EraseDuringIterationIsDangerous
+[       OK ] Invalidation.EraseDuringIterationIsDangerous (0 ms)
+[----------] 1 test from Invalidation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Invalidation.EraseDuringIterationIsDangerous" end time: Dec 04 23:43 +05
+"Invalidation.EraseDuringIterationIsDangerous" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/107 Testing: Invalidation.RingBufferInvalidationOnPushBack
+36/107 Test: Invalidation.RingBufferInvalidationOnPushBack
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Invalidation.RingBufferInvalidationOnPushBack" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Invalidation.RingBufferInvalidationOnPushBack" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Invalidation.RingBufferInvalidationOnPushBack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Invalidation
+[ RUN      ] Invalidation.RingBufferInvalidationOnPushBack
+[       OK ] Invalidation.RingBufferInvalidationOnPushBack (0 ms)
+[----------] 1 test from Invalidation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Invalidation.RingBufferInvalidationOnPushBack" end time: Dec 04 23:43 +05
+"Invalidation.RingBufferInvalidationOnPushBack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/107 Testing: Invalidation.MapIteratorInvalidationOnErase
+37/107 Test: Invalidation.MapIteratorInvalidationOnErase
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Invalidation.MapIteratorInvalidationOnErase" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Invalidation.MapIteratorInvalidationOnErase" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Invalidation.MapIteratorInvalidationOnErase
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Invalidation
+[ RUN      ] Invalidation.MapIteratorInvalidationOnErase
+[       OK ] Invalidation.MapIteratorInvalidationOnErase (0 ms)
+[----------] 1 test from Invalidation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Invalidation.MapIteratorInvalidationOnErase" end time: Dec 04 23:43 +05
+"Invalidation.MapIteratorInvalidationOnErase" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/107 Testing: Lexer.EmptyInput
+38/107 Test: Lexer.EmptyInput
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.EmptyInput" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Lexer.EmptyInput" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Lexer.EmptyInput
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Lexer
+[ RUN      ] Lexer.EmptyInput
+[       OK ] Lexer.EmptyInput (0 ms)
+[----------] 1 test from Lexer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Lexer.EmptyInput" end time: Dec 04 23:43 +05
+"Lexer.EmptyInput" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/107 Testing: Lexer.SingleToken
+39/107 Test: Lexer.SingleToken
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.SingleToken" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Lexer.SingleToken" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Lexer.SingleToken
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Lexer
+[ RUN      ] Lexer.SingleToken
+[       OK ] Lexer.SingleToken (0 ms)
+[----------] 1 test from Lexer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Lexer.SingleToken" end time: Dec 04 23:43 +05
+"Lexer.SingleToken" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/107 Testing: Lexer.MultipleTokens
+40/107 Test: Lexer.MultipleTokens
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.MultipleTokens" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Lexer.MultipleTokens" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Lexer.MultipleTokens
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Lexer
+[ RUN      ] Lexer.MultipleTokens
+[       OK ] Lexer.MultipleTokens (0 ms)
+[----------] 1 test from Lexer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Lexer.MultipleTokens" end time: Dec 04 23:43 +05
+"Lexer.MultipleTokens" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/107 Testing: Lexer.ExtraSpaces
+41/107 Test: Lexer.ExtraSpaces
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.ExtraSpaces" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Lexer.ExtraSpaces" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Lexer.ExtraSpaces
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Lexer
+[ RUN      ] Lexer.ExtraSpaces
+[       OK ] Lexer.ExtraSpaces (0 ms)
+[----------] 1 test from Lexer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Lexer.ExtraSpaces" end time: Dec 04 23:43 +05
+"Lexer.ExtraSpaces" time elapsed: 00:00:00
+----------------------------------------------------------
+
+42/107 Testing: Lexer.QuotedString
+42/107 Test: Lexer.QuotedString
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.QuotedString" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Lexer.QuotedString" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Lexer.QuotedString
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Lexer
+[ RUN      ] Lexer.QuotedString
+[       OK ] Lexer.QuotedString (0 ms)
+[----------] 1 test from Lexer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Lexer.QuotedString" end time: Dec 04 23:43 +05
+"Lexer.QuotedString" time elapsed: 00:00:00
+----------------------------------------------------------
+
+43/107 Testing: Lexer.QuotedStringWithSpaces
+43/107 Test: Lexer.QuotedStringWithSpaces
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.QuotedStringWithSpaces" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Lexer.QuotedStringWithSpaces" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Lexer.QuotedStringWithSpaces
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Lexer
+[ RUN      ] Lexer.QuotedStringWithSpaces
+[       OK ] Lexer.QuotedStringWithSpaces (0 ms)
+[----------] 1 test from Lexer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Lexer.QuotedStringWithSpaces" end time: Dec 04 23:43 +05
+"Lexer.QuotedStringWithSpaces" time elapsed: 00:00:00
+----------------------------------------------------------
+
+44/107 Testing: Lexer.MsgRestOfLine
+44/107 Test: Lexer.MsgRestOfLine
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.MsgRestOfLine" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Lexer.MsgRestOfLine" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Lexer.MsgRestOfLine
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Lexer
+[ RUN      ] Lexer.MsgRestOfLine
+[       OK ] Lexer.MsgRestOfLine (0 ms)
+[----------] 1 test from Lexer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Lexer.MsgRestOfLine" end time: Dec 04 23:43 +05
+"Lexer.MsgRestOfLine" time elapsed: 00:00:00
+----------------------------------------------------------
+
+45/107 Testing: Lexer.NoStringAllocations
+45/107 Test: Lexer.NoStringAllocations
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Lexer.NoStringAllocations" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Lexer.NoStringAllocations" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Lexer.NoStringAllocations
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Lexer
+[ RUN      ] Lexer.NoStringAllocations
+[       OK ] Lexer.NoStringAllocations (0 ms)
+[----------] 1 test from Lexer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Lexer.NoStringAllocations" end time: Dec 04 23:43 +05
+"Lexer.NoStringAllocations" time elapsed: 00:00:00
+----------------------------------------------------------
+
+46/107 Testing: Message.TextMessageCreation
+46/107 Test: Message.TextMessageCreation
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.TextMessageCreation" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Message.TextMessageCreation" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Message.TextMessageCreation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Message
+[ RUN      ] Message.TextMessageCreation
+[       OK ] Message.TextMessageCreation (0 ms)
+[----------] 1 test from Message (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Message.TextMessageCreation" end time: Dec 04 23:43 +05
+"Message.TextMessageCreation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+47/107 Testing: Message.SystemMessageCreation
+47/107 Test: Message.SystemMessageCreation
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.SystemMessageCreation" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Message.SystemMessageCreation" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Message.SystemMessageCreation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Message
+[ RUN      ] Message.SystemMessageCreation
+[       OK ] Message.SystemMessageCreation (0 ms)
+[----------] 1 test from Message (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Message.SystemMessageCreation" end time: Dec 04 23:43 +05
+"Message.SystemMessageCreation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+48/107 Testing: Message.ReactionMessageCreation
+48/107 Test: Message.ReactionMessageCreation
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.ReactionMessageCreation" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Message.ReactionMessageCreation" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Message.ReactionMessageCreation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Message
+[ RUN      ] Message.ReactionMessageCreation
+[       OK ] Message.ReactionMessageCreation (0 ms)
+[----------] 1 test from Message (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Message.ReactionMessageCreation" end time: Dec 04 23:43 +05
+"Message.ReactionMessageCreation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+49/107 Testing: Message.ReactionMessageTryReact
+49/107 Test: Message.ReactionMessageTryReact
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.ReactionMessageTryReact" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Message.ReactionMessageTryReact" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Message.ReactionMessageTryReact
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Message
+[ RUN      ] Message.ReactionMessageTryReact
+[       OK ] Message.ReactionMessageTryReact (0 ms)
+[----------] 1 test from Message (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Message.ReactionMessageTryReact" end time: Dec 04 23:43 +05
+"Message.ReactionMessageTryReact" time elapsed: 00:00:00
+----------------------------------------------------------
+
+50/107 Testing: Message.TextMessageTryReactFails
+50/107 Test: Message.TextMessageTryReactFails
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.TextMessageTryReactFails" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Message.TextMessageTryReactFails" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Message.TextMessageTryReactFails
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Message
+[ RUN      ] Message.TextMessageTryReactFails
+[       OK ] Message.TextMessageTryReactFails (0 ms)
+[----------] 1 test from Message (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Message.TextMessageTryReactFails" end time: Dec 04 23:43 +05
+"Message.TextMessageTryReactFails" time elapsed: 00:00:00
+----------------------------------------------------------
+
+51/107 Testing: Message.MoveDoesNotInvokeCopy
+51/107 Test: Message.MoveDoesNotInvokeCopy
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.MoveDoesNotInvokeCopy" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Message.MoveDoesNotInvokeCopy" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Message.MoveDoesNotInvokeCopy
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Message
+[ RUN      ] Message.MoveDoesNotInvokeCopy
+[       OK ] Message.MoveDoesNotInvokeCopy (0 ms)
+[----------] 1 test from Message (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Message.MoveDoesNotInvokeCopy" end time: Dec 04 23:43 +05
+"Message.MoveDoesNotInvokeCopy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+52/107 Testing: Message.CopyInvokesCopyNotMove
+52/107 Test: Message.CopyInvokesCopyNotMove
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.CopyInvokesCopyNotMove" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Message.CopyInvokesCopyNotMove" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Message.CopyInvokesCopyNotMove
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Message
+[ RUN      ] Message.CopyInvokesCopyNotMove
+[       OK ] Message.CopyInvokesCopyNotMove (0 ms)
+[----------] 1 test from Message (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Message.CopyInvokesCopyNotMove" end time: Dec 04 23:43 +05
+"Message.CopyInvokesCopyNotMove" time elapsed: 00:00:00
+----------------------------------------------------------
+
+53/107 Testing: Message.TimestampFromClock
+53/107 Test: Message.TimestampFromClock
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.TimestampFromClock" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Message.TimestampFromClock" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Message.TimestampFromClock
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Message
+[ RUN      ] Message.TimestampFromClock
+[       OK ] Message.TimestampFromClock (0 ms)
+[----------] 1 test from Message (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Message.TimestampFromClock" end time: Dec 04 23:43 +05
+"Message.TimestampFromClock" time elapsed: 00:00:00
+----------------------------------------------------------
+
+54/107 Testing: Message.MessagesInOrder
+54/107 Test: Message.MessagesInOrder
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Message.MessagesInOrder" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Message.MessagesInOrder" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Message.MessagesInOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Message
+[ RUN      ] Message.MessagesInOrder
+[       OK ] Message.MessagesInOrder (0 ms)
+[----------] 1 test from Message (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Message.MessagesInOrder" end time: Dec 04 23:43 +05
+"Message.MessagesInOrder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+55/107 Testing: MessageId.DefaultSpaceshipOperator
+55/107 Test: MessageId.DefaultSpaceshipOperator
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=MessageId.DefaultSpaceshipOperator" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"MessageId.DefaultSpaceshipOperator" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = MessageId.DefaultSpaceshipOperator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MessageId
+[ RUN      ] MessageId.DefaultSpaceshipOperator
+[       OK ] MessageId.DefaultSpaceshipOperator (0 ms)
+[----------] 1 test from MessageId (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MessageId.DefaultSpaceshipOperator" end time: Dec 04 23:43 +05
+"MessageId.DefaultSpaceshipOperator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+56/107 Testing: MessageId.ComparisonWithDifferentSeq
+56/107 Test: MessageId.ComparisonWithDifferentSeq
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=MessageId.ComparisonWithDifferentSeq" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"MessageId.ComparisonWithDifferentSeq" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = MessageId.ComparisonWithDifferentSeq
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MessageId
+[ RUN      ] MessageId.ComparisonWithDifferentSeq
+[       OK ] MessageId.ComparisonWithDifferentSeq (0 ms)
+[----------] 1 test from MessageId (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MessageId.ComparisonWithDifferentSeq" end time: Dec 04 23:43 +05
+"MessageId.ComparisonWithDifferentSeq" time elapsed: 00:00:00
+----------------------------------------------------------
+
+57/107 Testing: Ranges.HistoryPipelineIsLazy
+57/107 Test: Ranges.HistoryPipelineIsLazy
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Ranges.HistoryPipelineIsLazy" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Ranges.HistoryPipelineIsLazy" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Ranges.HistoryPipelineIsLazy
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Ranges
+[ RUN      ] Ranges.HistoryPipelineIsLazy
+[       OK ] Ranges.HistoryPipelineIsLazy (0 ms)
+[----------] 1 test from Ranges (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Ranges.HistoryPipelineIsLazy" end time: Dec 04 23:43 +05
+"Ranges.HistoryPipelineIsLazy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+58/107 Testing: Ranges.SortWithProjection
+58/107 Test: Ranges.SortWithProjection
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Ranges.SortWithProjection" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Ranges.SortWithProjection" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Ranges.SortWithProjection
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Ranges
+[ RUN      ] Ranges.SortWithProjection
+[       OK ] Ranges.SortWithProjection (0 ms)
+[----------] 1 test from Ranges (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Ranges.SortWithProjection" end time: Dec 04 23:43 +05
+"Ranges.SortWithProjection" time elapsed: 00:00:00
+----------------------------------------------------------
+
+59/107 Testing: RingBuffer.EmptyOnConstruction
+59/107 Test: RingBuffer.EmptyOnConstruction
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=RingBuffer.EmptyOnConstruction" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"RingBuffer.EmptyOnConstruction" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = RingBuffer.EmptyOnConstruction
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RingBuffer
+[ RUN      ] RingBuffer.EmptyOnConstruction
+[       OK ] RingBuffer.EmptyOnConstruction (0 ms)
+[----------] 1 test from RingBuffer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"RingBuffer.EmptyOnConstruction" end time: Dec 04 23:43 +05
+"RingBuffer.EmptyOnConstruction" time elapsed: 00:00:00
+----------------------------------------------------------
+
+60/107 Testing: RingBuffer.PushBackIncreasesSize
+60/107 Test: RingBuffer.PushBackIncreasesSize
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=RingBuffer.PushBackIncreasesSize" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"RingBuffer.PushBackIncreasesSize" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = RingBuffer.PushBackIncreasesSize
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RingBuffer
+[ RUN      ] RingBuffer.PushBackIncreasesSize
+[       OK ] RingBuffer.PushBackIncreasesSize (0 ms)
+[----------] 1 test from RingBuffer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"RingBuffer.PushBackIncreasesSize" end time: Dec 04 23:43 +05
+"RingBuffer.PushBackIncreasesSize" time elapsed: 00:00:00
+----------------------------------------------------------
+
+61/107 Testing: RingBuffer.EvictsOldestOnOverflow
+61/107 Test: RingBuffer.EvictsOldestOnOverflow
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=RingBuffer.EvictsOldestOnOverflow" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"RingBuffer.EvictsOldestOnOverflow" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = RingBuffer.EvictsOldestOnOverflow
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RingBuffer
+[ RUN      ] RingBuffer.EvictsOldestOnOverflow
+[       OK ] RingBuffer.EvictsOldestOnOverflow (0 ms)
+[----------] 1 test from RingBuffer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"RingBuffer.EvictsOldestOnOverflow" end time: Dec 04 23:43 +05
+"RingBuffer.EvictsOldestOnOverflow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+62/107 Testing: RingBuffer.WraparoundWorks
+62/107 Test: RingBuffer.WraparoundWorks
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=RingBuffer.WraparoundWorks" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"RingBuffer.WraparoundWorks" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = RingBuffer.WraparoundWorks
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RingBuffer
+[ RUN      ] RingBuffer.WraparoundWorks
+[       OK ] RingBuffer.WraparoundWorks (0 ms)
+[----------] 1 test from RingBuffer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"RingBuffer.WraparoundWorks" end time: Dec 04 23:43 +05
+"RingBuffer.WraparoundWorks" time elapsed: 00:00:00
+----------------------------------------------------------
+
+63/107 Testing: RingBuffer.AtThrowsOnOutOfRange
+63/107 Test: RingBuffer.AtThrowsOnOutOfRange
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=RingBuffer.AtThrowsOnOutOfRange" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"RingBuffer.AtThrowsOnOutOfRange" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = RingBuffer.AtThrowsOnOutOfRange
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RingBuffer
+[ RUN      ] RingBuffer.AtThrowsOnOutOfRange
+[       OK ] RingBuffer.AtThrowsOnOutOfRange (0 ms)
+[----------] 1 test from RingBuffer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"RingBuffer.AtThrowsOnOutOfRange" end time: Dec 04 23:43 +05
+"RingBuffer.AtThrowsOnOutOfRange" time elapsed: 00:00:00
+----------------------------------------------------------
+
+64/107 Testing: RingBuffer.ClearResetsState
+64/107 Test: RingBuffer.ClearResetsState
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=RingBuffer.ClearResetsState" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"RingBuffer.ClearResetsState" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = RingBuffer.ClearResetsState
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RingBuffer
+[ RUN      ] RingBuffer.ClearResetsState
+[       OK ] RingBuffer.ClearResetsState (0 ms)
+[----------] 1 test from RingBuffer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"RingBuffer.ClearResetsState" end time: Dec 04 23:43 +05
+"RingBuffer.ClearResetsState" time elapsed: 00:00:00
+----------------------------------------------------------
+
+65/107 Testing: SessionReaper.ReapsInactiveUsers
+65/107 Test: SessionReaper.ReapsInactiveUsers
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=SessionReaper.ReapsInactiveUsers" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"SessionReaper.ReapsInactiveUsers" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SessionReaper.ReapsInactiveUsers
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SessionReaper
+[ RUN      ] SessionReaper.ReapsInactiveUsers
+[       OK ] SessionReaper.ReapsInactiveUsers (0 ms)
+[----------] 1 test from SessionReaper (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SessionReaper.ReapsInactiveUsers" end time: Dec 04 23:43 +05
+"SessionReaper.ReapsInactiveUsers" time elapsed: 00:00:00
+----------------------------------------------------------
+
+66/107 Testing: SessionReaper.BalkingPattern
+66/107 Test: SessionReaper.BalkingPattern
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=SessionReaper.BalkingPattern" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"SessionReaper.BalkingPattern" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = SessionReaper.BalkingPattern
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SessionReaper
+[ RUN      ] SessionReaper.BalkingPattern
+[       OK ] SessionReaper.BalkingPattern (0 ms)
+[----------] 1 test from SessionReaper (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SessionReaper.BalkingPattern" end time: Dec 04 23:43 +05
+"SessionReaper.BalkingPattern" time elapsed: 00:00:00
+----------------------------------------------------------
+
+67/107 Testing: ShardedStore.ConcurrentWrites
+67/107 Test: ShardedStore.ConcurrentWrites
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=ShardedStore.ConcurrentWrites" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"ShardedStore.ConcurrentWrites" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ShardedStore.ConcurrentWrites
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ShardedStore
+[ RUN      ] ShardedStore.ConcurrentWrites
+[       OK ] ShardedStore.ConcurrentWrites (31 ms)
+[----------] 1 test from ShardedStore (31 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (31 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"ShardedStore.ConcurrentWrites" end time: Dec 04 23:43 +05
+"ShardedStore.ConcurrentWrites" time elapsed: 00:00:00
+----------------------------------------------------------
+
+68/107 Testing: ShardedStore.ScalingWithThreads
+68/107 Test: ShardedStore.ScalingWithThreads
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=ShardedStore.ScalingWithThreads" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"ShardedStore.ScalingWithThreads" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ShardedStore.ScalingWithThreads
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ShardedStore
+[ RUN      ] ShardedStore.ScalingWithThreads
+[       OK ] ShardedStore.ScalingWithThreads (0 ms)
+[----------] 1 test from ShardedStore (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ShardedStore.ScalingWithThreads" end time: Dec 04 23:43 +05
+"ShardedStore.ScalingWithThreads" time elapsed: 00:00:00
+----------------------------------------------------------
+
+69/107 Testing: ThreadPool.SubmitReturnsResult
+69/107 Test: ThreadPool.SubmitReturnsResult
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=ThreadPool.SubmitReturnsResult" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"ThreadPool.SubmitReturnsResult" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ThreadPool.SubmitReturnsResult
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ThreadPool
+[ RUN      ] ThreadPool.SubmitReturnsResult
+[       OK ] ThreadPool.SubmitReturnsResult (0 ms)
+[----------] 1 test from ThreadPool (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ThreadPool.SubmitReturnsResult" end time: Dec 04 23:43 +05
+"ThreadPool.SubmitReturnsResult" time elapsed: 00:00:00
+----------------------------------------------------------
+
+70/107 Testing: ThreadPool.MultipleTasksExecute
+70/107 Test: ThreadPool.MultipleTasksExecute
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=ThreadPool.MultipleTasksExecute" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"ThreadPool.MultipleTasksExecute" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ThreadPool.MultipleTasksExecute
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ThreadPool
+[ RUN      ] ThreadPool.MultipleTasksExecute
+[       OK ] ThreadPool.MultipleTasksExecute (0 ms)
+[----------] 1 test from ThreadPool (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ThreadPool.MultipleTasksExecute" end time: Dec 04 23:43 +05
+"ThreadPool.MultipleTasksExecute" time elapsed: 00:00:00
+----------------------------------------------------------
+
+71/107 Testing: ThreadPool.ShutdownWaitsForTasks
+71/107 Test: ThreadPool.ShutdownWaitsForTasks
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=ThreadPool.ShutdownWaitsForTasks" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"ThreadPool.ShutdownWaitsForTasks" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ThreadPool.ShutdownWaitsForTasks
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ThreadPool
+[ RUN      ] ThreadPool.ShutdownWaitsForTasks
+[       OK ] ThreadPool.ShutdownWaitsForTasks (54 ms)
+[----------] 1 test from ThreadPool (54 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (54 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"ThreadPool.ShutdownWaitsForTasks" end time: Dec 04 23:43 +05
+"ThreadPool.ShutdownWaitsForTasks" time elapsed: 00:00:00
+----------------------------------------------------------
+
+72/107 Testing: ThreadPool.RejectsAfterShutdown
+72/107 Test: ThreadPool.RejectsAfterShutdown
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=ThreadPool.RejectsAfterShutdown" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"ThreadPool.RejectsAfterShutdown" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = ThreadPool.RejectsAfterShutdown
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ThreadPool
+[ RUN      ] ThreadPool.RejectsAfterShutdown
+[       OK ] ThreadPool.RejectsAfterShutdown (0 ms)
+[----------] 1 test from ThreadPool (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ThreadPool.RejectsAfterShutdown" end time: Dec 04 23:43 +05
+"ThreadPool.RejectsAfterShutdown" time elapsed: 00:00:00
+----------------------------------------------------------
+
+73/107 Testing: Engines/ChatServiceTest.SetNickname/"std"
+73/107 Test: Engines/ChatServiceTest.SetNickname/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.SetNickname/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.SetNickname/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.SetNickname/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.SetNickname/std
+[       OK ] Engines/ChatServiceTest.SetNickname/std (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.SetNickname/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.SetNickname/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+74/107 Testing: Engines/ChatServiceTest.SetNickname/"hash"
+74/107 Test: Engines/ChatServiceTest.SetNickname/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.SetNickname/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.SetNickname/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.SetNickname/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.SetNickname/hash
+[       OK ] Engines/ChatServiceTest.SetNickname/hash (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.SetNickname/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.SetNickname/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+75/107 Testing: Engines/ChatServiceTest.JoinRoomPublishesEvent/"std"
+75/107 Test: Engines/ChatServiceTest.JoinRoomPublishesEvent/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.JoinRoomPublishesEvent/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.JoinRoomPublishesEvent/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.JoinRoomPublishesEvent/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.JoinRoomPublishesEvent/std
+[       OK ] Engines/ChatServiceTest.JoinRoomPublishesEvent/std (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.JoinRoomPublishesEvent/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.JoinRoomPublishesEvent/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+76/107 Testing: Engines/ChatServiceTest.JoinRoomPublishesEvent/"hash"
+76/107 Test: Engines/ChatServiceTest.JoinRoomPublishesEvent/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.JoinRoomPublishesEvent/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.JoinRoomPublishesEvent/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.JoinRoomPublishesEvent/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.JoinRoomPublishesEvent/hash
+[       OK ] Engines/ChatServiceTest.JoinRoomPublishesEvent/hash (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.JoinRoomPublishesEvent/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.JoinRoomPublishesEvent/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+77/107 Testing: Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/"std"
+77/107 Test: Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/std
+[       OK ] Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/std (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+78/107 Testing: Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/"hash"
+78/107 Test: Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/hash
+[       OK ] Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/hash (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.JoinRoomCreatesRoomIfMissing/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+79/107 Testing: Engines/ChatServiceTest.LeaveRoomPublishesEvent/"std"
+79/107 Test: Engines/ChatServiceTest.LeaveRoomPublishesEvent/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.LeaveRoomPublishesEvent/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.LeaveRoomPublishesEvent/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.LeaveRoomPublishesEvent/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.LeaveRoomPublishesEvent/std
+[       OK ] Engines/ChatServiceTest.LeaveRoomPublishesEvent/std (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.LeaveRoomPublishesEvent/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.LeaveRoomPublishesEvent/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+80/107 Testing: Engines/ChatServiceTest.LeaveRoomPublishesEvent/"hash"
+80/107 Test: Engines/ChatServiceTest.LeaveRoomPublishesEvent/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.LeaveRoomPublishesEvent/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.LeaveRoomPublishesEvent/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.LeaveRoomPublishesEvent/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.LeaveRoomPublishesEvent/hash
+[       OK ] Engines/ChatServiceTest.LeaveRoomPublishesEvent/hash (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.LeaveRoomPublishesEvent/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.LeaveRoomPublishesEvent/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+81/107 Testing: Engines/ChatServiceTest.PostMessagePublishesEvent/"std"
+81/107 Test: Engines/ChatServiceTest.PostMessagePublishesEvent/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.PostMessagePublishesEvent/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.PostMessagePublishesEvent/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.PostMessagePublishesEvent/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.PostMessagePublishesEvent/std
+[       OK ] Engines/ChatServiceTest.PostMessagePublishesEvent/std (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.PostMessagePublishesEvent/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.PostMessagePublishesEvent/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+82/107 Testing: Engines/ChatServiceTest.PostMessagePublishesEvent/"hash"
+82/107 Test: Engines/ChatServiceTest.PostMessagePublishesEvent/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.PostMessagePublishesEvent/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.PostMessagePublishesEvent/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.PostMessagePublishesEvent/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.PostMessagePublishesEvent/hash
+[       OK ] Engines/ChatServiceTest.PostMessagePublishesEvent/hash (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.PostMessagePublishesEvent/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.PostMessagePublishesEvent/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+83/107 Testing: Engines/ChatServiceTest.PostMessageToUnknownRoom/"std"
+83/107 Test: Engines/ChatServiceTest.PostMessageToUnknownRoom/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.PostMessageToUnknownRoom/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.PostMessageToUnknownRoom/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.PostMessageToUnknownRoom/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.PostMessageToUnknownRoom/std
+[       OK ] Engines/ChatServiceTest.PostMessageToUnknownRoom/std (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.PostMessageToUnknownRoom/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.PostMessageToUnknownRoom/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+84/107 Testing: Engines/ChatServiceTest.PostMessageToUnknownRoom/"hash"
+84/107 Test: Engines/ChatServiceTest.PostMessageToUnknownRoom/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.PostMessageToUnknownRoom/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.PostMessageToUnknownRoom/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.PostMessageToUnknownRoom/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.PostMessageToUnknownRoom/hash
+[       OK ] Engines/ChatServiceTest.PostMessageToUnknownRoom/hash (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.PostMessageToUnknownRoom/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.PostMessageToUnknownRoom/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+85/107 Testing: Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/"std"
+85/107 Test: Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/std
+[       OK ] Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/std (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+86/107 Testing: Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/"hash"
+86/107 Test: Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/hash
+[       OK ] Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/hash (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.BroadcastPublishesMultipleEvents/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+87/107 Testing: Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/"std"
+87/107 Test: Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/std
+[       OK ] Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/std (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+88/107 Testing: Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/"hash"
+88/107 Test: Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/hash
+[       OK ] Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/hash (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.MessagesHaveCorrectTimestamps/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+89/107 Testing: Engines/ChatServiceTest.LogsAllOperations/"std"
+89/107 Test: Engines/ChatServiceTest.LogsAllOperations/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.LogsAllOperations/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.LogsAllOperations/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.LogsAllOperations/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.LogsAllOperations/std
+[       OK ] Engines/ChatServiceTest.LogsAllOperations/std (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.LogsAllOperations/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.LogsAllOperations/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+90/107 Testing: Engines/ChatServiceTest.LogsAllOperations/"hash"
+90/107 Test: Engines/ChatServiceTest.LogsAllOperations/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.LogsAllOperations/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.LogsAllOperations/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.LogsAllOperations/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.LogsAllOperations/hash
+[       OK ] Engines/ChatServiceTest.LogsAllOperations/hash (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.LogsAllOperations/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.LogsAllOperations/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+91/107 Testing: Engines/ChatServiceTest.EventsPublishedInOrder/"std"
+91/107 Test: Engines/ChatServiceTest.EventsPublishedInOrder/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.EventsPublishedInOrder/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.EventsPublishedInOrder/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.EventsPublishedInOrder/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.EventsPublishedInOrder/std
+[       OK ] Engines/ChatServiceTest.EventsPublishedInOrder/std (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.EventsPublishedInOrder/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.EventsPublishedInOrder/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+92/107 Testing: Engines/ChatServiceTest.EventsPublishedInOrder/"hash"
+92/107 Test: Engines/ChatServiceTest.EventsPublishedInOrder/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatServiceTest.EventsPublishedInOrder/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatServiceTest.EventsPublishedInOrder/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatServiceTest.EventsPublishedInOrder/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatServiceTest
+[ RUN      ] Engines/ChatServiceTest.EventsPublishedInOrder/hash
+[       OK ] Engines/ChatServiceTest.EventsPublishedInOrder/hash (0 ms)
+[----------] 1 test from Engines/ChatServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatServiceTest.EventsPublishedInOrder/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatServiceTest.EventsPublishedInOrder/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+93/107 Testing: Engines/ChatStoreTest.CreateRoomIncreasesCount/"std"
+93/107 Test: Engines/ChatStoreTest.CreateRoomIncreasesCount/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatStoreTest.CreateRoomIncreasesCount/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatStoreTest.CreateRoomIncreasesCount/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatStoreTest.CreateRoomIncreasesCount/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatStoreTest
+[ RUN      ] Engines/ChatStoreTest.CreateRoomIncreasesCount/std
+[       OK ] Engines/ChatStoreTest.CreateRoomIncreasesCount/std (0 ms)
+[----------] 1 test from Engines/ChatStoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatStoreTest.CreateRoomIncreasesCount/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatStoreTest.CreateRoomIncreasesCount/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+94/107 Testing: Engines/ChatStoreTest.CreateRoomIncreasesCount/"hash"
+94/107 Test: Engines/ChatStoreTest.CreateRoomIncreasesCount/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatStoreTest.CreateRoomIncreasesCount/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatStoreTest.CreateRoomIncreasesCount/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatStoreTest.CreateRoomIncreasesCount/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatStoreTest
+[ RUN      ] Engines/ChatStoreTest.CreateRoomIncreasesCount/hash
+[       OK ] Engines/ChatStoreTest.CreateRoomIncreasesCount/hash (0 ms)
+[----------] 1 test from Engines/ChatStoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatStoreTest.CreateRoomIncreasesCount/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatStoreTest.CreateRoomIncreasesCount/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+95/107 Testing: Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/"std"
+95/107 Test: Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatStoreTest
+[ RUN      ] Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/std
+[       OK ] Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/std (0 ms)
+[----------] 1 test from Engines/ChatStoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+96/107 Testing: Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/"hash"
+96/107 Test: Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatStoreTest
+[ RUN      ] Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/hash
+[       OK ] Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/hash (0 ms)
+[----------] 1 test from Engines/ChatStoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatStoreTest.RoomReturnsNullptrForUnknown/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+97/107 Testing: Engines/ChatStoreTest.RoomReturnsPointerForKnown/"std"
+97/107 Test: Engines/ChatStoreTest.RoomReturnsPointerForKnown/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatStoreTest.RoomReturnsPointerForKnown/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatStoreTest.RoomReturnsPointerForKnown/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatStoreTest.RoomReturnsPointerForKnown/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatStoreTest
+[ RUN      ] Engines/ChatStoreTest.RoomReturnsPointerForKnown/std
+[       OK ] Engines/ChatStoreTest.RoomReturnsPointerForKnown/std (0 ms)
+[----------] 1 test from Engines/ChatStoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatStoreTest.RoomReturnsPointerForKnown/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatStoreTest.RoomReturnsPointerForKnown/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+98/107 Testing: Engines/ChatStoreTest.RoomReturnsPointerForKnown/"hash"
+98/107 Test: Engines/ChatStoreTest.RoomReturnsPointerForKnown/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatStoreTest.RoomReturnsPointerForKnown/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatStoreTest.RoomReturnsPointerForKnown/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatStoreTest.RoomReturnsPointerForKnown/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatStoreTest
+[ RUN      ] Engines/ChatStoreTest.RoomReturnsPointerForKnown/hash
+[       OK ] Engines/ChatStoreTest.RoomReturnsPointerForKnown/hash (0 ms)
+[----------] 1 test from Engines/ChatStoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatStoreTest.RoomReturnsPointerForKnown/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatStoreTest.RoomReturnsPointerForKnown/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+99/107 Testing: Engines/ChatStoreTest.AddMessageToRoom/"std"
+99/107 Test: Engines/ChatStoreTest.AddMessageToRoom/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatStoreTest.AddMessageToRoom/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatStoreTest.AddMessageToRoom/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatStoreTest.AddMessageToRoom/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatStoreTest
+[ RUN      ] Engines/ChatStoreTest.AddMessageToRoom/std
+[       OK ] Engines/ChatStoreTest.AddMessageToRoom/std (0 ms)
+[----------] 1 test from Engines/ChatStoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatStoreTest.AddMessageToRoom/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatStoreTest.AddMessageToRoom/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+100/107 Testing: Engines/ChatStoreTest.AddMessageToRoom/"hash"
+100/107 Test: Engines/ChatStoreTest.AddMessageToRoom/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatStoreTest.AddMessageToRoom/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatStoreTest.AddMessageToRoom/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatStoreTest.AddMessageToRoom/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatStoreTest
+[ RUN      ] Engines/ChatStoreTest.AddMessageToRoom/hash
+[       OK ] Engines/ChatStoreTest.AddMessageToRoom/hash (0 ms)
+[----------] 1 test from Engines/ChatStoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatStoreTest.AddMessageToRoom/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatStoreTest.AddMessageToRoom/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+101/107 Testing: Engines/ChatStoreTest.CreateUserAndFind/"std"
+101/107 Test: Engines/ChatStoreTest.CreateUserAndFind/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatStoreTest.CreateUserAndFind/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatStoreTest.CreateUserAndFind/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatStoreTest.CreateUserAndFind/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatStoreTest
+[ RUN      ] Engines/ChatStoreTest.CreateUserAndFind/std
+[       OK ] Engines/ChatStoreTest.CreateUserAndFind/std (0 ms)
+[----------] 1 test from Engines/ChatStoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatStoreTest.CreateUserAndFind/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatStoreTest.CreateUserAndFind/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+102/107 Testing: Engines/ChatStoreTest.CreateUserAndFind/"hash"
+102/107 Test: Engines/ChatStoreTest.CreateUserAndFind/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatStoreTest.CreateUserAndFind/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatStoreTest.CreateUserAndFind/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatStoreTest.CreateUserAndFind/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatStoreTest
+[ RUN      ] Engines/ChatStoreTest.CreateUserAndFind/hash
+[       OK ] Engines/ChatStoreTest.CreateUserAndFind/hash (0 ms)
+[----------] 1 test from Engines/ChatStoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatStoreTest.CreateUserAndFind/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatStoreTest.CreateUserAndFind/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+103/107 Testing: Engines/ChatStoreTest.RemoveUser/"std"
+103/107 Test: Engines/ChatStoreTest.RemoveUser/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatStoreTest.RemoveUser/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatStoreTest.RemoveUser/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatStoreTest.RemoveUser/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatStoreTest
+[ RUN      ] Engines/ChatStoreTest.RemoveUser/std
+[       OK ] Engines/ChatStoreTest.RemoveUser/std (0 ms)
+[----------] 1 test from Engines/ChatStoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatStoreTest.RemoveUser/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatStoreTest.RemoveUser/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+104/107 Testing: Engines/ChatStoreTest.RemoveUser/"hash"
+104/107 Test: Engines/ChatStoreTest.RemoveUser/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatStoreTest.RemoveUser/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatStoreTest.RemoveUser/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatStoreTest.RemoveUser/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatStoreTest
+[ RUN      ] Engines/ChatStoreTest.RemoveUser/hash
+[       OK ] Engines/ChatStoreTest.RemoveUser/hash (0 ms)
+[----------] 1 test from Engines/ChatStoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatStoreTest.RemoveUser/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatStoreTest.RemoveUser/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+105/107 Testing: Engines/ChatStoreTest.ForEachRoomName/"std"
+105/107 Test: Engines/ChatStoreTest.ForEachRoomName/"std"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatStoreTest.ForEachRoomName/std" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatStoreTest.ForEachRoomName/"std"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatStoreTest.ForEachRoomName/std
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatStoreTest
+[ RUN      ] Engines/ChatStoreTest.ForEachRoomName/std
+[       OK ] Engines/ChatStoreTest.ForEachRoomName/std (0 ms)
+[----------] 1 test from Engines/ChatStoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatStoreTest.ForEachRoomName/"std"" end time: Dec 04 23:43 +05
+"Engines/ChatStoreTest.ForEachRoomName/"std"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+106/107 Testing: Engines/ChatStoreTest.ForEachRoomName/"hash"
+106/107 Test: Engines/ChatStoreTest.ForEachRoomName/"hash"
+Command: "/home/apal/Рабочий стол/Learning_cpp/build/chat_tests" "--gtest_filter=Engines/ChatStoreTest.ForEachRoomName/hash" "--gtest_also_run_disabled_tests"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"Engines/ChatStoreTest.ForEachRoomName/"hash"" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = Engines/ChatStoreTest.ForEachRoomName/hash
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Engines/ChatStoreTest
+[ RUN      ] Engines/ChatStoreTest.ForEachRoomName/hash
+[       OK ] Engines/ChatStoreTest.ForEachRoomName/hash (0 ms)
+[----------] 1 test from Engines/ChatStoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Engines/ChatStoreTest.ForEachRoomName/"hash"" end time: Dec 04 23:43 +05
+"Engines/ChatStoreTest.ForEachRoomName/"hash"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+107/107 Testing: compile_fail_test
+107/107 Test: compile_fail_test
+Command: "/usr/bin/cmake" "--build" "/home/apal/Рабочий стол/Learning_cpp/build" "--target" "chat_compile_fail_test"
+Directory: /home/apal/Рабочий стол/Learning_cpp/build
+"compile_fail_test" start time: Dec 04 23:43 +05
+Output:
+----------------------------------------------------------
+[ 25%] Built target chat_application
+[ 87%] Built target chat_infrastructure
+[ 93%] Building CXX object CMakeFiles/chat_compile_fail_test.dir/tests/test_compile_fail.cpp.o
 /home/apal/Рабочий стол/Learning_cpp/tests/test_compile_fail.cpp: In lambda function:
 /home/apal/Рабочий стол/Learning_cpp/tests/test_compile_fail.cpp:9:59: warning: unused parameter ‘v’ [-Wunused-parameter]
     9 |     registry.register_command("/bad", [](std::vector<int> v) -> std::string {
       |                                          ~~~~~~~~~~~~~~~~~^
-In file included from /home/apal/Рабочий стол/Learning_cpp/include/chat_core/command_registry.hpp:4,
+In file included from /home/apal/Рабочий стол/Learning_cpp/src/application/command_registry.hpp:4,
                  from /home/apal/Рабочий стол/Learning_cpp/tests/test_compile_fail.cpp:1:
-/home/apal/Рабочий стол/Learning_cpp/include/chat_core/convert.hpp: In instantiation of ‘T chat::convert(std::string_view) [with T = std::vector<int>; std::string_view = std::basic_string_view<char>]’:
-/home/apal/Рабочий стол/Learning_cpp/include/chat_core/command_registry.hpp:75:71:   required from ‘static std::string chat::CommandRegistry::invoke_with_args(F&, const std::vector<std::basic_string_view<char> >&, std::index_sequence<Is ...>) [with F = const main()::<lambda(std::vector<int>)>; long unsigned int ...Is = {0}; std::string = std::__cxx11::basic_string<char>; std::index_sequence<Is ...> = std::integer_sequence<long unsigned int, 0>]’
-   75 |         return handler(convert<typename Traits::template arg_type<Is>>(tokens[Is + 1])...);
-      |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
-/home/apal/Рабочий стол/Learning_cpp/include/chat_core/command_registry.hpp:38:36:   required from ‘void chat::CommandRegistry::register_command(std::string, F&&) [with F = main()::<lambda(std::vector<int>)>; std::string = std::__cxx11::basic_string<char>]’
-   38 |             return invoke_with_args(handler, tokens, std::make_index_sequence<arity>{});
-      |                    ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/apal/Рабочий стол/Learning_cpp/src/application/convert.hpp: In instantiation of ‘T chat::convert(std::string_view) [with T = std::vector<int>; std::string_view = std::basic_string_view<char>]’:
+/home/apal/Рабочий стол/Learning_cpp/src/application/command_registry.hpp:61:66:   required from ‘std::string chat::CommandRegistry::invoke_handler(F&, const std::vector<std::basic_string_view<char> >&, std::index_sequence<Is ...>) [with F = const main()::<lambda(std::vector<int>)>; long unsigned int ...Is = {0}; std::string = std::__cxx11::basic_string<char>; std::index_sequence<Is ...> = std::integer_sequence<long unsigned int, 0>]’
+   61 |         return handler(convert<typename Traits::template arg<Is>>(tokens.at(Is + 1))...);
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+/home/apal/Рабочий стол/Learning_cpp/src/application/command_registry.hpp:24:34:   required from ‘void chat::CommandRegistry::register_command(std::string, F&&) [with F = main()::<lambda(std::vector<int>)>; std::string = std::__cxx11::basic_string<char>]’
+   24 |             return invoke_handler(handler, tokens, std::make_index_sequence<Traits::arity>{});
+      |                    ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 /home/apal/Рабочий стол/Learning_cpp/tests/test_compile_fail.cpp:9:30:   required from here
     9 |     registry.register_command("/bad", [](std::vector<int> v) -> std::string {
       |     ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1352,20 +2892,20 @@ In file included from /home/apal/Рабочий стол/Learning_cpp/include/ch
       |         ~~~~~~~~~~~~~         
    11 |     });
       |     ~~                        
-/home/apal/Рабочий стол/Learning_cpp/include/chat_core/convert.hpp:44:18: error: static assertion failed: Unsupported type for convert<T>. Supported: string_view, string, arithmetic types, RoomName.
-   44 |             std::is_same_v<Decayed, void>,
-      |             ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
-/home/apal/Рабочий стол/Learning_cpp/include/chat_core/convert.hpp:44:18: note: ‘std::is_same_v<std::vector<int>, void>’ evaluates to false
+/home/apal/Рабочий стол/Learning_cpp/src/application/convert.hpp:34:33: error: static assertion failed: Unsupported type for convert
+   34 |         static_assert(sizeof(T) == 0, "Unsupported type for convert");
+      |                       ~~~~~~~~~~^~~~
+/home/apal/Рабочий стол/Learning_cpp/src/application/convert.hpp:34:33: note: the comparison reduces to ‘(24 == 0)’
 gmake[3]: *** [CMakeFiles/chat_compile_fail_test.dir/build.make:79: CMakeFiles/chat_compile_fail_test.dir/tests/test_compile_fail.cpp.o] Ошибка 1
-gmake[2]: *** [CMakeFiles/Makefile2:190: CMakeFiles/chat_compile_fail_test.dir/all] Ошибка 2
-gmake[1]: *** [CMakeFiles/Makefile2:197: CMakeFiles/chat_compile_fail_test.dir/rule] Ошибка 2
-gmake: *** [Makefile:180: chat_compile_fail_test] Ошибка 2
+gmake[2]: *** [CMakeFiles/Makefile2:299: CMakeFiles/chat_compile_fail_test.dir/all] Ошибка 2
+gmake[1]: *** [CMakeFiles/Makefile2:306: CMakeFiles/chat_compile_fail_test.dir/rule] Ошибка 2
+gmake: *** [Makefile:213: chat_compile_fail_test] Ошибка 2
 <end of output>
-Test time =   0.52 sec
+Test time =   0.56 sec
 ----------------------------------------------------------
 Test Passed.
-"compile_fail_test" end time: Oct 24 09:25 +05
+"compile_fail_test" end time: Dec 04 23:43 +05
 "compile_fail_test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Oct 24 09:25 +05
+End testing: Dec 04 23:43 +05

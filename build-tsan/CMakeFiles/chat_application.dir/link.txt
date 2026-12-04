@@ -1,0 +1,2 @@
+/usr/bin/ar qc libchat_application.a CMakeFiles/chat_application.dir/src/application_impl/chat_service.cpp.o CMakeFiles/chat_application.dir/src/application_impl/command_registry.cpp.o CMakeFiles/chat_application.dir/src/application_impl/lexer.cpp.o
+/usr/bin/ranlib libchat_application.a
