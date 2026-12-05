@@ -26,6 +26,11 @@ std::string ChatService::set_nickname(const std::string& nickname) {
 std::string ChatService::join_room(const std::string& room) {
     store_->create_room(room);
     auto* r = store_->room(room);
+    auto cfg = config_.get();
+    
+    if (store_->room_count() >= cfg->max_rooms && !store_->room(room)) {
+        return "Max rooms limit reached (" + std::to_string(cfg->max_rooms) + ")";
+    }
     if (!r) return "Failed to create room";
 
     if (!current_user_.empty()) {
@@ -49,6 +54,12 @@ std::string ChatService::leave_room(const std::string& room) {
 }
 
 std::string ChatService::post_message(const std::string& room, std::string text) {
+    auto cfg = config_.get();
+    
+    if (text.size() > cfg->max_message_size) {
+        return "Message too long (max " + std::to_string(cfg->max_message_size) + ")";
+    }
+
     auto* r = store_->room(room);
     if (!r) return "Room not found: " + room;
 

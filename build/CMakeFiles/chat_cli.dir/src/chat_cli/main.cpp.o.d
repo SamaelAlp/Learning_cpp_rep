@@ -282,6 +282,7 @@ CMakeFiles/chat_cli.dir/src/chat_cli/main.cpp.o: \
  /home/apal/Рабочий\ стол/Learning_cpp/src/domain/ievent_publisher.hpp \
  /home/apal/Рабочий\ стол/Learning_cpp/src/domain/events.hpp \
  /usr/include/c++/15/variant \
+ /home/apal/Рабочий\ стол/Learning_cpp/src/domain/server_config.hpp \
  /home/apal/Рабочий\ стол/Learning_cpp/src/application/command_registry.hpp \
  /home/apal/Рабочий\ стол/Learning_cpp/src/application/command_handler.hpp \
  /home/apal/Рабочий\ стол/Learning_cpp/src/application/convert.hpp \

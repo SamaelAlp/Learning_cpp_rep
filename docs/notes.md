@@ -1,21 +1,22 @@
-## Эксперимент с модулями C++20
+## Почему на x86 тест с relaxed проходит
 
-**Цель:** Перевести `include/chat_core/concepts.hpp` в модуль C++20.
+На x86 действует модель TSO (Total Store Order): процессор не переставляет
+записи относительно других записей. Поэтому даже с `memory_order_relaxed`
+читатель почти всегда видит корректно инициализированный объект.
 
-**Что было сделано:**
-1. Создан файл `chat_core_concepts.cppm`:
-   ```cpp
-   export module chat_core.concepts;
-   import <concepts>;
-   import <string>;
-   import <string_view>;
-   import <vector>;
-   import <byte>;
+Но это **случайность архитектуры**, а не гарантия языка:
+1. Компилятор всё равно может переставить записи при оптимизации
+2. На ARM/POWER/RISC-V процессор переставляет записи, и тест упадёт
 
-   export namespace chat {
-       template <typename T>
-       concept NickLike = requires(T t) {
-           { std::string_view(t) } -> std::convertible_to<std::string_view>;
-           requires std::equality_comparable<T>;
-       };
-   }
+Поэтому мы используем `memory_order_release` при публикации и
+`memory_order_acquire` при чтении — это даёт гарантию на любой архитектуре.
+
+## На какой архитектуре это проявилось бы
+
+- **ARM** (Apple Silicon, Ampere Altra, большинство мобильных CPU)
+- **POWER** (IBM Power10, используется в мейнфреймах)
+- **RISC-V** (SiFive, T-Head — набирает популярность в embedded)
+
+На этих CPU без release/acquire утверждение `assert(cfg->max_message_size == 8192)`
+может упасть, потому что процессор исполнит `store(new_config)` до завершения
+записей в поля объекта.

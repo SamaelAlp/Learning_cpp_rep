@@ -19,6 +19,7 @@ CMakeFiles/chat_cli.dir/src/chat_cli/main.cpp.o: /home/apal/Рабочий\ ст
   /home/apal/Рабочий\ стол/Learning_cpp/src/domain/metrics.hpp \
   /home/apal/Рабочий\ стол/Learning_cpp/src/domain/ring_buffer.hpp \
   /home/apal/Рабочий\ стол/Learning_cpp/src/domain/room.hpp \
+  /home/apal/Рабочий\ стол/Learning_cpp/src/domain/server_config.hpp \
   /home/apal/Рабочий\ стол/Learning_cpp/src/domain/spy.hpp \
   /home/apal/Рабочий\ стол/Learning_cpp/src/domain/user.hpp \
   /home/apal/Рабочий\ стол/Learning_cpp/src/infrastructure/fake_clock.hpp \
@@ -657,6 +658,8 @@ libchat_infrastructure.a:
 
 /usr/include/x86_64-linux-gnu/asm/errno.h:
 
+/usr/include/unistd.h:
+
 /usr/include/c++/15/clocale:
 
 /usr/include/c++/15/bits/sstream.tcc:
@@ -793,6 +796,12 @@ libchat_infrastructure.a:
 
 /usr/include/c++/15/bits/codecvt.h:
 
+/usr/include/c++/15/bits/shared_ptr.h:
+
+/usr/include/c++/15/bits/nested_exception.h:
+
+/usr/include/linux/sched/types.h:
+
 /usr/include/x86_64-linux-gnu/bits/errno.h:
 
 /usr/include/c++/15/bits/ranges_algo.h:
@@ -818,6 +827,10 @@ libchat_infrastructure.a:
 /usr/include/c++/15/bits/ostream.h:
 
 /usr/include/c++/15/fstream:
+
+/usr/include/c++/15/bits/stringfwd.h:
+
+/usr/include/c++/15/bits/erase_if.h:
 
 /usr/include/c++/15/bits/alloc_traits.h:
 
@@ -851,10 +864,6 @@ libchat_infrastructure.a:
 
 /usr/include/c++/15/bits/align.h:
 
-/usr/include/c++/15/bits/nested_exception.h:
-
-/usr/include/linux/sched/types.h:
-
 /home/apal/Рабочий\ стол/Learning_cpp/src/domain/ring_buffer.hpp:
 
 /home/apal/Рабочий\ стол/Learning_cpp/src/infrastructure/real_clock.hpp:
@@ -880,12 +889,6 @@ libchat_infrastructure.a:
 /usr/include/c++/15/bits/stl_relops.h:
 
 /usr/include/c++/15/bits/atomic_base.h:
-
-/usr/include/c++/15/bits/shared_ptr.h:
-
-/usr/include/c++/15/bits/erase_if.h:
-
-/usr/include/c++/15/bits/stringfwd.h:
 
 /usr/include/c++/15/bits/quoted_string.h:
 
@@ -1053,6 +1056,10 @@ libchat_infrastructure.a:
 
 /usr/include/c++/15/cstring:
 
+/usr/lib/x86_64-linux-gnu/libkrb5support.so.0:
+
+/usr/include/c++/15/bits/basic_ios.tcc:
+
 /usr/include/c++/15/bits/stl_pair.h:
 
 /usr/include/c++/15/bits/stl_bvector.h:
@@ -1064,10 +1071,6 @@ CMakeFiles/chat_cli.dir/src/chat_cli/main.cpp.o:
 /usr/include/c++/15/memory:
 
 /usr/include/c++/15/vector:
-
-/usr/lib/x86_64-linux-gnu/libkrb5support.so.0:
-
-/usr/include/c++/15/bits/basic_ios.tcc:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/libgcc_s.so:
 
@@ -1297,6 +1300,8 @@ libchat_application.a:
 
 /usr/include/wctype.h:
 
+/home/apal/Рабочий\ стол/Learning_cpp/src/domain/server_config.hpp:
+
 /usr/include/sched.h:
 
 /usr/include/stdlib.h:
@@ -1312,5 +1317,3 @@ libchat_application.a:
 /usr/include/x86_64-linux-gnu/bits/getopt_posix.h:
 
 /usr/include/time.h:
-
-/usr/include/unistd.h:

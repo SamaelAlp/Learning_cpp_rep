@@ -408,6 +408,7 @@ CMakeFiles/chat_tests.dir/tests/test_chat_service.cpp.o: /home/apal/Рабочи
   /home/apal/Рабочий\ стол/Learning_cpp/src/domain/metrics.hpp \
   /home/apal/Рабочий\ стол/Learning_cpp/src/domain/ring_buffer.hpp \
   /home/apal/Рабочий\ стол/Learning_cpp/src/domain/room.hpp \
+  /home/apal/Рабочий\ стол/Learning_cpp/src/domain/server_config.hpp \
   /home/apal/Рабочий\ стол/Learning_cpp/src/domain/spy.hpp \
   /home/apal/Рабочий\ стол/Learning_cpp/src/domain/user.hpp \
   /home/apal/Рабочий\ стол/Learning_cpp/src/infrastructure/fake_clock.hpp \

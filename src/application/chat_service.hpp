@@ -5,6 +5,7 @@
 #include "iclock.hpp"
 #include "ilog_sink.hpp"
 #include "ievent_publisher.hpp"
+#include "server_config.hpp"
 
 #include <memory>
 #include <string>
@@ -33,8 +34,12 @@ public:
     [[nodiscard]] IChatStore& store() noexcept { return *store_; }
     [[nodiscard]] const IChatStore& store() const noexcept { return *store_; }
 
+    [[nodiscard]] ServerConfig& config() noexcept { return config_; }
+    [[nodiscard]] const ServerConfig& config() const noexcept { return config_; }
+
 private:
     Metrics metrics_;
+    ServerConfig config_; 
     std::unique_ptr<IChatStore> store_;
     const IClock& clock_;
     ILogSink& log_;

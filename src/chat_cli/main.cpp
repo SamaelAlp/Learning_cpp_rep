@@ -81,6 +81,7 @@ int main(int argc, char* argv[]) {
                "  /msg <room> <text>\n"
                "  /broadcast <text>\n"
                "  /stats\n"
+               "  /config set\n"
                "  /history <room>\n"
                "  /rooms\n"
                "  /quit\n";
@@ -125,13 +126,33 @@ int main(int argc, char* argv[]) {
         return result;
     });
 
-    registry.register_command("/stats", [&]() -> std::string {
-        return "Messages: " + std::to_string(service.metrics().messages_delivered()) +
-            "\nRooms: " + std::to_string(service.metrics().rooms_created()) +
-            "\nActive connections: " + std::to_string(service.metrics().active_connections());
+    registry.register_command("/config", [&]() -> std::string {
+        auto cfg = service.config().get();
+        return "Current config:\n"
+            "  max_message_size: " + std::to_string(cfg->max_message_size) + "\n"
+            "  idle_timeout: " + std::to_string(cfg->idle_timeout.count()) + "s\n"
+            "  max_rooms: " + std::to_string(cfg->max_rooms);
     });
 
-    std::cout << "Chat CLI (stage 11). Engine: " << engine_name << "\n\n";
+    registry.register_command("/config-set", [&](std::string key, std::string value) -> std::string {
+        auto cfg = std::make_shared<Config>(*service.config().get());
+        if (key == "max_message_size") cfg->max_message_size = std::stoul(value);
+        else if (key == "idle_timeout") cfg->idle_timeout = std::chrono::seconds{std::stoul(value)};
+        else if (key == "max_rooms") cfg->max_rooms = std::stoul(value);
+        else return "Unknown key: " + key;
+        service.config().set(cfg);
+        return "Updated: " + key + " = " + value;
+    });
+
+    registry.register_command("/config", [&]() -> std::string {
+        auto cfg = service.config().get();  // читаем через acquire
+        return "Current config:\n"
+            "  max_message_size: " + std::to_string(cfg->max_message_size) + "\n"
+            "  idle_timeout: " + std::to_string(cfg->idle_timeout.count()) + "s\n"
+            "  max_rooms: " + std::to_string(cfg->max_rooms);
+    });
+
+    std::cout << "Chat CLI (stage 12). Engine: " << engine_name << "\n\n";
     
     std::string line;
     while (true) {
