@@ -1,0 +1,39 @@
+# Минимальный конфиг Ergo для учебного IRC-сервера
+server:
+  name: "irc.chat.local"
+  listen-addresses:
+    - "0.0.0.0:6667"
+  # Без TLS для простоты тестирования
+  connection-limits:
+    cidr-len-ipv4: 32
+    cidr-len-ipv6: 128
+    connections-per-cidr: 16
+  connection-throttling:
+    enabled: false
+
+accounts:
+  registration:
+    enabled: false
+  nick-reservation:
+    enabled: false
+    allow-multiple-nicks: true
+
+channels:
+  registration:
+    enabled: false
+  # Разрешаем создание каналов на лету
+  default-modes: +nt
+
+limits:
+  nicklen: 32
+  channellen: 64
+  awaylen: 200
+  kicklen: 390
+  topiclen: 390
+  monitor-entries: 100
+
+datastore:
+  path: "/ircd/db/ergo.db"
+
+logs:
+  - level: "debug"

@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=thread -g -g -Wl,--dependency-file=CMakeFiles/bench_lock_free.dir/link.d CMakeFiles/bench_lock_free.dir/benchmarks/bench_lock_free.cpp.o -o bench_lock_free  libchat_infrastructure.a -latomic libchat_application.a /usr/local/lib/liblab_kafka.a /usr/lib/x86_64-linux-gnu/librdkafka.so

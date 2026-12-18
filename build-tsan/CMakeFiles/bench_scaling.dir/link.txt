@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=thread -g -g -Wl,--dependency-file=CMakeFiles/bench_scaling.dir/link.d CMakeFiles/bench_scaling.dir/benchmarks/bench_scaling.cpp.o -o bench_scaling  libchat_infrastructure.a libchat_application.a -latomic /usr/local/lib/liblab_kafka.a /usr/lib/x86_64-linux-gnu/librdkafka.so
