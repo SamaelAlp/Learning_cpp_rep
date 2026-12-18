@@ -211,15 +211,24 @@ std::string IrcClient::format_reply(const protocol::ServerReply& reply) {
         using T = std::decay_t<decltype(r)>;
         if constexpr (std::is_same_v<T, protocol::NumericReply>) {
             std::ostringstream oss;
-            oss << "[" << r.code << "] ";
-            for (const auto& p : r.params) oss << p << " ";
-            if (r.trailing) oss << ": " << *r.trailing;
+            oss << "[" << r.code << "] " << r.target;  // ← добавили target
+            for (const auto& p : r.params) {
+                oss << " " << p;
+            }
+            if (r.trailing) {
+                oss << " :" << *r.trailing;  // ← убрали пробел перед ':'
+            }
             return oss.str();
         } else {
+            // MessageFromUser
             std::ostringstream oss;
             oss << "<" << r.nick << "> " << r.command;
-            for (const auto& p : r.params) oss << " " << p;
-            if (r.trailing) oss << " :" << *r.trailing;
+            for (const auto& p : r.params) {
+                oss << " " << p;
+            }
+            if (r.trailing) {
+                oss << " :" << *r.trailing;
+            }
             return oss.str();
         }
     }, reply);

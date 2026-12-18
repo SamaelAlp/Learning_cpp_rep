@@ -7,6 +7,9 @@
 
 namespace chat::protocol {
 
+// ═══════════════════════════════════════════════════════════════
+// Поиск конца строки (\r\n)
+// ═══════════════════════════════════════════════════════════════
 std::size_t Codec::find_line_end(std::string_view buffer) {
     for (std::size_t i = 0; i + 1 < buffer.size(); ++i) {
         if (buffer[i] == '\r' && buffer[i + 1] == '\n') {
@@ -16,9 +19,12 @@ std::size_t Codec::find_line_end(std::string_view buffer) {
     return std::string_view::npos;
 }
 
+// ═══════════════════════════════════════════════════════════════
+// Декодирование
+// ═══════════════════════════════════════════════════════════════
 DecodeResult Codec::decode(std::string_view buffer) {
     DecodeResult result;
-    
+
     std::size_t line_end = find_line_end(buffer);
     if (line_end == std::string_view::npos) {
         if (buffer.size() > MAX_LINE_LENGTH) {
@@ -31,23 +37,28 @@ DecodeResult Codec::decode(std::string_view buffer) {
     }
 
     std::string_view line = buffer.substr(0, line_end);
-    std::size_t consumed = line_end + 2;
 
-    if (line.size() > MAX_LINE_LENGTH - 2) {
+    // ИСПРАВЛЕНИЕ: сохраняем consumed после parse_client_line
+    result = parse_client_line(line);
+    result.consumed = line_end + 2;  // включая \r\n
+
+    // Проверка длины (если ещё не было ошибки)
+    if (result.status == DecodeResult::Status::Ok &&
+        line.size() > MAX_LINE_LENGTH - 2) {
         result.status = DecodeResult::Status::FormatError;
         result.error_message = "Line too long";
-        result.consumed = consumed;
-        return result;
     }
 
-    result = parse_client_line(line);
-    result.consumed = consumed;  // ← ВАЖНО: сохраняем consumed после parse_client_line
     return result;
 }
 
+// ═══════════════════════════════════════════════════════════════
+// Разбор строки: команда клиента или ответ сервера
+// ═══════════════════════════════════════════════════════════════
 DecodeResult Codec::parse_client_line(std::string_view line) {
     DecodeResult result;
     result.status = DecodeResult::Status::Ok;
+    // consumed устанавливается в decode()
 
     if (line.empty()) {
         result.status = DecodeResult::Status::FormatError;
@@ -55,20 +66,12 @@ DecodeResult Codec::parse_client_line(std::string_view line) {
         return result;
     }
 
-    // ═══════════════════════════════════════════════════════════════
-    // Если строка начинается с ':' — это ОТВЕТ СЕРВЕРА
-    // Формат: [:prefix] command [params] [:trailing]
-    // Примеры:
-    //   :irc.test 001 alice :Welcome
-    //   :bob!bob@host PRIVMSG #general :Hello!
-    // ═══════════════════════════════════════════════════════════════
+    // Если строка начинается с ':' — это ответ сервера
     if (line[0] == ':') {
         return parse_server_line(line);
     }
 
-    // ═══════════════════════════════════════════════════════════════
-    // Иначе — КОМАНДА КЛИЕНТА
-    // ═══════════════════════════════════════════════════════════════
+    // Иначе — команда клиента
     std::vector<std::string> tokens;
     std::string current;
     bool in_trailing = false;
@@ -174,22 +177,15 @@ DecodeResult Codec::parse_client_line(std::string_view line) {
 }
 
 // ═══════════════════════════════════════════════════════════════
-// Разбор ОТВЕТА СЕРВЕРА
-// ═══════════════════════════════════════════════════════════════
-// Формат: :prefix command [params] [:trailing]
-// Примеры:
-//   :irc.test 001 alice :Welcome to the network
-//   :irc.test 353 alice = #general :alice bob
-//   :bob!bob@host PRIVMSG #general :Hello!
+// Разбор ответа сервера
 // ═══════════════════════════════════════════════════════════════
 DecodeResult Codec::parse_server_line(std::string_view line) {
     DecodeResult result;
     result.status = DecodeResult::Status::Ok;
+    // consumed устанавливается в decode()
 
-    // Убираем начальный ':'
     std::string_view rest = line.substr(1);
 
-    // Извлекаем префикс (до первого пробела)
     auto space_pos = rest.find(' ');
     if (space_pos == std::string_view::npos) {
         result.status = DecodeResult::Status::FormatError;
@@ -200,7 +196,6 @@ DecodeResult Codec::parse_server_line(std::string_view line) {
     std::string prefix(rest.substr(0, space_pos));
     rest = rest.substr(space_pos + 1);
 
-    // Пропускаем лишние пробелы
     while (!rest.empty() && rest[0] == ' ') {
         rest = rest.substr(1);
     }
@@ -211,7 +206,6 @@ DecodeResult Codec::parse_server_line(std::string_view line) {
         return result;
     }
 
-    // Разбираем оставшуюся часть на токены
     std::vector<std::string> tokens;
     std::string current;
     bool in_trailing = false;
@@ -235,7 +229,8 @@ DecodeResult Codec::parse_server_line(std::string_view line) {
         }
     }
 
-    if (!current.empty()) {
+    // КЛЮЧЕВОЕ: не добавляем trailing в tokens, иначе он будет продублирован
+    if (!in_trailing && !current.empty()) {
         tokens.push_back(current);
     }
 
@@ -247,63 +242,52 @@ DecodeResult Codec::parse_server_line(std::string_view line) {
 
     std::string command = tokens[0];
 
-    // ═══════════════════════════════════════════════════════════════
-    // Проверяем, числовой это код (3 цифры) или команда
-    // ═══════════════════════════════════════════════════════════════
-    bool is_numeric = command.size() == 3 && 
+    bool is_numeric = command.size() == 3 &&
                       std::all_of(command.begin(), command.end(), ::isdigit);
 
     if (is_numeric) {
-        // Числовой ответ: :server CODE target [params] [:trailing]
-        // Пример: :irc.test 001 alice :Welcome
         NumericReply reply;
         reply.code = static_cast<uint16_t>(std::stoi(command));
 
-        // Первый параметр после кода — target (ник получателя)
         if (tokens.size() > 1) {
             reply.target = tokens[1];
         }
 
-        // Остальные параметры (кроме последнего, если есть trailing)
         for (std::size_t i = 2; i < tokens.size(); ++i) {
             reply.params.push_back(tokens[i]);
         }
 
-        // Trailing (последний токен, если был ":")
         if (in_trailing) {
             reply.trailing = current;
         }
 
         result.reply = reply;
     } else {
-        // Команда от пользователя: :nick!user@host COMMAND [params] [:trailing]
-        // Пример: :bob!bob@host PRIVMSG #general :Hello!
         MessageFromUser msg;
 
-        // Разбираем префикс: nick!user@host
         auto excl_pos = prefix.find('!');
         auto at_pos = prefix.find('@');
 
-        if (excl_pos != std::string::npos && at_pos != std::string::npos && excl_pos < at_pos) {
+        if (excl_pos != std::string::npos &&
+            at_pos != std::string::npos &&
+            excl_pos < at_pos) {
             msg.nick = prefix.substr(0, excl_pos);
             msg.user = prefix.substr(excl_pos + 1, at_pos - excl_pos - 1);
             msg.host = prefix.substr(at_pos + 1);
         } else {
-            // Префикс без user@host — это имя сервера
             msg.nick = prefix;
             msg.user = prefix;
             msg.host = "localhost";
         }
 
         msg.command = command;
-        std::transform(msg.command.begin(), msg.command.end(), msg.command.begin(), ::toupper);
+        std::transform(msg.command.begin(), msg.command.end(),
+                      msg.command.begin(), ::toupper);
 
-        // Параметры (все кроме trailing)
         for (std::size_t i = 1; i < tokens.size(); ++i) {
             msg.params.push_back(tokens[i]);
         }
 
-        // Trailing
         if (in_trailing) {
             msg.trailing = current;
         }
@@ -314,35 +298,47 @@ DecodeResult Codec::parse_server_line(std::string_view line) {
     return result;
 }
 
-// ← ИСПРАВЛЕНИЕ: encode для конкретных типов ДОБАВЛЯЕТ \r\n
+// ═══════════════════════════════════════════════════════════════
+// Кодирование ответов сервера
+// ═══════════════════════════════════════════════════════════════
+//
+// ИСПРАВЛЕНИЕ: каждая перегрузка encode() добавляет \r\n в конце,
+// потому что тесты вызывают encode() напрямую для NumericReply и
+// MessageFromUser, и ожидают получить полную строку с \r\n.
+// ═══════════════════════════════════════════════════════════════
+
+std::string Codec::encode(const ServerReply& reply) {
+    // format_server_line уже возвращает строку с \r\n (через encode(r))
+    return format_server_line(reply);
+}
+
 std::string Codec::encode(const NumericReply& reply) {
     std::ostringstream oss;
-    oss << ":irc.chat.local " << std::setfill('0') << std::setw(3) << reply.code << " " << reply.target;
+    oss << ":irc.chat.local "
+        << std::setfill('0') << std::setw(3) << reply.code
+        << " " << reply.target;
     for (const auto& param : reply.params) {
         oss << " " << param;
     }
     if (reply.trailing) {
         oss << " :" << *reply.trailing;
     }
-    oss << "\r\n";  // ← ДОБАВЛЕНО
-    return oss.str();
+    // ИСПРАВЛЕНИЕ: добавляем \r\n
+    return oss.str() + "\r\n";
 }
 
 std::string Codec::encode(const MessageFromUser& msg) {
     std::ostringstream oss;
-    oss << ":" << msg.nick << "!" << msg.user << "@" << msg.host << " " << msg.command;
+    oss << ":" << msg.nick << "!" << msg.user << "@" << msg.host
+        << " " << msg.command;
     for (const auto& param : msg.params) {
         oss << " " << param;
     }
     if (msg.trailing) {
         oss << " :" << *msg.trailing;
     }
-    oss << "\r\n";  // ← ДОБАВЛЕНО
-    return oss.str();
-}
-
-std::string Codec::encode(const ServerReply& reply) {
-    return format_server_line(reply);  // ← УБРАНО дублирование \r\n
+    // ИСПРАВЛЕНИЕ: добавляем \r\n
+    return oss.str() + "\r\n";
 }
 
 std::string Codec::format_server_line(const ServerReply& reply) {
