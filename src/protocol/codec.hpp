@@ -65,6 +65,10 @@ public:
 
     // Собрать строку ответа сервера (без \r\n).
     static std::string format_server_line(const ServerReply& reply);
+
+private:
+    static DecodeResult parse_server_line(std::string_view line);
+    
 };
 
 } // namespace chat::protocol

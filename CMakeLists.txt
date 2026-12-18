@@ -9,7 +9,11 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 # Зависимости
 # ═══════════════════════════════════════════════════════════════
 find_package(GTest REQUIRED)
+find_package(Boost REQUIRED)
+find_package(Threads REQUIRED)
 find_package(lab_kafka REQUIRED)
+find_package(PkgConfig REQUIRED)
+pkg_check_modules(RDKAFKA REQUIRED IMPORTED_TARGET rdkafka++)
 
 enable_testing()
 
@@ -73,12 +77,34 @@ target_link_libraries(chat_infrastructure PUBLIC
     chat_protocol
     atomic
     lab_kafka
-    rdkafka++
-    rdkafka 
+    PkgConfig::RDKAFKA 
 )
 
 # ═══════════════════════════════════════════════════════════════
-# CLI-клиент
+# Слой client (Этап 14)
+# ═══════════════════════════════════════════════════════════════
+add_library(chat_client
+    src/client_impl/irc_client.cpp
+)
+target_include_directories(chat_client PUBLIC
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/client
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/protocol
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/domain
+)
+target_link_libraries(chat_client PUBLIC
+    chat_protocol
+    Boost::boost
+    Threads::Threads
+)
+
+# ═══════════════════════════════════════════════════════════════
+# IRC-клиент (исполняемый файл)
+# ═══════════════════════════════════════════════════════════════
+add_executable(chat_irc_client src/chat_irc_client/main.cpp)
+target_link_libraries(chat_irc_client PRIVATE chat_client)
+
+# ═══════════════════════════════════════════════════════════════
+# CLI-клиент (старый, без сети)
 # ═══════════════════════════════════════════════════════════════
 add_executable(chat_cli src/chat_cli/main.cpp)
 target_link_libraries(chat_cli PRIVATE
@@ -135,11 +161,15 @@ add_executable(chat_tests
     tests/test_lock_free_stack.cpp
     tests/test_aba.cpp
     tests/test_spin_lock.cpp
+
+    # Client (Этап 14)
+    tests/test_irc_client.cpp
 )
 target_link_libraries(chat_tests PRIVATE
     chat_application
     chat_infrastructure
     chat_protocol
+    chat_client
     GTest::gtest_main
 )
 

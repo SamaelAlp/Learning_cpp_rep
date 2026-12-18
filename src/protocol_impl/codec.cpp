@@ -55,6 +55,20 @@ DecodeResult Codec::parse_client_line(std::string_view line) {
         return result;
     }
 
+    // ═══════════════════════════════════════════════════════════════
+    // Если строка начинается с ':' — это ОТВЕТ СЕРВЕРА
+    // Формат: [:prefix] command [params] [:trailing]
+    // Примеры:
+    //   :irc.test 001 alice :Welcome
+    //   :bob!bob@host PRIVMSG #general :Hello!
+    // ═══════════════════════════════════════════════════════════════
+    if (line[0] == ':') {
+        return parse_server_line(line);
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // Иначе — КОМАНДА КЛИЕНТА
+    // ═══════════════════════════════════════════════════════════════
     std::vector<std::string> tokens;
     std::string current;
     bool in_trailing = false;
@@ -154,6 +168,147 @@ DecodeResult Codec::parse_client_line(std::string_view line) {
     else {
         std::vector<std::string> params(tokens.begin() + 1, tokens.end());
         result.command = UnknownCommand{command, params};
+    }
+
+    return result;
+}
+
+// ═══════════════════════════════════════════════════════════════
+// Разбор ОТВЕТА СЕРВЕРА
+// ═══════════════════════════════════════════════════════════════
+// Формат: :prefix command [params] [:trailing]
+// Примеры:
+//   :irc.test 001 alice :Welcome to the network
+//   :irc.test 353 alice = #general :alice bob
+//   :bob!bob@host PRIVMSG #general :Hello!
+// ═══════════════════════════════════════════════════════════════
+DecodeResult Codec::parse_server_line(std::string_view line) {
+    DecodeResult result;
+    result.status = DecodeResult::Status::Ok;
+
+    // Убираем начальный ':'
+    std::string_view rest = line.substr(1);
+
+    // Извлекаем префикс (до первого пробела)
+    auto space_pos = rest.find(' ');
+    if (space_pos == std::string_view::npos) {
+        result.status = DecodeResult::Status::FormatError;
+        result.error_message = "Invalid server message: no command after prefix";
+        return result;
+    }
+
+    std::string prefix(rest.substr(0, space_pos));
+    rest = rest.substr(space_pos + 1);
+
+    // Пропускаем лишние пробелы
+    while (!rest.empty() && rest[0] == ' ') {
+        rest = rest.substr(1);
+    }
+
+    if (rest.empty()) {
+        result.status = DecodeResult::Status::FormatError;
+        result.error_message = "Invalid server message: no command";
+        return result;
+    }
+
+    // Разбираем оставшуюся часть на токены
+    std::vector<std::string> tokens;
+    std::string current;
+    bool in_trailing = false;
+
+    for (std::size_t i = 0; i < rest.size(); ++i) {
+        char c = rest[i];
+
+        if (in_trailing) {
+            current += c;
+        } else if (c == ' ') {
+            if (!current.empty()) {
+                tokens.push_back(current);
+                current.clear();
+            }
+        } else if (c == ':' && current.empty()) {
+            in_trailing = true;
+            current = std::string(rest.substr(i + 1));
+            break;
+        } else {
+            current += c;
+        }
+    }
+
+    if (!current.empty()) {
+        tokens.push_back(current);
+    }
+
+    if (tokens.empty()) {
+        result.status = DecodeResult::Status::FormatError;
+        result.error_message = "Invalid server message: no command";
+        return result;
+    }
+
+    std::string command = tokens[0];
+
+    // ═══════════════════════════════════════════════════════════════
+    // Проверяем, числовой это код (3 цифры) или команда
+    // ═══════════════════════════════════════════════════════════════
+    bool is_numeric = command.size() == 3 && 
+                      std::all_of(command.begin(), command.end(), ::isdigit);
+
+    if (is_numeric) {
+        // Числовой ответ: :server CODE target [params] [:trailing]
+        // Пример: :irc.test 001 alice :Welcome
+        NumericReply reply;
+        reply.code = static_cast<uint16_t>(std::stoi(command));
+
+        // Первый параметр после кода — target (ник получателя)
+        if (tokens.size() > 1) {
+            reply.target = tokens[1];
+        }
+
+        // Остальные параметры (кроме последнего, если есть trailing)
+        for (std::size_t i = 2; i < tokens.size(); ++i) {
+            reply.params.push_back(tokens[i]);
+        }
+
+        // Trailing (последний токен, если был ":")
+        if (in_trailing) {
+            reply.trailing = current;
+        }
+
+        result.reply = reply;
+    } else {
+        // Команда от пользователя: :nick!user@host COMMAND [params] [:trailing]
+        // Пример: :bob!bob@host PRIVMSG #general :Hello!
+        MessageFromUser msg;
+
+        // Разбираем префикс: nick!user@host
+        auto excl_pos = prefix.find('!');
+        auto at_pos = prefix.find('@');
+
+        if (excl_pos != std::string::npos && at_pos != std::string::npos && excl_pos < at_pos) {
+            msg.nick = prefix.substr(0, excl_pos);
+            msg.user = prefix.substr(excl_pos + 1, at_pos - excl_pos - 1);
+            msg.host = prefix.substr(at_pos + 1);
+        } else {
+            // Префикс без user@host — это имя сервера
+            msg.nick = prefix;
+            msg.user = prefix;
+            msg.host = "localhost";
+        }
+
+        msg.command = command;
+        std::transform(msg.command.begin(), msg.command.end(), msg.command.begin(), ::toupper);
+
+        // Параметры (все кроме trailing)
+        for (std::size_t i = 1; i < tokens.size(); ++i) {
+            msg.params.push_back(tokens[i]);
+        }
+
+        // Trailing
+        if (in_trailing) {
+            msg.trailing = current;
+        }
+
+        result.reply = msg;
     }
 
     return result;

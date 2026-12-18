@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I"/home/apal/Рабочий стол/Learning_cpp/include"
+CXX_INCLUDES = -I"/home/apal/Рабочий стол/Learning_cpp/src/application" -I"/home/apal/Рабочий стол/Learning_cpp/src/domain" -I"/home/apal/Рабочий стол/Learning_cpp/src/infrastructure" -I"/home/apal/Рабочий стол/Learning_cpp/src/protocol" -isystem /usr/include/p11-kit-1 -isystem /usr/include/cjson -isystem /usr/include/mit-krb5
 
-CXX_FLAGS = -O3 -DNDEBUG -std=c++20 -Wall -Wextra -Wshadow
+CXX_FLAGS = -O3 -DNDEBUG -std=c++23
 

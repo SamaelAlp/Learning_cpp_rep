@@ -1,127 +1,195 @@
 {
-  "tests": 49,
+  "tests": 142,
   "name": "AllTests",
   "testsuites": [
     {
+      "name": "Concepts",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "NickLikeAcceptsValidTypes",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_concepts.cpp",
+          "line": 11
+        },
+        {
+          "name": "MessageIsSerializable",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_concepts.cpp",
+          "line": 25
+        }
+      ]
+    },
+    {
       "name": "Message",
-      "tests": 7,
+      "tests": 9,
       "testsuite": [
         {
           "name": "TextMessageCreation",
           "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_message.cpp",
-          "line": 10
+          "line": 13
         },
         {
           "name": "SystemMessageCreation",
           "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_message.cpp",
-          "line": 21
+          "line": 24
         },
         {
           "name": "ReactionMessageCreation",
           "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_message.cpp",
-          "line": 31
+          "line": 34
         },
         {
           "name": "ReactionMessageTryReact",
           "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_message.cpp",
-          "line": 43
+          "line": 46
         },
         {
           "name": "TextMessageTryReactFails",
           "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_message.cpp",
-          "line": 54
+          "line": 57
         },
         {
           "name": "MoveDoesNotInvokeCopy",
           "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_message.cpp",
-          "line": 63
+          "line": 66
         },
         {
           "name": "CopyInvokesCopyNotMove",
           "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_message.cpp",
-          "line": 84
+          "line": 85
+        },
+        {
+          "name": "TimestampFromClock",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_message.cpp",
+          "line": 102
+        },
+        {
+          "name": "MessagesInOrder",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_message.cpp",
+          "line": 111
         }
       ]
     },
     {
-      "name": "OwningBuffer",
-      "tests": 8,
+      "name": "MessageId",
+      "tests": 2,
       "testsuite": [
         {
-          "name": "DefaultIsEmpty",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_owning_buffer.cpp",
-          "line": 9
+          "name": "DefaultSpaceshipOperator",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_message_id.cpp",
+          "line": 7
         },
         {
-          "name": "ConstructWithSize",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_owning_buffer.cpp",
-          "line": 15
-        },
-        {
-          "name": "CopyProducesIndependentMemory",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_owning_buffer.cpp",
-          "line": 25
-        },
-        {
-          "name": "CopyAssignmentProducesIndependentMemory",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_owning_buffer.cpp",
-          "line": 41
-        },
-        {
-          "name": "MoveLeavesSourceInValidState",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_owning_buffer.cpp",
-          "line": 52
-        },
-        {
-          "name": "MoveAssignment",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_owning_buffer.cpp",
-          "line": 67
-        },
-        {
-          "name": "SelfAssignmentDoesNotBreakObject",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_owning_buffer.cpp",
-          "line": 78
-        },
-        {
-          "name": "SwapWorks",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_owning_buffer.cpp",
-          "line": 91
+          "name": "ComparisonWithDifferentSeq",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_message_id.cpp",
+          "line": 20
         }
       ]
     },
     {
-      "name": "ChatStore",
+      "name": "RingBuffer",
       "tests": 6,
       "testsuite": [
         {
-          "name": "CreateRoomIncreasesCount",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
-          "line": 11
+          "name": "EmptyOnConstruction",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_ring_buffer.cpp",
+          "line": 9
         },
         {
-          "name": "RoomReturnsNullptrForUnknown",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "name": "PushBackIncreasesSize",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_ring_buffer.cpp",
+          "line": 16
+        },
+        {
+          "name": "EvictsOldestOnOverflow",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_ring_buffer.cpp",
+          "line": 25
+        },
+        {
+          "name": "WraparoundWorks",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_ring_buffer.cpp",
+          "line": 38
+        },
+        {
+          "name": "AtThrowsOnOutOfRange",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_ring_buffer.cpp",
+          "line": 52
+        },
+        {
+          "name": "ClearResetsState",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_ring_buffer.cpp",
+          "line": 59
+        }
+      ]
+    },
+    {
+      "name": "HistoryIterator",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "EmptyRange",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_history_iterator.cpp",
           "line": 18
         },
         {
-          "name": "RoomReturnsPointerForKnown",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "name": "IterateOverFullBuffer",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_history_iterator.cpp",
           "line": 23
         },
         {
-          "name": "AddMessageToRoom",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
-          "line": 29
+          "name": "IterateAfterEviction",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_history_iterator.cpp",
+          "line": 37
         },
         {
-          "name": "CreateUserAndFind",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
-          "line": 44
+          "name": "WorksWithSTLAlgorithms",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_history_iterator.cpp",
+          "line": 53
         },
         {
-          "name": "RemoveUser",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
-          "line": 54
+          "name": "ConstIterator",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_history_iterator.cpp",
+          "line": 69
+        }
+      ]
+    },
+    {
+      "name": "Convert",
+      "tests": 7,
+      "testsuite": [
+        {
+          "name": "StringView",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_convert.cpp",
+          "line": 10
+        },
+        {
+          "name": "String",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_convert.cpp",
+          "line": 15
+        },
+        {
+          "name": "Int",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_convert.cpp",
+          "line": 20
+        },
+        {
+          "name": "Double",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_convert.cpp",
+          "line": 25
+        },
+        {
+          "name": "RoomName",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_convert.cpp",
+          "line": 30
+        },
+        {
+          "name": "RoomNameWithoutHash",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_convert.cpp",
+          "line": 35
+        },
+        {
+          "name": "InvalidNumber",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_convert.cpp",
+          "line": 39
         }
       ]
     },
@@ -172,122 +240,6 @@
       ]
     },
     {
-      "name": "Dangling",
-      "tests": 2,
-      "testsuite": [
-        {
-          "name": "TokenizeOnTemporaryStringIsDangerous",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_dangling.cpp",
-          "line": 12
-        },
-        {
-          "name": "ParseResultSurvivesInputString",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_dangling.cpp",
-          "line": 23
-        }
-      ]
-    },
-    {
-      "name": "Concepts",
-      "tests": 2,
-      "testsuite": [
-        {
-          "name": "NickLikeAcceptsValidTypes",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_concepts.cpp",
-          "line": 12
-        },
-        {
-          "name": "MessageIsSerializable",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_concepts.cpp",
-          "line": 26
-        }
-      ]
-    },
-    {
-      "name": "Ranges",
-      "tests": 2,
-      "testsuite": [
-        {
-          "name": "HistoryPipelineIsLazy",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_ranges.cpp",
-          "line": 10
-        },
-        {
-          "name": "SortWithProjection",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_ranges.cpp",
-          "line": 47
-        }
-      ]
-    },
-    {
-      "name": "MessageId",
-      "tests": 2,
-      "testsuite": [
-        {
-          "name": "DefaultSpaceshipOperator",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_message_id.cpp",
-          "line": 7
-        },
-        {
-          "name": "ComparisonWithDifferentSeq",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_message_id.cpp",
-          "line": 20
-        }
-      ]
-    },
-    {
-      "name": "DanglingRange",
-      "tests": 1,
-      "testsuite": [
-        {
-          "name": "DemonstratingTheTrap",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_dangling_range.cpp",
-          "line": 28
-        }
-      ]
-    },
-    {
-      "name": "Convert",
-      "tests": 7,
-      "testsuite": [
-        {
-          "name": "StringView",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_convert.cpp",
-          "line": 10
-        },
-        {
-          "name": "String",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_convert.cpp",
-          "line": 15
-        },
-        {
-          "name": "Int",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_convert.cpp",
-          "line": 20
-        },
-        {
-          "name": "Double",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_convert.cpp",
-          "line": 25
-        },
-        {
-          "name": "RoomName",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_convert.cpp",
-          "line": 30
-        },
-        {
-          "name": "RoomNameWithoutHash",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_convert.cpp",
-          "line": 35
-        },
-        {
-          "name": "InvalidNumber",
-          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_convert.cpp",
-          "line": 39
-        }
-      ]
-    },
-    {
       "name": "CommandRegistry",
       "tests": 4,
       "testsuite": [
@@ -310,6 +262,655 @@
           "name": "MultipleArguments",
           "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_command_registry.cpp",
           "line": 42
+        }
+      ]
+    },
+    {
+      "name": "Fnv1a",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "DifferentStringsDifferentHashes",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_fnv1a.cpp",
+          "line": 11
+        },
+        {
+          "name": "EmptyString",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_fnv1a.cpp",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "name": "BadHash",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "AnagramsCollide",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_fnv1a.cpp",
+          "line": 29
+        },
+        {
+          "name": "SameLengthCollisions",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_fnv1a.cpp",
+          "line": 36
+        }
+      ]
+    },
+    {
+      "name": "HashTable",
+      "tests": 7,
+      "testsuite": [
+        {
+          "name": "EmptyOnConstruction",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_hash_engine.cpp",
+          "line": 9
+        },
+        {
+          "name": "TryEmplaceInserts",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_hash_engine.cpp",
+          "line": 15
+        },
+        {
+          "name": "TryEmplaceDoesNotDuplicate",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_hash_engine.cpp",
+          "line": 24
+        },
+        {
+          "name": "FindReturnsPointer",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_hash_engine.cpp",
+          "line": 33
+        },
+        {
+          "name": "EraseRemovesElement",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_hash_engine.cpp",
+          "line": 44
+        },
+        {
+          "name": "RehashOnLoadFactor",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_hash_engine.cpp",
+          "line": 52
+        },
+        {
+          "name": "ForEachKey",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_hash_engine.cpp",
+          "line": 66
+        }
+      ]
+    },
+    {
+      "name": "Deadlock",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "BroadcastDoesNotDeadlock",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_deadlock.cpp",
+          "line": 13
+        },
+        {
+          "name": "SameShardDoesNotDoubleLock",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_deadlock.cpp",
+          "line": 50
+        }
+      ]
+    },
+    {
+      "name": "Invalidation",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "EraseDuringIterationIsDangerous",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_invalidation.cpp",
+          "line": 12
+        },
+        {
+          "name": "RingBufferInvalidationOnPushBack",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_invalidation.cpp",
+          "line": 26
+        },
+        {
+          "name": "MapIteratorInvalidationOnErase",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_invalidation.cpp",
+          "line": 41
+        }
+      ]
+    },
+    {
+      "name": "Dangling",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "TokenizeOnTemporaryStringIsDangerous",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_dangling.cpp",
+          "line": 12
+        },
+        {
+          "name": "ParseResultSurvivesInputString",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_dangling.cpp",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "name": "DanglingRange",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "DemonstratingTheTrap",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_dangling_range.cpp",
+          "line": 28
+        }
+      ]
+    },
+    {
+      "name": "Ranges",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "HistoryPipelineIsLazy",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_ranges.cpp",
+          "line": 16
+        },
+        {
+          "name": "SortWithProjection",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_ranges.cpp",
+          "line": 52
+        }
+      ]
+    },
+    {
+      "name": "ThreadPool",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "SubmitReturnsResult",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_thread_pool.cpp",
+          "line": 12
+        },
+        {
+          "name": "MultipleTasksExecute",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_thread_pool.cpp",
+          "line": 18
+        },
+        {
+          "name": "ShutdownWaitsForTasks",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_thread_pool.cpp",
+          "line": 31
+        },
+        {
+          "name": "RejectsAfterShutdown",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_thread_pool.cpp",
+          "line": 45
+        }
+      ]
+    },
+    {
+      "name": "ShardedStore",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "ConcurrentWrites",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_sharded_store.cpp",
+          "line": 12
+        },
+        {
+          "name": "ScalingWithThreads",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_sharded_store.cpp",
+          "line": 40
+        }
+      ]
+    },
+    {
+      "name": "SessionReaper",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "ReapsInactiveUsers",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_session_reaper.cpp",
+          "line": 12
+        },
+        {
+          "name": "BalkingPattern",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_session_reaper.cpp",
+          "line": 35
+        }
+      ]
+    },
+    {
+      "name": "Codec",
+      "tests": 15,
+      "testsuite": [
+        {
+          "name": "RoundtripNumericReply",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_codec.cpp",
+          "line": 14
+        },
+        {
+          "name": "RoundtripMessageFromUser",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_codec.cpp",
+          "line": 20
+        },
+        {
+          "name": "DecodeNickCommand",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_codec.cpp",
+          "line": 30
+        },
+        {
+          "name": "DecodeJoinCommand",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_codec.cpp",
+          "line": 40
+        },
+        {
+          "name": "DecodePrivmsgCommand",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_codec.cpp",
+          "line": 49
+        },
+        {
+          "name": "DecodeUnknownCommand",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_codec.cpp",
+          "line": 60
+        },
+        {
+          "name": "DecodeNeedMoreData",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_codec.cpp",
+          "line": 75
+        },
+        {
+          "name": "DecodeEmptyBuffer",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_codec.cpp",
+          "line": 82
+        },
+        {
+          "name": "DecodeLineTooLong",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_codec.cpp",
+          "line": 92
+        },
+        {
+          "name": "DecodeEmptyLine",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_codec.cpp",
+          "line": 100
+        },
+        {
+          "name": "DecodeNickTooLong",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_codec.cpp",
+          "line": 107
+        },
+        {
+          "name": "DecodeArbitrarySlicing",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_codec.cpp",
+          "line": 118
+        },
+        {
+          "name": "DecodeMultipleMessages",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_codec.cpp",
+          "line": 148
+        },
+        {
+          "name": "DecodeRandomSlicing",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_codec.cpp",
+          "line": 166
+        },
+        {
+          "name": "DecodeConcatenatedMessages",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_codec.cpp",
+          "line": 202
+        }
+      ]
+    },
+    {
+      "name": "Metrics",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "ConcurrentIncrements",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_metrics.cpp",
+          "line": 10
+        },
+        {
+          "name": "IndependentCounters",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_metrics.cpp",
+          "line": 31
+        }
+      ]
+    },
+    {
+      "name": "ServerConfig",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "PublishAndRead",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_server_config.cpp",
+          "line": 9
+        },
+        {
+          "name": "ConcurrentReads",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_server_config.cpp",
+          "line": 26
+        }
+      ]
+    },
+    {
+      "name": "LockFreeStack",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "PushAndPop",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_lock_free_stack.cpp",
+          "line": 11
+        },
+        {
+          "name": "EmptyOnConstruction",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_lock_free_stack.cpp",
+          "line": 24
+        },
+        {
+          "name": "ConcurrentPushPop",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_lock_free_stack.cpp",
+          "line": 30
+        }
+      ]
+    },
+    {
+      "name": "ABA",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "NaiveStackCorruptsWithoutTaggedPtr",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_aba.cpp",
+          "line": 169
+        },
+        {
+          "name": "InstrumentedStackProtectedByTaggedPtr",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_aba.cpp",
+          "line": 232
+        },
+        {
+          "name": "ConcurrentStressTest",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_aba.cpp",
+          "line": 288
+        }
+      ]
+    },
+    {
+      "name": "SpinLock",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "BasicLockUnlock",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_spin_lock.cpp",
+          "line": 10
+        },
+        {
+          "name": "TryLock",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_spin_lock.cpp",
+          "line": 21
+        },
+        {
+          "name": "ConcurrentAccess",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_spin_lock.cpp",
+          "line": 32
+        }
+      ]
+    },
+    {
+      "name": "IrcClient",
+      "tests": 8,
+      "testsuite": [
+        {
+          "name": "ConnectsToMockServer",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_irc_client.cpp",
+          "line": 90
+        },
+        {
+          "name": "SendsCommand",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_irc_client.cpp",
+          "line": 107
+        },
+        {
+          "name": "ReceivesMessages",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_irc_client.cpp",
+          "line": 134
+        },
+        {
+          "name": "HandlesPartialReads",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_irc_client.cpp",
+          "line": 171
+        },
+        {
+          "name": "SlowServerOneByteAtATime",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_irc_client.cpp",
+          "line": 204
+        },
+        {
+          "name": "ServerDisconnectsMidMessage",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_irc_client.cpp",
+          "line": 242
+        },
+        {
+          "name": "ConnectTimeout",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_irc_client.cpp",
+          "line": 274
+        },
+        {
+          "name": "ConnectToUnreachableHost",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_irc_client.cpp",
+          "line": 293
+        }
+      ]
+    },
+    {
+      "name": "Engines\/ChatServiceTest",
+      "tests": 20,
+      "testsuite": [
+        {
+          "name": "SetNickname\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 61
+        },
+        {
+          "name": "SetNickname\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 61
+        },
+        {
+          "name": "JoinRoomPublishesEvent\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 71
+        },
+        {
+          "name": "JoinRoomPublishesEvent\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 71
+        },
+        {
+          "name": "JoinRoomCreatesRoomIfMissing\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 88
+        },
+        {
+          "name": "JoinRoomCreatesRoomIfMissing\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 88
+        },
+        {
+          "name": "LeaveRoomPublishesEvent\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 99
+        },
+        {
+          "name": "LeaveRoomPublishesEvent\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 99
+        },
+        {
+          "name": "PostMessagePublishesEvent\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 117
+        },
+        {
+          "name": "PostMessagePublishesEvent\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 117
+        },
+        {
+          "name": "PostMessageToUnknownRoom\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 141
+        },
+        {
+          "name": "PostMessageToUnknownRoom\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 141
+        },
+        {
+          "name": "BroadcastPublishesMultipleEvents\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 150
+        },
+        {
+          "name": "BroadcastPublishesMultipleEvents\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 150
+        },
+        {
+          "name": "MessagesHaveCorrectTimestamps\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 176
+        },
+        {
+          "name": "MessagesHaveCorrectTimestamps\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 176
+        },
+        {
+          "name": "LogsAllOperations\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 197
+        },
+        {
+          "name": "LogsAllOperations\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 197
+        },
+        {
+          "name": "EventsPublishedInOrder\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 211
+        },
+        {
+          "name": "EventsPublishedInOrder\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_service.cpp",
+          "line": 211
+        }
+      ]
+    },
+    {
+      "name": "Engines\/ChatStoreTest",
+      "tests": 14,
+      "testsuite": [
+        {
+          "name": "CreateRoomIncreasesCount\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "line": 22
+        },
+        {
+          "name": "CreateRoomIncreasesCount\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "line": 22
+        },
+        {
+          "name": "RoomReturnsNullptrForUnknown\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "line": 30
+        },
+        {
+          "name": "RoomReturnsNullptrForUnknown\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "line": 30
+        },
+        {
+          "name": "RoomReturnsPointerForKnown\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "line": 34
+        },
+        {
+          "name": "RoomReturnsPointerForKnown\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "line": 34
+        },
+        {
+          "name": "AddMessageToRoom\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "line": 39
+        },
+        {
+          "name": "AddMessageToRoom\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "line": 39
+        },
+        {
+          "name": "CreateUserAndFind\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "line": 51
+        },
+        {
+          "name": "CreateUserAndFind\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "line": 51
+        },
+        {
+          "name": "RemoveUser\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "line": 60
+        },
+        {
+          "name": "RemoveUser\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "line": 60
+        },
+        {
+          "name": "ForEachRoomName\/std",
+          "value_param": "\"std\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "line": 66
+        },
+        {
+          "name": "ForEachRoomName\/hash",
+          "value_param": "\"hash\"",
+          "file": "\/home\/apal\/\u00D0\u00A0\u00D0\u00B0\u00D0\u00B1\u00D0\u00BE\u00D1\u0087\u00D0\u00B8\u00D0\u00B9 \u00D1\u0081\u00D1\u0082\u00D0\u00BE\u00D0\u00BB\/Learning_cpp\/tests\/test_chat_store.cpp",
+          "line": 66
         }
       ]
     }
