@@ -67,6 +67,7 @@ CMakeFiles/chat_cli.dir/src/chat_cli/main.cpp.o: /home/apal/Рабочий\ ст
   /usr/include/c++/15/bits/cpp_type_traits.h \
   /usr/include/c++/15/bits/cxxabi_forced.h \
   /usr/include/c++/15/bits/cxxabi_init_exception.h \
+  /usr/include/c++/15/bits/elements_of.h \
   /usr/include/c++/15/bits/enable_special_members.h \
   /usr/include/c++/15/bits/erase_if.h \
   /usr/include/c++/15/bits/exception.h \
@@ -95,14 +96,17 @@ CMakeFiles/chat_cli.dir/src/chat_cli/main.cpp.o: /home/apal/Рабочий\ ст
   /usr/include/c++/15/bits/max_size_type.h \
   /usr/include/c++/15/bits/memory_resource.h \
   /usr/include/c++/15/bits/memoryfwd.h \
+  /usr/include/c++/15/bits/mofunc_impl.h \
   /usr/include/c++/15/bits/monostate.h \
   /usr/include/c++/15/bits/move.h \
+  /usr/include/c++/15/bits/move_only_function.h \
   /usr/include/c++/15/bits/nested_exception.h \
   /usr/include/c++/15/bits/new_allocator.h \
   /usr/include/c++/15/bits/node_handle.h \
   /usr/include/c++/15/bits/ostream.h \
   /usr/include/c++/15/bits/ostream.tcc \
   /usr/include/c++/15/bits/ostream_insert.h \
+  /usr/include/c++/15/bits/out_ptr.h \
   /usr/include/c++/15/bits/parse_numbers.h \
   /usr/include/c++/15/bits/postypes.h \
   /usr/include/c++/15/bits/predefined_ops.h \
@@ -398,83 +402,24 @@ chat_cli: /lib64/ld-linux-x86-64.so.2 \
   /usr/lib/gcc/x86_64-linux-gnu/15/libgcc.a \
   /usr/lib/gcc/x86_64-linux-gnu/15/libgcc_s.so \
   /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so \
-  /usr/lib/x86_64-linux-gnu/libbrotlicommon.so.1 \
-  /usr/lib/x86_64-linux-gnu/libbrotlidec.so.1 \
   /usr/lib/x86_64-linux-gnu/libc.so.6 \
   /usr/lib/x86_64-linux-gnu/libc_nonshared.a \
-  /usr/lib/x86_64-linux-gnu/libcjson.so.1 \
-  /usr/lib/x86_64-linux-gnu/libcom_err.so.2 \
-  /usr/lib/x86_64-linux-gnu/libcrypto.so.3 \
-  /usr/lib/x86_64-linux-gnu/libcurl.so.4 \
-  /usr/lib/x86_64-linux-gnu/libffi.so.8 \
-  /usr/lib/x86_64-linux-gnu/libgmp.so.10 \
-  /usr/lib/x86_64-linux-gnu/libgnutls.so.30 \
-  /usr/lib/x86_64-linux-gnu/libgssapi_krb5.so.2 \
-  /usr/lib/x86_64-linux-gnu/libhogweed.so.6 \
-  /usr/lib/x86_64-linux-gnu/libidn2.so.0 \
-  /usr/lib/x86_64-linux-gnu/libk5crypto.so.3 \
-  /usr/lib/x86_64-linux-gnu/libkeyutils.so.1 \
-  /usr/lib/x86_64-linux-gnu/libkrb5.so.3 \
-  /usr/lib/x86_64-linux-gnu/libkrb5support.so.0 \
-  /usr/lib/x86_64-linux-gnu/liblber.so.2 \
-  /usr/lib/x86_64-linux-gnu/libldap.so.2 \
-  /usr/lib/x86_64-linux-gnu/liblz4.so.1 \
   /usr/lib/x86_64-linux-gnu/libm.so.6 \
   /usr/lib/x86_64-linux-gnu/libmvec.so.1 \
-  /usr/lib/x86_64-linux-gnu/libnettle.so.8 \
-  /usr/lib/x86_64-linux-gnu/libnghttp2.so.14 \
-  /usr/lib/x86_64-linux-gnu/libp11-kit.so.0 \
-  /usr/lib/x86_64-linux-gnu/libpsl.so.5 \
-  /usr/lib/x86_64-linux-gnu/librdkafka.so \
-  /usr/lib/x86_64-linux-gnu/libresolv.so.2 \
-  /usr/lib/x86_64-linux-gnu/librtmp.so.1 \
-  /usr/lib/x86_64-linux-gnu/libsasl2.so.2 \
-  /usr/lib/x86_64-linux-gnu/libssh2.so.1 \
-  /usr/lib/x86_64-linux-gnu/libssl.so.3 \
-  /usr/lib/x86_64-linux-gnu/libtasn1.so.6 \
-  /usr/lib/x86_64-linux-gnu/libunistring.so.5 \
-  /usr/lib/x86_64-linux-gnu/libxxhash.so.0 \
-  /usr/lib/x86_64-linux-gnu/libz.so.1 \
-  /usr/lib/x86_64-linux-gnu/libzstd.so.1 \
   /usr/local/lib/liblab_kafka.a \
   CMakeFiles/chat_cli.dir/src/chat_cli/main.cpp.o \
   libchat_application.a \
-  libchat_infrastructure.a
+  libchat_infrastructure.a \
+  libchat_protocol.a
 
+
+libchat_protocol.a:
 
 libchat_infrastructure.a:
-
-/usr/lib/x86_64-linux-gnu/libz.so.1:
-
-/usr/lib/x86_64-linux-gnu/libtasn1.so.6:
-
-/usr/lib/x86_64-linux-gnu/libsasl2.so.2:
-
-/usr/lib/x86_64-linux-gnu/librdkafka.so:
-
-/usr/lib/x86_64-linux-gnu/libpsl.so.5:
-
-/usr/lib/x86_64-linux-gnu/libp11-kit.so.0:
-
-/usr/lib/x86_64-linux-gnu/liblz4.so.1:
-
-/usr/lib/x86_64-linux-gnu/libkrb5.so.3:
-
-/usr/lib/x86_64-linux-gnu/libhogweed.so.6:
-
-/usr/lib/x86_64-linux-gnu/libgnutls.so.30:
-
-/usr/lib/x86_64-linux-gnu/libffi.so.8:
-
-/usr/lib/x86_64-linux-gnu/libcrypto.so.3:
-
-/usr/lib/x86_64-linux-gnu/libcom_err.so.2:
 
 /usr/lib/x86_64-linux-gnu/libc_nonshared.a:
 
 /usr/lib/x86_64-linux-gnu/libc.so.6:
-
-/usr/lib/x86_64-linux-gnu/libbrotlicommon.so.1:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/libatomic.so:
 
@@ -498,13 +443,9 @@ libchat_infrastructure.a:
 
 /usr/include/x86_64-linux-gnu/sys/syscall.h:
 
-/usr/lib/x86_64-linux-gnu/libnettle.so.8:
-
 /usr/include/x86_64-linux-gnu/sys/cdefs.h:
 
 /usr/include/x86_64-linux-gnu/gnu/stubs.h:
-
-/usr/lib/x86_64-linux-gnu/libcjson.so.1:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o:
 
@@ -512,15 +453,11 @@ libchat_infrastructure.a:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/messages_members.h:
 
-/usr/lib/x86_64-linux-gnu/libidn2.so.0:
-
 /usr/include/x86_64-linux-gnu/c++/15/bits/gthr.h:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/error_constants.h:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/ctype_base.h:
-
-/usr/lib/x86_64-linux-gnu/libgssapi_krb5.so.2:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/c++io.h:
 
@@ -582,8 +519,6 @@ libchat_infrastructure.a:
 
 /usr/include/x86_64-linux-gnu/bits/types/__FILE.h:
 
-/usr/include/x86_64-linux-gnu/bits/types/FILE.h:
-
 /usr/include/x86_64-linux-gnu/bits/time64.h:
 
 /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h:
@@ -622,10 +557,6 @@ libchat_infrastructure.a:
 
 /usr/include/x86_64-linux-gnu/bits/select.h:
 
-/usr/include/x86_64-linux-gnu/bits/sched.h:
-
-/usr/lib/x86_64-linux-gnu/libunistring.so.5:
-
 /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h:
 
 /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h:
@@ -660,7 +591,15 @@ libchat_infrastructure.a:
 
 /usr/include/unistd.h:
 
-/usr/include/c++/15/clocale:
+/usr/include/x86_64-linux-gnu/bits/setjmp.h:
+
+/usr/include/x86_64-linux-gnu/bits/getopt_posix.h:
+
+/usr/include/time.h:
+
+/usr/include/syscall.h:
+
+/usr/include/string.h:
 
 /usr/include/c++/15/bits/sstream.tcc:
 
@@ -682,23 +621,11 @@ libchat_infrastructure.a:
 
 /usr/include/c++/15/bits/range_access.h:
 
-/usr/lib/x86_64-linux-gnu/liblber.so.2:
-
-/usr/include/x86_64-linux-gnu/bits/types/clock_t.h:
-
-/usr/include/c++/15/charconv:
-
 /usr/include/c++/15/bits/parse_numbers.h:
 
 /usr/include/c++/15/bits/ostream.tcc:
 
-/usr/include/x86_64-linux-gnu/asm/unistd_64.h:
-
-/usr/include/c++/15/bits/std_mutex.h:
-
-/usr/include/x86_64-linux-gnu/bits/endian.h:
-
-/usr/include/c++/15/bits/unordered_map.h:
+/usr/include/c++/15/bits/elements_of.h:
 
 /usr/include/c++/15/bits/node_handle.h:
 
@@ -724,11 +651,7 @@ libchat_infrastructure.a:
 
 /usr/include/c++/15/bits/atomic_lockfree_defines.h:
 
-/usr/lib/x86_64-linux-gnu/libgmp.so.10:
-
 /usr/include/c++/15/bits/max_size_type.h:
-
-/usr/lib/x86_64-linux-gnu/libresolv.so.2:
 
 /usr/include/c++/15/bits/ostream_insert.h:
 
@@ -774,8 +697,6 @@ libchat_infrastructure.a:
 
 /usr/include/c++/15/cstdlib:
 
-/usr/lib/x86_64-linux-gnu/libssh2.so.1:
-
 /usr/include/c++/15/bits/formatfwd.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/libgcc.a:
@@ -802,15 +723,9 @@ libchat_infrastructure.a:
 
 /usr/include/linux/sched/types.h:
 
-/usr/include/x86_64-linux-gnu/bits/errno.h:
-
-/usr/include/c++/15/bits/ranges_algo.h:
-
 /usr/include/c++/15/bits/functional_hash.h:
 
 /usr/include/c++/15/ext/type_traits.h:
-
-/usr/lib/x86_64-linux-gnu/libcurl.so.4:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h:
 
@@ -852,6 +767,10 @@ libchat_infrastructure.a:
 
 /home/apal/Рабочий\ стол/Learning_cpp/src/infrastructure/fake_clock.hpp:
 
+/usr/include/x86_64-linux-gnu/bits/types/FILE.h:
+
+/usr/include/c++/15/bits/move_only_function.h:
+
 /home/apal/Рабочий\ стол/Learning_cpp/src/domain/room.hpp:
 
 /home/apal/Рабочий\ стол/Learning_cpp/src/domain/spy.hpp:
@@ -884,10 +803,6 @@ libchat_infrastructure.a:
 
 /usr/include/c++/15/bits/localefwd.h:
 
-/usr/include/c++/15/bits/stl_algobase.h:
-
-/usr/include/c++/15/bits/stl_relops.h:
-
 /usr/include/c++/15/bits/atomic_base.h:
 
 /usr/include/c++/15/bits/quoted_string.h:
@@ -897,8 +812,6 @@ libchat_infrastructure.a:
 /usr/include/c++/15/future:
 
 /home/apal/Рабочий\ стол/Learning_cpp/src/domain/iclock.hpp:
-
-/usr/lib/x86_64-linux-gnu/libxxhash.so.0:
 
 /usr/include/x86_64-linux-gnu/bits/types.h:
 
@@ -926,6 +839,10 @@ libchat_infrastructure.a:
 
 /home/apal/Рабочий\ стол/Learning_cpp/src/domain/concepts.hpp:
 
+/usr/include/x86_64-linux-gnu/bits/sched.h:
+
+/usr/include/c++/15/bits/out_ptr.h:
+
 /home/apal/Рабочий\ стол/Learning_cpp/src/domain/events.hpp:
 
 /usr/include/c++/15/bits/chrono.h:
@@ -934,7 +851,19 @@ libchat_infrastructure.a:
 
 /usr/include/c++/15/climits:
 
+/usr/include/x86_64-linux-gnu/bits/errno.h:
+
+/usr/include/c++/15/bits/ranges_algo.h:
+
+/usr/include/c++/15/bits/mofunc_impl.h:
+
 /home/apal/Рабочий\ стол/Learning_cpp/src/domain/ievent_publisher.hpp:
+
+/usr/include/c++/15/stdexcept:
+
+/usr/include/c++/15/atomic:
+
+/usr/include/c++/15/ratio:
 
 /usr/include/c++/15/bits/char_traits.h:
 
@@ -952,8 +881,6 @@ libchat_infrastructure.a:
 
 /usr/include/alloca.h:
 
-/usr/lib/x86_64-linux-gnu/libzstd.so.1:
-
 /usr/include/c++/15/bits/std_abs.h:
 
 /usr/include/c++/15/typeinfo:
@@ -967,8 +894,6 @@ libchat_infrastructure.a:
 /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h:
 
 /usr/include/asm-generic/errno.h:
-
-/usr/include/syscall.h:
 
 /usr/include/x86_64-linux-gnu/sys/single_threaded.h:
 
@@ -985,8 +910,6 @@ libchat_infrastructure.a:
 /usr/include/c++/15/bits/basic_ios.h:
 
 /usr/include/linux/limits.h:
-
-/usr/lib/x86_64-linux-gnu/libssl.so.3:
 
 /usr/include/c++/15/bits/cpp_type_traits.h:
 
@@ -1030,13 +953,7 @@ libchat_infrastructure.a:
 
 /usr/include/c++/15/bits/allocator.h:
 
-/usr/include/c++/15/bits/stl_algo.h:
-
 /usr/include/c++/15/bits/shared_ptr_atomic.h:
-
-/usr/include/c++/15/compare:
-
-/usr/include/c++/15/bits/cxxabi_forced.h:
 
 /usr/include/c++/15/map:
 
@@ -1056,9 +973,31 @@ libchat_infrastructure.a:
 
 /usr/include/c++/15/cstring:
 
-/usr/lib/x86_64-linux-gnu/libkrb5support.so.0:
-
 /usr/include/c++/15/bits/basic_ios.tcc:
+
+/usr/include/x86_64-linux-gnu/asm/unistd_64.h:
+
+/usr/include/c++/15/bits/std_mutex.h:
+
+/usr/include/x86_64-linux-gnu/bits/endian.h:
+
+/usr/include/c++/15/bits/unordered_map.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/clock_t.h:
+
+/usr/include/c++/15/charconv:
+
+/usr/include/c++/15/bits/stl_algo.h:
+
+/usr/include/c++/15/bits/cxxabi_forced.h:
+
+/usr/include/c++/15/compare:
+
+/usr/include/c++/15/bits/stl_relops.h:
+
+/usr/include/c++/15/bits/stl_algobase.h:
+
+/usr/include/c++/15/clocale:
 
 /usr/include/c++/15/bits/stl_pair.h:
 
@@ -1082,13 +1021,9 @@ CMakeFiles/chat_cli.dir/src/chat_cli/main.cpp.o:
 
 /usr/include/c++/15/bits/stl_construct.h:
 
-/usr/lib/x86_64-linux-gnu/libbrotlidec.so.1:
-
 /usr/include/c++/15/bits/stl_function.h:
 
 /usr/include/c++/15/cwchar:
-
-/usr/include/string.h:
 
 /usr/include/c++/15/bits/exception_defines.h:
 
@@ -1109,8 +1044,6 @@ CMakeFiles/chat_cli.dir/src/chat_cli/main.cpp.o:
 /usr/include/c++/15/bits/stl_multimap.h:
 
 /usr/include/c++/15/bits/stl_uninitialized.h:
-
-/usr/lib/x86_64-linux-gnu/libnghttp2.so.14:
 
 /usr/include/x86_64-linux-gnu/bits/types/error_t.h:
 
@@ -1212,8 +1145,6 @@ libchat_application.a:
 
 /usr/include/endian.h:
 
-/usr/lib/x86_64-linux-gnu/libk5crypto.so.3:
-
 /usr/include/c++/15/locale:
 
 /usr/include/x86_64-linux-gnu/bits/long-double.h:
@@ -1232,11 +1163,15 @@ libchat_application.a:
 
 /usr/include/semaphore.h:
 
-/usr/lib/x86_64-linux-gnu/librtmp.so.1:
-
 /usr/include/c++/15/bits/predefined_ops.h:
 
 /usr/include/c++/15/optional:
+
+/usr/include/strings.h:
+
+/usr/include/c++/15/bits/exception.h:
+
+/usr/include/c++/15/ostream:
 
 /usr/include/c++/15/pstl/execution_defs.h:
 
@@ -1251,12 +1186,6 @@ libchat_application.a:
 /usr/include/wchar.h:
 
 /usr/include/c++/15/sstream:
-
-/usr/include/c++/15/atomic:
-
-/usr/include/c++/15/ratio:
-
-/usr/include/c++/15/stdexcept:
 
 /usr/include/c++/15/stop_token:
 
@@ -1284,8 +1213,6 @@ libchat_application.a:
 
 /usr/include/linux/posix_types.h:
 
-/usr/lib/x86_64-linux-gnu/libkeyutils.so.1:
-
 /usr/include/c++/15/bits/locale_classes.h:
 
 /usr/include/c++/15/bits/stl_map.h:
@@ -1293,8 +1220,6 @@ libchat_application.a:
 /usr/include/c++/15/list:
 
 /usr/include/linux/stddef.h:
-
-/usr/lib/x86_64-linux-gnu/libldap.so.2:
 
 /usr/include/locale.h:
 
@@ -1305,15 +1230,3 @@ libchat_application.a:
 /usr/include/sched.h:
 
 /usr/include/stdlib.h:
-
-/usr/include/c++/15/bits/exception.h:
-
-/usr/include/c++/15/ostream:
-
-/usr/include/strings.h:
-
-/usr/include/x86_64-linux-gnu/bits/setjmp.h:
-
-/usr/include/x86_64-linux-gnu/bits/getopt_posix.h:
-
-/usr/include/time.h:

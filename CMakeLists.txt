@@ -1,41 +1,28 @@
-cmake_minimum_required(VERSION 3.28)
-project(chat LANGUAGES CXX)
+cmake_minimum_required(VERSION 3.20)
+project(chat_learning CXX)
 
-set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
-set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
-
-if (CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
-    add_compile_options(-Wall -Wextra -Wshadow)
-endif()
-
-# ── GoogleTest ────────────────────────────────────────────────
-include(FetchContent)
-FetchContent_Declare(
-    googletest
-    GIT_REPOSITORY https://github.com/google/googletest.git
-    GIT_TAG        v1.15.2
-    FIND_PACKAGE_ARGS NAMES GTest
-)
-set(INSTALL_GTEST OFF CACHE BOOL "" FORCE)
-set(gtest_force_shared_crt ON CACHE BOOL "" FORCE)
-FetchContent_MakeAvailable(googletest)
-
-# ── lab_kafka ─────────────────────────────────────────────────
-find_package(lab_kafka REQUIRED)
 
 # ═══════════════════════════════════════════════════════════════
-# СЛОЙ 1: domain — ядро, БЕЗ внешних зависимостей
+# Зависимости
+# ═══════════════════════════════════════════════════════════════
+find_package(GTest REQUIRED)
+find_package(lab_kafka REQUIRED)
+
+enable_testing()
+
+# ═══════════════════════════════════════════════════════════════
+# Слой domain (ядро) — header-only
 # ═══════════════════════════════════════════════════════════════
 add_library(chat_domain INTERFACE)
 target_include_directories(chat_domain INTERFACE
     ${CMAKE_CURRENT_SOURCE_DIR}/src/domain
 )
-target_compile_features(chat_domain INTERFACE cxx_std_20)
 
 # ═══════════════════════════════════════════════════════════════
-# СЛОЙ 2: application — знает ТОЛЬКО domain
+# Слой application
 # ═══════════════════════════════════════════════════════════════
 add_library(chat_application
     src/application_impl/chat_service.cpp
@@ -44,43 +31,120 @@ add_library(chat_application
 )
 target_include_directories(chat_application PUBLIC
     ${CMAKE_CURRENT_SOURCE_DIR}/src/application
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/domain
 )
-
 target_link_libraries(chat_application PUBLIC chat_domain)
 
 # ═══════════════════════════════════════════════════════════════
-# СЛОЙ 3: infrastructure — знает application и domain
+# Слой protocol (Этап 13)
+# ═══════════════════════════════════════════════════════════════
+add_library(chat_protocol
+    src/protocol_impl/codec.cpp
+)
+target_include_directories(chat_protocol PUBLIC
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/protocol
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/domain
+)
+target_link_libraries(chat_protocol PUBLIC chat_domain)
+
+# ═══════════════════════════════════════════════════════════════
+# Слой infrastructure
 # ═══════════════════════════════════════════════════════════════
 add_library(chat_infrastructure
     src/infrastructure_impl/std_engine.cpp
     src/infrastructure_impl/hash_engine.cpp
+    src/infrastructure_impl/sharded_store.cpp
     src/infrastructure_impl/engine_factory.cpp
-    src/infrastructure_impl/kafka_event_publisher.cpp
-    src/infrastructure_impl/file_log_sink.cpp
-    src/infrastructure_impl/message.cpp
     src/infrastructure_impl/thread_pool.cpp
     src/infrastructure_impl/session_reaper.cpp
-    src/infrastructure_impl/sharded_store.cpp
+    src/infrastructure_impl/file_log_sink.cpp
+    src/infrastructure_impl/kafka_event_publisher.cpp
+    src/infrastructure_impl/message.cpp
 )
 target_include_directories(chat_infrastructure PUBLIC
     ${CMAKE_CURRENT_SOURCE_DIR}/src/infrastructure
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/domain
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/application
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/protocol
 )
-
-target_link_libraries(chat_infrastructure
-    PUBLIC chat_application
-    PUBLIC atomic
-    PRIVATE lab::kafka
+target_link_libraries(chat_infrastructure PUBLIC
+    chat_domain
+    chat_application
+    chat_protocol
+    atomic
+    lab_kafka
+    rdkafka++
+    rdkafka 
 )
 
 # ═══════════════════════════════════════════════════════════════
-# Исполняемые файлы — знают про все слои
+# CLI-клиент
 # ═══════════════════════════════════════════════════════════════
 add_executable(chat_cli src/chat_cli/main.cpp)
-target_link_libraries(chat_cli PRIVATE chat_infrastructure)
+target_link_libraries(chat_cli PRIVATE
+    chat_application
+    chat_infrastructure
+    chat_protocol
+)
 
-
+# ═══════════════════════════════════════════════════════════════
+# Tail-утилита (чтение Kafka)
+# ═══════════════════════════════════════════════════════════════
 add_executable(chat_tail src/chat_tail/main.cpp)
-target_link_libraries(chat_tail PRIVATE lab::kafka)
+target_link_libraries(chat_tail PRIVATE
+    chat_application
+    chat_infrastructure
+)
+
+# ═══════════════════════════════════════════════════════════════
+# Тесты
+# ═══════════════════════════════════════════════════════════════
+add_executable(chat_tests
+    # Domain
+    tests/test_concepts.cpp
+    tests/test_message.cpp
+    tests/test_message_id.cpp
+    tests/test_ring_buffer.cpp
+    tests/test_history_iterator.cpp
+
+    # Application
+    tests/test_convert.cpp
+    tests/test_lexer.cpp
+    tests/test_command_registry.cpp
+    tests/test_chat_service.cpp
+
+    # Infrastructure
+    tests/test_fnv1a.cpp
+    tests/test_hash_engine.cpp
+    tests/test_chat_store.cpp
+    tests/test_deadlock.cpp
+    tests/test_invalidation.cpp
+    tests/test_dangling.cpp
+    tests/test_dangling_range.cpp
+    tests/test_ranges.cpp
+    tests/test_thread_pool.cpp
+    tests/test_sharded_store.cpp
+    tests/test_session_reaper.cpp
+
+    # Protocol (Этап 13)
+    tests/test_codec.cpp
+
+    # Lock-free (Этап 12)
+    tests/test_metrics.cpp
+    tests/test_server_config.cpp
+    tests/test_lock_free_stack.cpp
+    tests/test_aba.cpp
+    tests/test_spin_lock.cpp
+)
+target_link_libraries(chat_tests PRIVATE
+    chat_application
+    chat_infrastructure
+    chat_protocol
+    GTest::gtest_main
+)
+
+include(GoogleTest)
+gtest_discover_tests(chat_tests)
 
 # ═══════════════════════════════════════════════════════════════
 # Бенчмарки
@@ -105,39 +169,3 @@ target_include_directories(bench_spinlock PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/src/infrastructure
     ${CMAKE_CURRENT_SOURCE_DIR}/src/domain
 )
-
-# ── Тесты ─────────────────────────────────────────────────────
-enable_testing()
-
-file(GLOB TEST_SOURCES CONFIGURE_DEPENDS tests/*.cpp)
-set(UNIT_TEST_SOURCES "")
-foreach(test_file ${TEST_SOURCES})
-    get_filename_component(filename "${test_file}" NAME)
-    if(NOT filename STREQUAL "test_alloc.cpp" AND
-       NOT filename STREQUAL "test_compile_fail.cpp")
-        list(APPEND UNIT_TEST_SOURCES "${test_file}")
-    endif()
-endforeach()
-
-add_executable(chat_tests ${UNIT_TEST_SOURCES})
-target_link_libraries(chat_tests PRIVATE chat_infrastructure GTest::gtest_main)
-
-include(GoogleTest)
-gtest_discover_tests(chat_tests)
-
-target_include_directories(chat_tests PRIVATE
-    ${CMAKE_CURRENT_SOURCE_DIR}/src/domain
-    ${CMAKE_CURRENT_SOURCE_DIR}/src/application
-    ${CMAKE_CURRENT_SOURCE_DIR}/src/infrastructure
-)
-
-# ── Compile-fail тест ─────────────────────────────────────────
-if(EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/tests/test_compile_fail.cpp)
-    add_executable(chat_compile_fail_test EXCLUDE_FROM_ALL
-        tests/test_compile_fail.cpp)
-    target_link_libraries(chat_compile_fail_test PRIVATE chat_infrastructure)
-    add_test(NAME compile_fail_test
-        COMMAND ${CMAKE_COMMAND} --build ${CMAKE_BINARY_DIR}
-                --target chat_compile_fail_test)
-    set_tests_properties(compile_fail_test PROPERTIES WILL_FAIL TRUE)
-endif()

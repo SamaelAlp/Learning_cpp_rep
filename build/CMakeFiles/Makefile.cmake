@@ -10,8 +10,6 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/home/apal/Рабочий стол/Learning_cpp/CMakeLists.txt"
   "CMakeFiles/4.2.3/CMakeCXXCompiler.cmake"
   "CMakeFiles/4.2.3/CMakeSystem.cmake"
-  "CMakeFiles/VerifyGlobs.cmake"
-  "CMakeFiles/cmake.verify_globs"
   "/usr/lib/x86_64-linux-gnu/cmake/GTest/GMockTargets-none.cmake"
   "/usr/lib/x86_64-linux-gnu/cmake/GTest/GMockTargets.cmake"
   "/usr/lib/x86_64-linux-gnu/cmake/GTest/GTestConfig.cmake"
@@ -36,8 +34,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/usr/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
   "/usr/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake"
   "/usr/share/cmake-4.2/Modules/Compiler/GNU.cmake"
-  "/usr/share/cmake-4.2/Modules/ExternalProject/shared_internal_commands.cmake"
-  "/usr/share/cmake-4.2/Modules/FetchContent.cmake"
+  "/usr/share/cmake-4.2/Modules/FindGTest.cmake"
   "/usr/share/cmake-4.2/Modules/FindPackageHandleStandardArgs.cmake"
   "/usr/share/cmake-4.2/Modules/FindPackageMessage.cmake"
   "/usr/share/cmake-4.2/Modules/FindPkgConfig.cmake"
@@ -72,12 +69,12 @@ set(CMAKE_MAKEFILE_PRODUCTS
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/chat_application.dir/DependInfo.cmake"
+  "CMakeFiles/chat_protocol.dir/DependInfo.cmake"
   "CMakeFiles/chat_infrastructure.dir/DependInfo.cmake"
   "CMakeFiles/chat_cli.dir/DependInfo.cmake"
   "CMakeFiles/chat_tail.dir/DependInfo.cmake"
+  "CMakeFiles/chat_tests.dir/DependInfo.cmake"
   "CMakeFiles/bench_scaling.dir/DependInfo.cmake"
   "CMakeFiles/bench_lock_free.dir/DependInfo.cmake"
   "CMakeFiles/bench_spinlock.dir/DependInfo.cmake"
-  "CMakeFiles/chat_tests.dir/DependInfo.cmake"
-  "CMakeFiles/chat_compile_fail_test.dir/DependInfo.cmake"
   )

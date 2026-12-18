@@ -123,7 +123,6 @@ preinstall/fast:
 
 # clear depends
 depend:
-	$(CMAKE_COMMAND) -P "/home/apal/Рабочий стол/Learning_cpp/build/CMakeFiles/VerifyGlobs.cmake"
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
@@ -139,6 +138,19 @@ chat_application: cmake_check_build_system
 chat_application/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_application.dir/build.make CMakeFiles/chat_application.dir/build
 .PHONY : chat_application/fast
+
+#=============================================================================
+# Target rules for targets named chat_protocol
+
+# Build rule for target.
+chat_protocol: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 chat_protocol
+.PHONY : chat_protocol
+
+# fast build rule for target.
+chat_protocol/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_protocol.dir/build.make CMakeFiles/chat_protocol.dir/build
+.PHONY : chat_protocol/fast
 
 #=============================================================================
 # Target rules for targets named chat_infrastructure
@@ -180,6 +192,19 @@ chat_tail/fast:
 .PHONY : chat_tail/fast
 
 #=============================================================================
+# Target rules for targets named chat_tests
+
+# Build rule for target.
+chat_tests: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 chat_tests
+.PHONY : chat_tests
+
+# fast build rule for target.
+chat_tests/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_tests.dir/build.make CMakeFiles/chat_tests.dir/build
+.PHONY : chat_tests/fast
+
+#=============================================================================
 # Target rules for targets named bench_scaling
 
 # Build rule for target.
@@ -217,32 +242,6 @@ bench_spinlock: cmake_check_build_system
 bench_spinlock/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/bench_spinlock.dir/build.make CMakeFiles/bench_spinlock.dir/build
 .PHONY : bench_spinlock/fast
-
-#=============================================================================
-# Target rules for targets named chat_tests
-
-# Build rule for target.
-chat_tests: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 chat_tests
-.PHONY : chat_tests
-
-# fast build rule for target.
-chat_tests/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_tests.dir/build.make CMakeFiles/chat_tests.dir/build
-.PHONY : chat_tests/fast
-
-#=============================================================================
-# Target rules for targets named chat_compile_fail_test
-
-# Build rule for target.
-chat_compile_fail_test: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 chat_compile_fail_test
-.PHONY : chat_compile_fail_test
-
-# fast build rule for target.
-chat_compile_fail_test/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_compile_fail_test.dir/build.make CMakeFiles/chat_compile_fail_test.dir/build
-.PHONY : chat_compile_fail_test/fast
 
 benchmarks/bench_lock_free.o: benchmarks/bench_lock_free.cpp.o
 .PHONY : benchmarks/bench_lock_free.o
@@ -652,6 +651,30 @@ src/infrastructure_impl/thread_pool.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_infrastructure.dir/build.make CMakeFiles/chat_infrastructure.dir/src/infrastructure_impl/thread_pool.cpp.s
 .PHONY : src/infrastructure_impl/thread_pool.cpp.s
 
+src/protocol_impl/codec.o: src/protocol_impl/codec.cpp.o
+.PHONY : src/protocol_impl/codec.o
+
+# target to build an object file
+src/protocol_impl/codec.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_protocol.dir/build.make CMakeFiles/chat_protocol.dir/src/protocol_impl/codec.cpp.o
+.PHONY : src/protocol_impl/codec.cpp.o
+
+src/protocol_impl/codec.i: src/protocol_impl/codec.cpp.i
+.PHONY : src/protocol_impl/codec.i
+
+# target to preprocess a source file
+src/protocol_impl/codec.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_protocol.dir/build.make CMakeFiles/chat_protocol.dir/src/protocol_impl/codec.cpp.i
+.PHONY : src/protocol_impl/codec.cpp.i
+
+src/protocol_impl/codec.s: src/protocol_impl/codec.cpp.s
+.PHONY : src/protocol_impl/codec.s
+
+# target to generate assembly for a file
+src/protocol_impl/codec.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_protocol.dir/build.make CMakeFiles/chat_protocol.dir/src/protocol_impl/codec.cpp.s
+.PHONY : src/protocol_impl/codec.cpp.s
+
 tests/test_aba.o: tests/test_aba.cpp.o
 .PHONY : tests/test_aba.o
 
@@ -724,6 +747,30 @@ tests/test_chat_store.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_tests.dir/build.make CMakeFiles/chat_tests.dir/tests/test_chat_store.cpp.s
 .PHONY : tests/test_chat_store.cpp.s
 
+tests/test_codec.o: tests/test_codec.cpp.o
+.PHONY : tests/test_codec.o
+
+# target to build an object file
+tests/test_codec.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_tests.dir/build.make CMakeFiles/chat_tests.dir/tests/test_codec.cpp.o
+.PHONY : tests/test_codec.cpp.o
+
+tests/test_codec.i: tests/test_codec.cpp.i
+.PHONY : tests/test_codec.i
+
+# target to preprocess a source file
+tests/test_codec.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_tests.dir/build.make CMakeFiles/chat_tests.dir/tests/test_codec.cpp.i
+.PHONY : tests/test_codec.cpp.i
+
+tests/test_codec.s: tests/test_codec.cpp.s
+.PHONY : tests/test_codec.s
+
+# target to generate assembly for a file
+tests/test_codec.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_tests.dir/build.make CMakeFiles/chat_tests.dir/tests/test_codec.cpp.s
+.PHONY : tests/test_codec.cpp.s
+
 tests/test_command_registry.o: tests/test_command_registry.cpp.o
 .PHONY : tests/test_command_registry.o
 
@@ -747,30 +794,6 @@ tests/test_command_registry.s: tests/test_command_registry.cpp.s
 tests/test_command_registry.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_tests.dir/build.make CMakeFiles/chat_tests.dir/tests/test_command_registry.cpp.s
 .PHONY : tests/test_command_registry.cpp.s
-
-tests/test_compile_fail.o: tests/test_compile_fail.cpp.o
-.PHONY : tests/test_compile_fail.o
-
-# target to build an object file
-tests/test_compile_fail.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_compile_fail_test.dir/build.make CMakeFiles/chat_compile_fail_test.dir/tests/test_compile_fail.cpp.o
-.PHONY : tests/test_compile_fail.cpp.o
-
-tests/test_compile_fail.i: tests/test_compile_fail.cpp.i
-.PHONY : tests/test_compile_fail.i
-
-# target to preprocess a source file
-tests/test_compile_fail.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_compile_fail_test.dir/build.make CMakeFiles/chat_compile_fail_test.dir/tests/test_compile_fail.cpp.i
-.PHONY : tests/test_compile_fail.cpp.i
-
-tests/test_compile_fail.s: tests/test_compile_fail.cpp.s
-.PHONY : tests/test_compile_fail.s
-
-# target to generate assembly for a file
-tests/test_compile_fail.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_compile_fail_test.dir/build.make CMakeFiles/chat_compile_fail_test.dir/tests/test_compile_fail.cpp.s
-.PHONY : tests/test_compile_fail.cpp.s
 
 tests/test_concepts.o: tests/test_concepts.cpp.o
 .PHONY : tests/test_concepts.o
@@ -1290,8 +1313,8 @@ help:
 	@echo "... bench_spinlock"
 	@echo "... chat_application"
 	@echo "... chat_cli"
-	@echo "... chat_compile_fail_test"
 	@echo "... chat_infrastructure"
+	@echo "... chat_protocol"
 	@echo "... chat_tail"
 	@echo "... chat_tests"
 	@echo "... benchmarks/bench_lock_free.o"
@@ -1345,6 +1368,9 @@ help:
 	@echo "... src/infrastructure_impl/thread_pool.o"
 	@echo "... src/infrastructure_impl/thread_pool.i"
 	@echo "... src/infrastructure_impl/thread_pool.s"
+	@echo "... src/protocol_impl/codec.o"
+	@echo "... src/protocol_impl/codec.i"
+	@echo "... src/protocol_impl/codec.s"
 	@echo "... tests/test_aba.o"
 	@echo "... tests/test_aba.i"
 	@echo "... tests/test_aba.s"
@@ -1354,12 +1380,12 @@ help:
 	@echo "... tests/test_chat_store.o"
 	@echo "... tests/test_chat_store.i"
 	@echo "... tests/test_chat_store.s"
+	@echo "... tests/test_codec.o"
+	@echo "... tests/test_codec.i"
+	@echo "... tests/test_codec.s"
 	@echo "... tests/test_command_registry.o"
 	@echo "... tests/test_command_registry.i"
 	@echo "... tests/test_command_registry.s"
-	@echo "... tests/test_compile_fail.o"
-	@echo "... tests/test_compile_fail.i"
-	@echo "... tests/test_compile_fail.s"
 	@echo "... tests/test_concepts.o"
 	@echo "... tests/test_concepts.i"
 	@echo "... tests/test_concepts.s"
@@ -1434,7 +1460,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	$(CMAKE_COMMAND) -P "/home/apal/Рабочий стол/Learning_cpp/build/CMakeFiles/VerifyGlobs.cmake"
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

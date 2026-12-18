@@ -121,11 +121,11 @@ CMakeFiles/chat_tests.dir/tests/test_ranges.cpp.o: \
  /usr/include/c++/15/bits/ostream_insert.h \
  /usr/include/c++/15/bits/cxxabi_forced.h \
  /usr/include/c++/15/bits/stl_iterator.h \
+ /usr/include/c++/15/bits/utility.h \
  /usr/include/c++/15/bits/stl_function.h \
  /usr/include/c++/15/backward/binders.h \
  /usr/include/c++/15/bits/stl_algobase.h \
- /usr/include/c++/15/bits/stl_pair.h /usr/include/c++/15/bits/utility.h \
- /usr/include/c++/15/debug/debug.h \
+ /usr/include/c++/15/bits/stl_pair.h /usr/include/c++/15/debug/debug.h \
  /usr/include/c++/15/bits/predefined_ops.h \
  /usr/include/c++/15/bits/refwrap.h /usr/include/c++/15/bits/invoke.h \
  /usr/include/c++/15/bits/range_access.h \
@@ -137,6 +137,8 @@ CMakeFiles/chat_tests.dir/tests/test_ranges.cpp.o: \
  /usr/include/c++/15/bits/ranges_base.h \
  /usr/include/c++/15/bits/max_size_type.h /usr/include/c++/15/numbers \
  /usr/include/c++/15/bits/string_view.tcc \
+ /usr/include/c++/15/bits/ranges_algobase.h \
+ /usr/include/c++/15/bits/ranges_util.h \
  /usr/include/c++/15/ext/string_conversions.h /usr/include/c++/15/cstdlib \
  /usr/include/stdlib.h /usr/include/x86_64-linux-gnu/bits/waitflags.h \
  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
@@ -169,7 +171,6 @@ CMakeFiles/chat_tests.dir/tests/test_ranges.cpp.o: \
  /usr/include/c++/15/bits/memory_resource.h /usr/include/c++/15/cstddef \
  /usr/include/c++/15/bits/uses_allocator.h \
  /usr/include/c++/15/bits/uses_allocator_args.h /usr/include/c++/15/tuple \
- /usr/include/c++/15/bits/ranges_util.h \
  /usr/include/c++/15/bits/locale_classes.tcc \
  /usr/include/c++/15/system_error \
  /usr/include/x86_64-linux-gnu/c++/15/bits/error_constants.h \
@@ -183,17 +184,31 @@ CMakeFiles/chat_tests.dir/tests/test_ranges.cpp.o: \
  /usr/include/x86_64-linux-gnu/c++/15/bits/ctype_inline.h \
  /usr/include/c++/15/bits/locale_facets.tcc \
  /usr/include/c++/15/bits/basic_ios.tcc /usr/include/c++/15/ostream \
- /usr/include/c++/15/bits/ostream.h /usr/include/c++/15/bits/ostream.tcc \
+ /usr/include/c++/15/bits/ostream.h /usr/include/c++/15/format \
+ /usr/include/c++/15/array /usr/include/c++/15/charconv \
+ /usr/include/c++/15/locale \
+ /usr/include/c++/15/bits/locale_facets_nonio.h \
+ /usr/include/x86_64-linux-gnu/c++/15/bits/time_members.h \
+ /usr/include/x86_64-linux-gnu/c++/15/bits/messages_members.h \
+ /usr/include/libintl.h /usr/include/c++/15/bits/codecvt.h \
+ /usr/include/c++/15/bits/locale_facets_nonio.tcc \
+ /usr/include/c++/15/bits/locale_conv.h /usr/include/c++/15/optional \
+ /usr/include/c++/15/bits/enable_special_members.h \
+ /usr/include/c++/15/span /usr/include/c++/15/bits/monostate.h \
+ /usr/include/c++/15/bits/formatfwd.h /usr/include/c++/15/bits/unicode.h \
+ /usr/include/c++/15/bits/stl_algo.h \
+ /usr/include/c++/15/bits/algorithmfwd.h \
+ /usr/include/c++/15/bits/stl_heap.h \
+ /usr/include/c++/15/bits/uniform_int_dist.h \
+ /usr/include/c++/15/bits/stl_tempbuf.h \
+ /usr/include/c++/15/bits/unicode-data.h \
+ /usr/include/c++/15/bits/ostream.tcc \
  /usr/include/c++/15/bits/istream.tcc \
  /usr/include/c++/15/bits/sstream.tcc /usr/include/c++/15/vector \
  /usr/include/c++/15/bits/stl_uninitialized.h \
  /usr/include/c++/15/bits/stl_vector.h \
  /usr/include/c++/15/bits/stl_bvector.h \
- /usr/include/c++/15/bits/vector.tcc /usr/include/c++/15/bits/stl_algo.h \
- /usr/include/c++/15/bits/algorithmfwd.h \
- /usr/include/c++/15/bits/stl_heap.h \
- /usr/include/c++/15/bits/uniform_int_dist.h \
- /usr/include/c++/15/bits/stl_tempbuf.h \
+ /usr/include/c++/15/bits/vector.tcc \
  /usr/include/c++/15/bits/shared_ptr.h \
  /usr/include/c++/15/bits/shared_ptr_base.h \
  /usr/include/c++/15/bits/allocated_ptr.h \
@@ -201,22 +216,7 @@ CMakeFiles/chat_tests.dir/tests/test_ranges.cpp.o: \
  /usr/include/c++/15/ext/aligned_buffer.h \
  /usr/include/c++/15/ext/concurrence.h /usr/include/c++/15/bits/align.h \
  /usr/include/c++/15/bits/chrono_io.h /usr/include/c++/15/iomanip \
- /usr/include/c++/15/locale \
- /usr/include/c++/15/bits/locale_facets_nonio.h \
- /usr/include/x86_64-linux-gnu/c++/15/bits/time_members.h \
- /usr/include/x86_64-linux-gnu/c++/15/bits/messages_members.h \
- /usr/include/libintl.h /usr/include/c++/15/bits/codecvt.h \
- /usr/include/c++/15/bits/locale_facets_nonio.tcc \
- /usr/include/c++/15/bits/locale_conv.h \
- /usr/include/c++/15/bits/quoted_string.h /usr/include/c++/15/format \
- /usr/include/c++/15/array /usr/include/c++/15/charconv \
- /usr/include/c++/15/optional \
- /usr/include/c++/15/bits/enable_special_members.h \
- /usr/include/c++/15/span /usr/include/c++/15/bits/monostate.h \
- /usr/include/c++/15/bits/formatfwd.h \
- /usr/include/c++/15/bits/ranges_algobase.h \
- /usr/include/c++/15/bits/unicode.h \
- /usr/include/c++/15/bits/unicode-data.h \
+ /usr/include/c++/15/bits/quoted_string.h \
  /home/apal/Рабочий\ стол/Learning_cpp/src/domain/message.hpp \
  /home/apal/Рабочий\ стол/Learning_cpp/src/domain/concepts.hpp \
  /home/apal/Рабочий\ стол/Learning_cpp/src/domain/spy.hpp \
@@ -250,6 +250,7 @@ CMakeFiles/chat_tests.dir/tests/test_ranges.cpp.o: \
  /usr/include/c++/15/bits/std_mutex.h \
  /usr/include/c++/15/backward/auto_ptr.h \
  /usr/include/c++/15/bits/ranges_uninitialized.h \
+ /usr/include/c++/15/bits/out_ptr.h \
  /usr/include/c++/15/pstl/glue_memory_defs.h \
  /usr/include/c++/15/pstl/execution_defs.h /usr/include/c++/15/utility \
  /usr/include/c++/15/bits/stl_relops.h \
@@ -262,11 +263,14 @@ CMakeFiles/chat_tests.dir/tests/test_ranges.cpp.o: \
  /usr/include/c++/15/bits/hashtable.h \
  /usr/include/c++/15/bits/hashtable_policy.h \
  /usr/include/c++/15/bits/node_handle.h \
- /usr/include/c++/15/bits/erase_if.h /usr/include/c++/15/algorithm \
+ /usr/include/c++/15/bits/erase_if.h \
+ /usr/include/c++/15/bits/move_only_function.h \
+ /usr/include/c++/15/bits/mofunc_impl.h /usr/include/c++/15/algorithm \
  /usr/include/c++/15/bits/ranges_algo.h \
  /usr/include/c++/15/pstl/glue_algorithm_defs.h \
  /usr/include/c++/15/ranges /usr/include/c++/15/iterator \
- /usr/include/c++/15/bits/stream_iterator.h /usr/include/c++/15/future \
+ /usr/include/c++/15/bits/stream_iterator.h /usr/include/c++/15/variant \
+ /usr/include/c++/15/bits/elements_of.h /usr/include/c++/15/future \
  /usr/include/c++/15/mutex /usr/include/c++/15/bits/unique_lock.h \
  /usr/include/c++/15/condition_variable /usr/include/c++/15/stop_token \
  /usr/include/c++/15/atomic /usr/include/c++/15/bits/std_thread.h \
@@ -301,8 +305,7 @@ CMakeFiles/chat_tests.dir/tests/test_ranges.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/types/struct_statx.h \
  /usr/include/gtest/internal/custom/gtest-port.h \
  /usr/include/gtest/internal/gtest-port-arch.h /usr/include/regex.h \
- /usr/include/c++/15/any /usr/include/c++/15/variant \
- /usr/include/gtest/gtest-death-test.h \
+ /usr/include/c++/15/any /usr/include/gtest/gtest-death-test.h \
  /usr/include/gtest/internal/gtest-death-test-internal.h \
  /usr/include/gtest/gtest-matchers.h /usr/include/gtest/gtest-printers.h \
  /usr/include/gtest/internal/gtest-internal.h \

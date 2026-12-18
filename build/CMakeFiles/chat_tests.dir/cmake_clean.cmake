@@ -6,6 +6,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/chat_tests.dir/tests/test_chat_service.cpp.o.d"
   "CMakeFiles/chat_tests.dir/tests/test_chat_store.cpp.o"
   "CMakeFiles/chat_tests.dir/tests/test_chat_store.cpp.o.d"
+  "CMakeFiles/chat_tests.dir/tests/test_codec.cpp.o"
+  "CMakeFiles/chat_tests.dir/tests/test_codec.cpp.o.d"
   "CMakeFiles/chat_tests.dir/tests/test_command_registry.cpp.o"
   "CMakeFiles/chat_tests.dir/tests/test_command_registry.cpp.o.d"
   "CMakeFiles/chat_tests.dir/tests/test_concepts.cpp.o"

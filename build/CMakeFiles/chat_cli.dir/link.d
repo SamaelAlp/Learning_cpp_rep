@@ -3,11 +3,14 @@ chat_cli: \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o \
   /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o \
   CMakeFiles/chat_cli.dir/src/chat_cli/main.cpp.o \
+  libchat_application.a \
   libchat_infrastructure.a \
+  libchat_protocol.a \
   libchat_application.a \
   /usr/lib/gcc/x86_64-linux-gnu/15/libatomic.so \
   /usr/local/lib/liblab_kafka.a \
-  /usr/lib/x86_64-linux-gnu/librdkafka.so \
+  /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/librdkafka++.so \
+  /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/librdkafka.so \
   /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libm.so \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libm.so \
@@ -78,7 +81,11 @@ chat_cli: \
 
 CMakeFiles/chat_cli.dir/src/chat_cli/main.cpp.o:
 
+libchat_application.a:
+
 libchat_infrastructure.a:
+
+libchat_protocol.a:
 
 libchat_application.a:
 
@@ -86,7 +93,9 @@ libchat_application.a:
 
 /usr/local/lib/liblab_kafka.a:
 
-/usr/lib/x86_64-linux-gnu/librdkafka.so:
+/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/librdkafka++.so:
+
+/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/librdkafka.so:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so:
 
